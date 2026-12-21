@@ -1,0 +1,1001 @@
+﻿Nombre_Articulo,Marca,Categoria,Cantidad_Stock,Fecha_Llegada,Fecha_Caducidad,Dias_Hasta_Caducidad,Venta_Diaria_Promedio,Probabilidad_Desperdicio,Accion_Sugerida,Ubicacion_Tienda,Esta_Deteriorado,En_Promocion,Sensible_Temperatura,ID_Tienda,Region,Soporte_Temperatura,Distancia_Tienda_Mas_Cercana_Km,Venta_Diaria_Promedio_Tiendas_Cercanas
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,6.1,13.1782
+Carne de res para seco 500 g,Don Diego,Carnes,224,2025-06-18,2025-06-29,1,9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,,5,8.9811
+Detergente limón 1 kg,Deja,Aseo del hogar,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,No,10.3,17.1693
+Banano orito 1 kg,Productor local,Frutas y verduras,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,,8.8,11.076
+Atún en agua 170 g,Real,Mariscos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,No,10.4,4.6415
+Aliño completo 100 g,Ile,Condimentos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,Si,12.8,1.9979
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,6.1,8.3303
+Queso fresco 500 g,El Ordeño,Lácteos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,14.7,25.4987
+Tostado de maíz 200 g,Kiwa,Bocadillos,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,2.7,4.3233
+Fréjol canario 500 g,La Pradera,Granos y legumbres,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,4.3,13.0567
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,Si,13.4,18.6381
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,11.7,13.7472
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,,,8.6,15.2284
+Uvilla 250 g,EcoAndes,Frutas y verduras,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,13.1,12.0346
+Pollo entero por kg,Pronaca,Carnes,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,,12.1,21.3818
+Pulpa de guanabana 500 g,Facundo,Congelados,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,11,12.7849
+Agua mineral 600 ml,Tesalia,Bebidas,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,14.6,13.6714
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,,11.8,17.5095
+Ají criollo 200 ml,Los Andes,Condimentos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,11.7,9.1847
+Café de Loja molido 400 g,Café Vélez,Bebidas,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,8.8,18.6283
+Yogur de mora 1 l,Chivería,Lácteos,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,Si,3.9,1.7583
+Chifles con sal 150 g,Banchis,Bocadillos,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,No,7.8,13.9914
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,,6.2,14.0391
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,5.5,7.8726
+Pan de yuca 6 unidades,La Selecta,Panadería,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,Si,12.4,12.0471
+Jabón de lavar 300 g,Lava,Aseo del hogar,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,,No,7.5,25.5025
+Tomate rinon 1 kg,Productor local,Frutas y verduras,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,Si,3.7,23.3681
+Filete de corvina 500 g,OceanFish,Mariscos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,9.7,4.0927
+Helado de paila 1 l,Crem Helado,Congelados,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,9.6,9.982
+Horchata lojana 25 sobres,Ile,Bebidas,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,13.3,19.4717
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,Si,6.9,14.1372
+Canguil para microondas,Facundo,Bocadillos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,9.6,10.4894
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,3.9,5.0494
+Leche entera 1 l,Toni,Lácteos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-4,Sierra,,11.7,16.7745
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,Si,13.5,19.394
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,,3.8,3.0575
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,9.2,11.7423
+Carne de res para seco 500 g,Don Diego,Carnes,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,7.2,11.2476
+Detergente limón 1 kg,Deja,Aseo del hogar,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,,Si,4.9,0.7125
+Banano orito 1 kg,Productor local,Frutas y verduras,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,7.9,3.6697
+Atún en agua 170 g,Real,Mariscos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,5.5,12.6001
+Aliño completo 100 g,Ile,Condimentos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,12.7,10.8573
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,271,2025-06-22,2025-07-04,6,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,Si,2.3,8.312
+Queso fresco 500 g,El Ordeño,Lácteos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,,8.5,16.391
+Tostado de maíz 200 g,Kiwa,Bocadillos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,Si,14.9,2.6169
+Fréjol canario 500 g,La Pradera,Granos y legumbres,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-4,Sierra,,13.1,13.4498
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,26,2025-06-15,,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,8.1,12.9618
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,,13.4,22.2211
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,,2.2,26.6427
+Uvilla 250 g,EcoAndes,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,7.8,12.786
+Pollo entero por kg,Pronaca,Carnes,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,Si,2.6,0.5083
+Pulpa de guanabana 500 g,Facundo,Congelados,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,,,8.4,9.9825
+Agua mineral 600 ml,Tesalia,Bebidas,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,8.1,23.6204
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,Si,6.1,10.3098
+Ají criollo 200 ml,Los Andes,Condimentos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,4.5,25.2163
+Café de Loja molido 400 g,Café Vélez,Bebidas,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,Si,5.8,1.6183
+Yogur de mora 1 l,Chivería,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,7,0.5419
+Chifles con sal 150 g,Banchis,Bocadillos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,2.9,10.2706
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,,12.5,11.3782
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,Si,14.9,19.3759
+Pan de yuca 6 unidades,La Selecta,Panadería,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,Si,6,23.9765
+Jabón de lavar 300 g,Lava,Aseo del hogar,116,2025-06-14,2025-06-22,0.5,7,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,2.9,5.9999
+Tomate rinon 1 kg,Productor local,Frutas y verduras,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,,10.7,2.441
+Filete de corvina 500 g,OceanFish,Mariscos,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,2.2,4.6328
+Helado de paila 1 l,Crem Helado,Congelados,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,,,11.7,6.3746
+Horchata lojana 25 sobres,Ile,Bebidas,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,No,5,19.3624
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,No,12.9,12.2117
+Canguil para microondas,Facundo,Bocadillos,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,5.8,10.2119
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,14.3,8.0879
+Leche entera 1 l,Toni,Lácteos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,,3.6,13.4791
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,2.1,18.7237
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,,10,13.1525
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,,4.1,10.5052
+Carne de res para seco 500 g,Don Diego,Carnes,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,Si,12.5,2.0263
+Detergente limón 1 kg,Deja,Aseo del hogar,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,Si,13.9,5.1235
+Banano orito 1 kg,Productor local,Frutas y verduras,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,,14.9,13.2825
+Atún en agua 170 g,Real,Mariscos,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,No,7.6,12.1874
+Aliño completo 100 g,Ile,Condimentos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-0,,,13.3,14.462
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,11.3,12.3547
+Queso fresco 500 g,El Ordeño,Lácteos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-2,Costa,,7,21.3712
+Tostado de maíz 200 g,Kiwa,Bocadillos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,14.5,22.2243
+Fréjol canario 500 g,La Pradera,Granos y legumbres,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,4.4,11.9012
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,4.9,3.2323
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,,9.1,13.4593
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,,7.2,21.842
+Uvilla 250 g,EcoAndes,Frutas y verduras,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,11.3,13.2161
+Pollo entero por kg,Pronaca,Carnes,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,6.8,13.8974
+Pulpa de guanabana 500 g,Facundo,Congelados,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,No,13.7,22.7579
+Agua mineral 600 ml,Tesalia,Bebidas,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,7.2,11.2453
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,9.9,10.508
+Ají criollo 200 ml,Los Andes,Condimentos,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,,Si,12.5,1.9196
+Café de Loja molido 400 g,Café Vélez,Bebidas,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,14.3,4.6364
+Yogur de mora 1 l,Chivería,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,Si,9.3,0.5482
+Chifles con sal 150 g,Banchis,Bocadillos,267,2025-06-13,,0.5,21.8,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,7.2,22.3247
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,9,8.244
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,Si,6.8,11.5029
+Pan de yuca 6 unidades,La Selecta,Panadería,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,13.1,12.485
+Jabón de lavar 300 g,Lava,Aseo del hogar,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,3.9,14.362
+Tomate rinon 1 kg,Productor local,Frutas y verduras,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,10.2,5.1342
+Filete de corvina 500 g,OceanFish,Mariscos,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,No,2.6,26.9527
+Helado de paila 1 l,Crem Helado,Congelados,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,6.3,9.0105
+Horchata lojana 25 sobres,Ile,Bebidas,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,2.2,18.4134
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-1,Sierra,,2.3,3.0934
+Canguil para microondas,Facundo,Bocadillos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,,,6.5,12.6829
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,6,8.908
+Leche entera 1 l,Toni,Lácteos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,,6.6,13.8603
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,6.3,20.1662
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,10.6,15.9623
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,Si,11.7,21.4062
+Carne de res para seco 500 g,Don Diego,Carnes,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,10.8,13.1629
+Detergente limón 1 kg,Deja,Aseo del hogar,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,,2.1,14.4163
+Banano orito 1 kg,Productor local,Frutas y verduras,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,9,2.3923
+Atún en agua 170 g,Real,Mariscos,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,5.5,12.7597
+Aliño completo 100 g,Ile,Condimentos,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,7,4.6465
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,,2.8,10.7417
+Queso fresco 500 g,El Ordeño,Lácteos,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,11.3,9.2133
+Tostado de maíz 200 g,Kiwa,Bocadillos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,,Si,14.8,2.0957
+Fréjol canario 500 g,La Pradera,Granos y legumbres,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,10.9,12.6276
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,2.7,7.9936
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,7,8.8021
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,12,20.602
+Uvilla 250 g,EcoAndes,Frutas y verduras,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,No,13.5,28.0552
+Pollo entero por kg,Pronaca,Carnes,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,7.4,14.4296
+Pulpa de guanabana 500 g,Facundo,Congelados,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,7.6,19.0152
+Agua mineral 600 ml,Tesalia,Bebidas,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,10.7,10.7417
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,9.5,2.2757
+Ají criollo 200 ml,Los Andes,Condimentos,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-1,Sierra,,13.8,14.0626
+Café de Loja molido 400 g,Café Vélez,Bebidas,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,Si,2.4,15.8474
+Yogur de mora 1 l,Chivería,Lácteos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,4.5,19.2911
+Chifles con sal 150 g,Banchis,Bocadillos,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Loja - Carigán,No,Si,No,BL-LOH-4,,,6,22.1217
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,10.2,20.0266
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,3.9,10.3624
+Pan de yuca 6 unidades,La Selecta,Panadería,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,,6.8,13.9699
+Jabón de lavar 300 g,Lava,Aseo del hogar,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,No,4.7,4.4904
+Tomate rinon 1 kg,Productor local,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,Si,14.5,1.3959
+Filete de corvina 500 g,OceanFish,Mariscos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,5.3,14.5435
+Helado de paila 1 l,Crem Helado,Congelados,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,Si,4.1,2.9112
+Horchata lojana 25 sobres,Ile,Bebidas,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,,3.4,21.811
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,4.8,11.8843
+Canguil para microondas,Facundo,Bocadillos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,13.4,7.0441
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,222,2025-06-18,,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,No,11,21.9901
+Leche entera 1 l,Toni,Lácteos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,6.2,9.7025
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,,Si,6.7,2.505
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,2.6,11.8893
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,2.5,10.2389
+Carne de res para seco 500 g,Don Diego,Carnes,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Loja - Carigán,No,Si,No,BL-LOH-2,Sierra,,7,23.0358
+Detergente limón 1 kg,Deja,Aseo del hogar,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,Si,3.7,2.5485
+Banano orito 1 kg,Productor local,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,2.2,10.1078
+Atún en agua 170 g,Real,Mariscos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,2.8,9.3735
+Aliño completo 100 g,Ile,Condimentos,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,3.1,11.0802
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,2.3,4.2556
+Queso fresco 500 g,El Ordeño,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,5.8,8.2697
+Tostado de maíz 200 g,Kiwa,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,14.8,13.9945
+Fréjol canario 500 g,La Pradera,Granos y legumbres,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,,8.1,13.6144
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,7.8,25.9582
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,,,4,7.7106
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,Si,13.6,23.4168
+Uvilla 250 g,EcoAndes,Frutas y verduras,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,7.2,13.6314
+Pollo entero por kg,Pronaca,Carnes,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,8.1,20.8647
+Pulpa de guanabana 500 g,Facundo,Congelados,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,Si,5.5,19.9116
+Agua mineral 600 ml,Tesalia,Bebidas,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,Si,13.1,17.5183
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,11.7,4.9534
+Ají criollo 200 ml,Los Andes,Condimentos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,No,3.6,6.0917
+Café de Loja molido 400 g,Café Vélez,Bebidas,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,11.7,12.2214
+Yogur de mora 1 l,Chivería,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,Si,4.6,0.5321
+Chifles con sal 150 g,Banchis,Bocadillos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,14.9,15.1692
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,4.5,4.1644
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,11.5,11.0141
+Pan de yuca 6 unidades,La Selecta,Panadería,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,,,8,5.2045
+Jabón de lavar 300 g,Lava,Aseo del hogar,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,2.4,20.2013
+Tomate rinon 1 kg,Productor local,Frutas y verduras,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,6.4,14.5234
+Filete de corvina 500 g,OceanFish,Mariscos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,5.8,18.6076
+Helado de paila 1 l,Crem Helado,Congelados,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,6.5,5.8118
+Horchata lojana 25 sobres,Ile,Bebidas,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,10.7,20.0427
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,5.6,11.6404
+Canguil para microondas,Facundo,Bocadillos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,11,6.1798
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,14,11.9764
+Leche entera 1 l,Toni,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,Si,6.4,24.2639
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,8.1,13.6631
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,No,5.8,4.0688
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,No,13.1,12.9516
+Carne de res para seco 500 g,Don Diego,Carnes,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-2,,Si,12.4,18.5592
+Detergente limón 1 kg,Deja,Aseo del hogar,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,Si,2.3,19.1636
+Banano orito 1 kg,Productor local,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,13,12.4233
+Atún en agua 170 g,Real,Mariscos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,Si,14.2,21.7168
+Aliño completo 100 g,Ile,Condimentos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,5.1,11.5309
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,13.6,13.0763
+Queso fresco 500 g,El Ordeño,Lácteos,59,2025-06-20,,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,2.4,13.8681
+Tostado de maíz 200 g,Kiwa,Bocadillos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,No,4.3,18.2019
+Fréjol canario 500 g,La Pradera,Granos y legumbres,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,6.6,9.9998
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,No,14.8,5.9343
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,No,8.2,27.9371
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,14.6,12.3701
+Uvilla 250 g,EcoAndes,Frutas y verduras,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,Si,4.2,0.6619
+Pollo entero por kg,Pronaca,Carnes,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,,Si,10.5,22.7691
+Pulpa de guanabana 500 g,Facundo,Congelados,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,,5.8,5.0255
+Agua mineral 600 ml,Tesalia,Bebidas,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,5.5,19.0583
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Loja - Carigán,No,Si,No,BL-LOH-0,Sierra,,12.2,19.8157
+Ají criollo 200 ml,Los Andes,Condimentos,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,No,9.5,24.2364
+Café de Loja molido 400 g,Café Vélez,Bebidas,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,6.2,11.5573
+Yogur de mora 1 l,Chivería,Lácteos,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,10.9,12.7589
+Chifles con sal 150 g,Banchis,Bocadillos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,8.9,7.9293
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,Si,10.8,0.4906
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,,14.4,19.4719
+Pan de yuca 6 unidades,La Selecta,Panadería,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,7.3,10.678
+Jabón de lavar 300 g,Lava,Aseo del hogar,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,,3.5,10.4298
+Tomate rinon 1 kg,Productor local,Frutas y verduras,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,8,16.4652
+Filete de corvina 500 g,OceanFish,Mariscos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,,,2.9,11.7604
+Helado de paila 1 l,Crem Helado,Congelados,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,7.1,13.0081
+Horchata lojana 25 sobres,Ile,Bebidas,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,Si,3.2,0.562
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,Si,6,2.6279
+Canguil para microondas,Facundo,Bocadillos,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-2,Costa,,8.6,23.5553
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,271,2025-06-22,2025-07-04,6,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,Si,12.2,7.7715
+Leche entera 1 l,Toni,Lácteos,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,6.9,10.7016
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,,8.1,2.9979
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,10.1,16.281
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,2.4,8.066
+Carne de res para seco 500 g,Don Diego,Carnes,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,2,9.7203
+Detergente limón 1 kg,Deja,Aseo del hogar,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,No,9.7,15.3157
+Banano orito 1 kg,Productor local,Frutas y verduras,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,2.7,3.8007
+Atún en agua 170 g,Real,Mariscos,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,,,8.1,9.4014
+Aliño completo 100 g,Ile,Condimentos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,3.6,14.7557
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,Si,14.9,2.8478
+Queso fresco 500 g,El Ordeño,Lácteos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,Si,12.1,2.2425
+Tostado de maíz 200 g,Kiwa,Bocadillos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,2.4,4.2466
+Fréjol canario 500 g,La Pradera,Granos y legumbres,224,2025-06-24,2025-07-06,8,3.6,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-4,Sierra,,10.3,4.0641
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,5.4,11.4953
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,,12.5,16.5438
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,,7.6,20.1551
+Uvilla 250 g,EcoAndes,Frutas y verduras,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,5,17.751
+Pollo entero por kg,Pronaca,Carnes,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,Si,5.4,17.902
+Pulpa de guanabana 500 g,Facundo,Congelados,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,3.8,4.0457
+Agua mineral 600 ml,Tesalia,Bebidas,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,13.3,9.767
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,,Si,13.1,0.5857
+Ají criollo 200 ml,Los Andes,Condimentos,268,2025-06-16,,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,4.6,4.4156
+Café de Loja molido 400 g,Café Vélez,Bebidas,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,14.6,13.5227
+Yogur de mora 1 l,Chivería,Lácteos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,6.5,20.9057
+Chifles con sal 150 g,Banchis,Bocadillos,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,,13.7,13.4225
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,13.4,12.6391
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,No,4.1,20.175
+Pan de yuca 6 unidades,La Selecta,Panadería,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,Si,13.6,0.543
+Jabón de lavar 300 g,Lava,Aseo del hogar,262,2025-06-16,2025-06-20,0.5,2,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,Si,13.5,1.6317
+Tomate rinon 1 kg,Productor local,Frutas y verduras,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,14,28.141
+Filete de corvina 500 g,OceanFish,Mariscos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,Si,12.2,22.3486
+Helado de paila 1 l,Crem Helado,Congelados,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,5.1,4.0148
+Horchata lojana 25 sobres,Ile,Bebidas,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,9.5,9.6938
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,,,3.4,4.2405
+Canguil para microondas,Facundo,Bocadillos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,15,13.5942
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,,8.1,15.892
+Leche entera 1 l,Toni,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-4,Sierra,,8.6,7.3799
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,,13.1,19.0104
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,13,9.4509
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,14,8.7327
+Carne de res para seco 500 g,Don Diego,Carnes,116,2025-06-14,2025-06-22,0.5,7,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,5.1,7.556
+Detergente limón 1 kg,Deja,Aseo del hogar,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,5.9,11.4745
+Banano orito 1 kg,Productor local,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,,12.3,28.1192
+Atún en agua 170 g,Real,Mariscos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,8.7,25.95
+Aliño completo 100 g,Ile,Condimentos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,,13.4,14.276
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,Si,5,0.7025
+Queso fresco 500 g,El Ordeño,Lácteos,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,,,4.5,9.774
+Tostado de maíz 200 g,Kiwa,Bocadillos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,No,4.3,17.6969
+Fréjol canario 500 g,La Pradera,Granos y legumbres,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,,12.7,24.8476
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,2.3,12.3597
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,,13.1,23.2314
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,,2.9,17.156
+Uvilla 250 g,EcoAndes,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-2,Sierra,,4,20.3308
+Pollo entero por kg,Pronaca,Carnes,224,2025-06-18,2025-06-29,1,9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,,13.7,9.2325
+Pulpa de guanabana 500 g,Facundo,Congelados,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,,11.8,9.2597
+Agua mineral 600 ml,Tesalia,Bebidas,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,5.1,4.1468
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,,9,10.3621
+Ají criollo 200 ml,Los Andes,Condimentos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,9.6,10.4918
+Café de Loja molido 400 g,Café Vélez,Bebidas,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,14.2,10.584
+Yogur de mora 1 l,Chivería,Lácteos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,,Si,11.6,5.7947
+Chifles con sal 150 g,Banchis,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,12.7,10.4173
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,2.5,9.7761
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,5.2,7.758
+Pan de yuca 6 unidades,La Selecta,Panadería,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,,5.4,11.7445
+Jabón de lavar 300 g,Lava,Aseo del hogar,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,No,14.1,18.8143
+Tomate rinon 1 kg,Productor local,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,8.8,7.3386
+Filete de corvina 500 g,OceanFish,Mariscos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,Si,2.2,2.368
+Helado de paila 1 l,Crem Helado,Congelados,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,6,7.9404
+Horchata lojana 25 sobres,Ile,Bebidas,204,2025-06-18,,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,,3.5,8.1668
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,Si,9.8,24.4131
+Canguil para microondas,Facundo,Bocadillos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,6.9,18.0016
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,3.8,11.4065
+Leche entera 1 l,Toni,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-4,,,11,7.9459
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,No,5.1,6.5824
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,5.8,14.6555
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,Si,2.1,2.3447
+Carne de res para seco 500 g,Don Diego,Carnes,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,No,4,15.395
+Detergente limón 1 kg,Deja,Aseo del hogar,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,Si,13.7,22.6808
+Banano orito 1 kg,Productor local,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,11.5,24.42
+Atún en agua 170 g,Real,Mariscos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,,4.3,11.7257
+Aliño completo 100 g,Ile,Condimentos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,14,4.1854
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,8.1,5.3262
+Queso fresco 500 g,El Ordeño,Lácteos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,Si,10.5,1.8564
+Tostado de maíz 200 g,Kiwa,Bocadillos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,9.8,14.7967
+Fréjol canario 500 g,La Pradera,Granos y legumbres,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,2.6,8.8788
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,,No,5.8,20.8325
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,4,22.7531
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,,4.5,2.7417
+Uvilla 250 g,EcoAndes,Frutas y verduras,247,2025-06-25,2025-07-03,5,10,0.99,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,3.1,11.1602
+Pollo entero por kg,Pronaca,Carnes,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,No,5.4,27.2332
+Pulpa de guanabana 500 g,Facundo,Congelados,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,,11.5,19.617
+Agua mineral 600 ml,Tesalia,Bebidas,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,12.6,10.4491
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,10.8,20.2265
+Ají criollo 200 ml,Los Andes,Condimentos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,11.7,7.176
+Café de Loja molido 400 g,Café Vélez,Bebidas,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,3.6,9.5153
+Yogur de mora 1 l,Chivería,Lácteos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,3,14.1663
+Chifles con sal 150 g,Banchis,Bocadillos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,6.6,5.8129
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,No,4.9,3.7447
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,,Si,9.8,0.6566
+Pan de yuca 6 unidades,La Selecta,Panadería,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,6.7,24.1286
+Jabón de lavar 300 g,Lava,Aseo del hogar,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,No,4.5,4.2099
+Tomate rinon 1 kg,Productor local,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,11.5,14.4023
+Filete de corvina 500 g,OceanFish,Mariscos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,Si,12.8,19.9998
+Helado de paila 1 l,Crem Helado,Congelados,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,10.1,3.7395
+Horchata lojana 25 sobres,Ile,Bebidas,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,8.6,9.7301
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-1,Sierra,,9.2,14.775
+Canguil para microondas,Facundo,Bocadillos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,13.5,11.2418
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,Si,8.8,15.9501
+Leche entera 1 l,Toni,Lácteos,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,7.4,22.3934
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,4,14.4432
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,Si,14.4,19.7657
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,,,10.8,10.5366
+Carne de res para seco 500 g,Don Diego,Carnes,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,3.8,12.6986
+Detergente limón 1 kg,Deja,Aseo del hogar,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,No,12.7,27.6732
+Banano orito 1 kg,Productor local,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,13.7,20.1656
+Atún en agua 170 g,Real,Mariscos,42,2025-06-14,,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,3.3,20.1561
+Aliño completo 100 g,Ile,Condimentos,224,2025-06-18,2025-06-29,1,9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,,3.8,10.7972
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,9.8,11.4951
+Queso fresco 500 g,El Ordeño,Lácteos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,13.6,19.4629
+Tostado de maíz 200 g,Kiwa,Bocadillos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,10.9,12.1991
+Fréjol canario 500 g,La Pradera,Granos y legumbres,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,No,9.6,5.506
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,11.9,8.7318
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,3.8,10.0429
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,4.7,4.627
+Uvilla 250 g,EcoAndes,Frutas y verduras,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Loja - Carigán,No,No,No,BL-LOH-2,,,3.6,12.9753
+Pollo entero por kg,Pronaca,Carnes,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,Si,12.4,17.9145
+Pulpa de guanabana 500 g,Facundo,Congelados,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,2,9.8171
+Agua mineral 600 ml,Tesalia,Bebidas,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,,11.4,24.11
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,4.7,11.0276
+Ají criollo 200 ml,Los Andes,Condimentos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,No,8.6,21.3945
+Café de Loja molido 400 g,Café Vélez,Bebidas,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,13,23.6704
+Yogur de mora 1 l,Chivería,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,5.7,6.1345
+Chifles con sal 150 g,Banchis,Bocadillos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,3.9,5.707
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,2.4,7.0912
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,Si,7.7,17.9487
+Pan de yuca 6 unidades,La Selecta,Panadería,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,,12.9,27.9021
+Jabón de lavar 300 g,Lava,Aseo del hogar,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,11.9,28.1223
+Tomate rinon 1 kg,Productor local,Frutas y verduras,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,,,5,2.6734
+Filete de corvina 500 g,OceanFish,Mariscos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,7.6,10.0857
+Helado de paila 1 l,Crem Helado,Congelados,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,No,5.9,3.9562
+Horchata lojana 25 sobres,Ile,Bebidas,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,11.9,20.9024
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-1,Sierra,Si,5.6,18.6677
+Canguil para microondas,Facundo,Bocadillos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,10.2,22.532
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,13.5,11.966
+Leche entera 1 l,Toni,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,Si,4.7,19.3725
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,Si,8.9,10.9556
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,9.9,10.7702
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,3.4,22.7114
+Carne de res para seco 500 g,Don Diego,Carnes,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,5.1,15.883
+Detergente limón 1 kg,Deja,Aseo del hogar,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,4,18.1944
+Banano orito 1 kg,Productor local,Frutas y verduras,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,,,14.1,7.9724
+Atún en agua 170 g,Real,Mariscos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,Si,4.4,25.3025
+Aliño completo 100 g,Ile,Condimentos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,8.4,10.8838
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,5,16.5942
+Queso fresco 500 g,El Ordeño,Lácteos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,11.9,3.2523
+Tostado de maíz 200 g,Kiwa,Bocadillos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,7.6,5.1479
+Fréjol canario 500 g,La Pradera,Granos y legumbres,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,,7.6,11.4695
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,Si,4,5.1198
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,12.5,11.0742
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,Si,4.6,1.8088
+Uvilla 250 g,EcoAndes,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,7.1,19.3943
+Pollo entero por kg,Pronaca,Carnes,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,,14.5,17.3171
+Pulpa de guanabana 500 g,Facundo,Congelados,295,2025-06-26,,5,24.6,0.48,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,,4.4,23.6388
+Agua mineral 600 ml,Tesalia,Bebidas,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-5,,,7.6,8.468
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,No,4.8,17.6547
+Ají criollo 200 ml,Los Andes,Condimentos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-1,Sierra,,3.5,18.3929
+Café de Loja molido 400 g,Café Vélez,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,,5,4.6966
+Yogur de mora 1 l,Chivería,Lácteos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,7.9,20.4064
+Chifles con sal 150 g,Banchis,Bocadillos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,10.3,13.5184
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,No,12.9,15.6176
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,No,11.5,16.6208
+Pan de yuca 6 unidades,La Selecta,Panadería,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,14.3,13.7513
+Jabón de lavar 300 g,Lava,Aseo del hogar,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,13,17.0386
+Tomate rinon 1 kg,Productor local,Frutas y verduras,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,,11,10.0502
+Filete de corvina 500 g,OceanFish,Mariscos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,12,13.8743
+Helado de paila 1 l,Crem Helado,Congelados,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,Si,8.1,2.3003
+Horchata lojana 25 sobres,Ile,Bebidas,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Loja - Carigán,No,No,Si,BL-LOH-0,,,5.2,23.3354
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,3.6,22.9992
+Canguil para microondas,Facundo,Bocadillos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,Si,10.7,18.1078
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,Sierra,,2.7,16.0895
+Leche entera 1 l,Toni,Lácteos,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,Si,11.4,2.0139
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,13.7,21.9379
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,Si,2.3,5.4181
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,5.7,2.9827
+Carne de res para seco 500 g,Don Diego,Carnes,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,13.8,11.8971
+Detergente limón 1 kg,Deja,Aseo del hogar,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,8.3,4.7393
+Banano orito 1 kg,Productor local,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,11.6,5.8735
+Atún en agua 170 g,Real,Mariscos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,,11.1,22.3636
+Aliño completo 100 g,Ile,Condimentos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,11.5,11.4542
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,,,4.8,9.2885
+Queso fresco 500 g,El Ordeño,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-2,Costa,Si,5,17.7862
+Tostado de maíz 200 g,Kiwa,Bocadillos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-3,Sierra,,6.4,26.8699
+Fréjol canario 500 g,La Pradera,Granos y legumbres,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-4,Sierra,,6.2,17.6633
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,3.5,11.8391
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,14.1,3.8042
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,9.2,21.3287
+Uvilla 250 g,EcoAndes,Frutas y verduras,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,6.1,10.5011
+Pollo entero por kg,Pronaca,Carnes,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,11.5,13.7685
+Pulpa de guanabana 500 g,Facundo,Congelados,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,Si,3,1.9214
+Agua mineral 600 ml,Tesalia,Bebidas,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,Si,9.2,21.3375
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,5.7,16.1163
+Ají criollo 200 ml,Los Andes,Condimentos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,4.9,12.244
+Café de Loja molido 400 g,Café Vélez,Bebidas,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,,,5,5.6526
+Yogur de mora 1 l,Chivería,Lácteos,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,9.9,10.1352
+Chifles con sal 150 g,Banchis,Bocadillos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,,5.9,20.7172
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,7.5,15.9224
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,Si,3.4,13.6135
+Pan de yuca 6 unidades,La Selecta,Panadería,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,Si,3,25.8414
+Jabón de lavar 300 g,Lava,Aseo del hogar,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,Si,5,5.1161
+Tomate rinon 1 kg,Productor local,Frutas y verduras,265,2025-06-15,,0.5,1.7,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,Si,12.7,1.5154
+Filete de corvina 500 g,OceanFish,Mariscos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,,7.9,8.5294
+Helado de paila 1 l,Crem Helado,Congelados,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,12.6,14.8547
+Horchata lojana 25 sobres,Ile,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,5.2,5.6412
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,No,9.7,23.7573
+Canguil para microondas,Facundo,Bocadillos,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,12,26.0185
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,,Si,14,12.0067
+Leche entera 1 l,Toni,Lácteos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,8.9,12.9055
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,Si,6.3,14.0342
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,No,6.2,17.033
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,No,3,3.8718
+Carne de res para seco 500 g,Don Diego,Carnes,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,5.2,13.1638
+Detergente limón 1 kg,Deja,Aseo del hogar,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,6.2,8.2493
+Banano orito 1 kg,Productor local,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,14.1,13.2613
+Atún en agua 170 g,Real,Mariscos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,13.9,8.0628
+Aliño completo 100 g,Ile,Condimentos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,14,12.6342
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,No,10.7,13.9639
+Queso fresco 500 g,El Ordeño,Lácteos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,13.8,14.8357
+Tostado de maíz 200 g,Kiwa,Bocadillos,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,8.5,9.7414
+Fréjol canario 500 g,La Pradera,Granos y legumbres,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,,Si,5,22.1024
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,8.8,15.0785
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,11.2,9.9135
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,No,6.5,27.1996
+Uvilla 250 g,EcoAndes,Frutas y verduras,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,7.7,17.1413
+Pollo entero por kg,Pronaca,Carnes,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,No,4.9,3.5575
+Pulpa de guanabana 500 g,Facundo,Congelados,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,Si,9.9,4.3261
+Agua mineral 600 ml,Tesalia,Bebidas,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,2.3,4.2606
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,Si,11.2,7.4798
+Ají criollo 200 ml,Los Andes,Condimentos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,9.4,22.2326
+Café de Loja molido 400 g,Café Vélez,Bebidas,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,Si,8.6,0.6175
+Yogur de mora 1 l,Chivería,Lácteos,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,10.1,11.0954
+Chifles con sal 150 g,Banchis,Bocadillos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,12.4,15.7622
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,,No,6.5,24.3587
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,,5.4,18.4586
+Pan de yuca 6 unidades,La Selecta,Panadería,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,,6,10.9034
+Jabón de lavar 300 g,Lava,Aseo del hogar,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,Si,13,9.4832
+Tomate rinon 1 kg,Productor local,Frutas y verduras,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,7.9,6.0389
+Filete de corvina 500 g,OceanFish,Mariscos,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,,6.3,11.7702
+Helado de paila 1 l,Crem Helado,Congelados,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,7,10.7311
+Horchata lojana 25 sobres,Ile,Bebidas,100,2025-06-26,2025-07-05,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,11.7,2.6209
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,Si,8.8,3.2859
+Canguil para microondas,Facundo,Bocadillos,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,13.2,22.4333
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,2.7,14.2319
+Leche entera 1 l,Toni,Lácteos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,14.2,23.9174
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,3.9,12.1476
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,,,5.6,10.2073
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,6.5,10.0241
+Carne de res para seco 500 g,Don Diego,Carnes,220,2025-06-19,,0.5,13.7,1,donar,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,14.7,13.5513
+Detergente limón 1 kg,Deja,Aseo del hogar,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,,8.2,13.2179
+Banano orito 1 kg,Productor local,Frutas y verduras,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,,11.5,25.2815
+Atún en agua 170 g,Real,Mariscos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,3.1,4.1222
+Aliño completo 100 g,Ile,Condimentos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,10.8,16.8523
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,224,2025-06-18,2025-06-29,1,9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,7.6,8.2019
+Queso fresco 500 g,El Ordeño,Lácteos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,11.8,10.2027
+Tostado de maíz 200 g,Kiwa,Bocadillos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,4,14.2485
+Fréjol canario 500 g,La Pradera,Granos y legumbres,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,No,6.6,16.084
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,Si,7.2,10.3021
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,No,5,12.4408
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,,No,8.8,13.3921
+Uvilla 250 g,EcoAndes,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-2,Sierra,,10.9,21.7273
+Pollo entero por kg,Pronaca,Carnes,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,7.3,12.6798
+Pulpa de guanabana 500 g,Facundo,Congelados,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,Si,5.8,1.9701
+Agua mineral 600 ml,Tesalia,Bebidas,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,12.3,23.7231
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,Si,14.3,7.2278
+Ají criollo 200 ml,Los Andes,Condimentos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,13.4,9.8462
+Café de Loja molido 400 g,Café Vélez,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,Si,9.5,4.7671
+Yogur de mora 1 l,Chivería,Lácteos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,12.6,23.4139
+Chifles con sal 150 g,Banchis,Bocadillos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,,11.6,15.1745
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,,7.5,12.0671
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,No,8.5,6.454
+Pan de yuca 6 unidades,La Selecta,Panadería,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,Si,11.7,0.6451
+Jabón de lavar 300 g,Lava,Aseo del hogar,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,,,10.5,8.237
+Tomate rinon 1 kg,Productor local,Frutas y verduras,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,Si,5.6,1.6469
+Filete de corvina 500 g,OceanFish,Mariscos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,Si,2.9,2.766
+Helado de paila 1 l,Crem Helado,Congelados,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,12.4,8.5664
+Horchata lojana 25 sobres,Ile,Bebidas,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,5.6,17.5828
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,14.7,11.0427
+Canguil para microondas,Facundo,Bocadillos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-2,Costa,Si,14,18.3955
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,No,11,4.7465
+Leche entera 1 l,Toni,Lácteos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,4.1,13.833
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,,14.5,11.5401
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,13.5,10.2993
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,2.5,14.671
+Carne de res para seco 500 g,Don Diego,Carnes,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,7.3,22.073
+Detergente limón 1 kg,Deja,Aseo del hogar,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ibarra - El Olivo,No,No,No,BI-IBR-3,,,4.3,9.7422
+Banano orito 1 kg,Productor local,Frutas y verduras,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,10.4,17.2482
+Atún en agua 170 g,Real,Mariscos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,7.5,10.2412
+Aliño completo 100 g,Ile,Condimentos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,7,3.4153
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,No,10,24.1679
+Queso fresco 500 g,El Ordeño,Lácteos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,3.3,8.4231
+Tostado de maíz 200 g,Kiwa,Bocadillos,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,14.6,21.9666
+Fréjol canario 500 g,La Pradera,Granos y legumbres,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,,3.5,11.8843
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,14,4.977
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,7.5,13.653
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,92,2025-06-20,,0.5,12.1,1,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,13.8,14.2398
+Uvilla 250 g,EcoAndes,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,8.1,11.4112
+Pollo entero por kg,Pronaca,Carnes,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,9.5,16.3861
+Pulpa de guanabana 500 g,Facundo,Congelados,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,,,10.3,18.8701
+Agua mineral 600 ml,Tesalia,Bebidas,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,9.9,9.0891
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,2.8,21.0738
+Ají criollo 200 ml,Los Andes,Condimentos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,2.2,9.6013
+Café de Loja molido 400 g,Café Vélez,Bebidas,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,No,5.2,4.3914
+Yogur de mora 1 l,Chivería,Lácteos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,Si,13.2,2.3027
+Chifles con sal 150 g,Banchis,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,3.1,10.5088
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,,5.3,13.2345
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,Si,10.3,0.5721
+Pan de yuca 6 unidades,La Selecta,Panadería,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,No,13.6,5.5399
+Jabón de lavar 300 g,Lava,Aseo del hogar,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,No,8.7,15.0468
+Tomate rinon 1 kg,Productor local,Frutas y verduras,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,3.1,11.4622
+Filete de corvina 500 g,OceanFish,Mariscos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,,14.5,21.7567
+Helado de paila 1 l,Crem Helado,Congelados,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,,,4.3,14.0228
+Horchata lojana 25 sobres,Ile,Bebidas,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,No,14.7,20.7776
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,9.6,12.8772
+Canguil para microondas,Facundo,Bocadillos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,4.8,9.4677
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,No,7.9,13.1207
+Leche entera 1 l,Toni,Lácteos,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,11.7,12.3502
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,12.3,14.1951
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,9.5,3.5162
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,No,11.4,4.5444
+Carne de res para seco 500 g,Don Diego,Carnes,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,9.2,12.279
+Detergente limón 1 kg,Deja,Aseo del hogar,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,,8.5,25.874
+Banano orito 1 kg,Productor local,Frutas y verduras,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,9.6,17.1124
+Atún en agua 170 g,Real,Mariscos,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,5.2,13.1232
+Aliño completo 100 g,Ile,Condimentos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,,No,2.1,6.1205
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,11.9,15.8339
+Queso fresco 500 g,El Ordeño,Lácteos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,12.1,10.953
+Tostado de maíz 200 g,Kiwa,Bocadillos,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,No,5.4,24.6899
+Fréjol canario 500 g,La Pradera,Granos y legumbres,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,No,11,20.5638
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,,11.4,22.0752
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,Si,3.4,1.5738
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,Si,2.7,0.6128
+Uvilla 250 g,EcoAndes,Frutas y verduras,100,2025-06-26,2025-07-05,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,2.3,2.5785
+Pollo entero por kg,Pronaca,Carnes,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,Si,2.2,5.5917
+Pulpa de guanabana 500 g,Facundo,Congelados,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,10.3,19.9661
+Agua mineral 600 ml,Tesalia,Bebidas,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,11.2,11.6779
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,,4.7,15.3511
+Ají criollo 200 ml,Los Andes,Condimentos,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,,Si,3.6,15.5074
+Café de Loja molido 400 g,Café Vélez,Bebidas,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,No,7.2,6.1173
+Yogur de mora 1 l,Chivería,Lácteos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,2.7,3.0963
+Chifles con sal 150 g,Banchis,Bocadillos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-4,Sierra,,6.7,18.5461
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,Si,2.6,12.2228
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,260,2025-06-25,,7,13,0.57,monitorear,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,Si,4.1,10.7497
+Pan de yuca 6 unidades,La Selecta,Panadería,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,12,10.2506
+Jabón de lavar 300 g,Lava,Aseo del hogar,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,14.7,7.9307
+Tomate rinon 1 kg,Productor local,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,4.1,9.868
+Filete de corvina 500 g,OceanFish,Mariscos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,7.9,6.3401
+Helado de paila 1 l,Crem Helado,Congelados,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,Si,10.8,2.4713
+Horchata lojana 25 sobres,Ile,Bebidas,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,,8.8,8.1202
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,8.6,12.9139
+Canguil para microondas,Facundo,Bocadillos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,,,10.8,6.9988
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,9.7,10.5414
+Leche entera 1 l,Toni,Lácteos,224,2025-06-18,2025-06-29,1,9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,,3.9,7.2545
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,,13.2,25.0926
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,12.2,3.2026
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,5.9,9.7788
+Carne de res para seco 500 g,Don Diego,Carnes,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,Si,9.7,24.3588
+Detergente limón 1 kg,Deja,Aseo del hogar,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,,2.7,17.0472
+Banano orito 1 kg,Productor local,Frutas y verduras,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,5.5,5.8684
+Atún en agua 170 g,Real,Mariscos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,12.4,15.2356
+Aliño completo 100 g,Ile,Condimentos,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,8.1,12.8049
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-1,Sierra,Si,8.8,21.1439
+Queso fresco 500 g,El Ordeño,Lácteos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,Si,14.2,4.3501
+Tostado de maíz 200 g,Kiwa,Bocadillos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,,Si,11.5,5.8671
+Fréjol canario 500 g,La Pradera,Granos y legumbres,271,2025-06-22,2025-07-04,6,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,Si,12.5,9.261
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,7.2,10.2162
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,9.7,13.3191
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,,6.8,22.4337
+Uvilla 250 g,EcoAndes,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,4.5,12.6399
+Pollo entero por kg,Pronaca,Carnes,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,Si,7.2,5.7701
+Pulpa de guanabana 500 g,Facundo,Congelados,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,13.4,3.639
+Agua mineral 600 ml,Tesalia,Bebidas,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,2.6,12.3841
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Loja - Carigán,No,No,Si,BL-LOH-0,Sierra,Si,2.8,9.23
+Ají criollo 200 ml,Los Andes,Condimentos,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,,9.4,16.5835
+Café de Loja molido 400 g,Café Vélez,Bebidas,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,10.5,8.5231
+Yogur de mora 1 l,Chivería,Lácteos,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,14.6,15.9212
+Chifles con sal 150 g,Banchis,Bocadillos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,,,2.9,14.2479
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,Si,6.8,13.376
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-0,Costa,,14.3,12.3274
+Pan de yuca 6 unidades,La Selecta,Panadería,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,,4,9.7677
+Jabón de lavar 300 g,Lava,Aseo del hogar,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,6.5,13.6459
+Tomate rinon 1 kg,Productor local,Frutas y verduras,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,Si,4.7,22.4961
+Filete de corvina 500 g,OceanFish,Mariscos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,,14.9,11.7333
+Helado de paila 1 l,Crem Helado,Congelados,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,13.7,18.771
+Horchata lojana 25 sobres,Ile,Bebidas,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-0,Sierra,No,5.9,20.214
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,3.5,20.5521
+Canguil para microondas,Facundo,Bocadillos,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,6.3,10.111
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,No,7.3,24.1694
+Leche entera 1 l,Toni,Lácteos,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,9.7,12.0393
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,222,2025-06-18,,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,,No,14.8,26.922
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,3.1,17.717
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,10.6,13.9647
+Carne de res para seco 500 g,Don Diego,Carnes,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,6.8,9.8725
+Detergente limón 1 kg,Deja,Aseo del hogar,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,4.7,11.6181
+Banano orito 1 kg,Productor local,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,13,12.1354
+Atún en agua 170 g,Real,Mariscos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,Si,8.5,2.7507
+Aliño completo 100 g,Ile,Condimentos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,Si,6.9,18.5702
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,2.3,10.0518
+Queso fresco 500 g,El Ordeño,Lácteos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,5.4,2.8844
+Tostado de maíz 200 g,Kiwa,Bocadillos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,8.3,8.8467
+Fréjol canario 500 g,La Pradera,Granos y legumbres,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,Si,11.9,1.3616
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,,2.8,2.9352
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,,Si,13.1,13.5002
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,10.1,10.6764
+Uvilla 250 g,EcoAndes,Frutas y verduras,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,6.1,4.4569
+Pollo entero por kg,Pronaca,Carnes,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,6.5,7.7377
+Pulpa de guanabana 500 g,Facundo,Congelados,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,Si,7.3,23.2381
+Agua mineral 600 ml,Tesalia,Bebidas,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,13.9,19.9112
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-0,Sierra,Si,9.7,25.2817
+Ají criollo 200 ml,Los Andes,Condimentos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,6.8,23.7045
+Café de Loja molido 400 g,Café Vélez,Bebidas,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,8.1,3.1145
+Yogur de mora 1 l,Chivería,Lácteos,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,8.7,21.7229
+Chifles con sal 150 g,Banchis,Bocadillos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,,13.7,23.056
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,Si,11.3,0.6923
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,2.6,10.3484
+Pan de yuca 6 unidades,La Selecta,Panadería,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,,,12.5,5.8329
+Jabón de lavar 300 g,Lava,Aseo del hogar,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,,12.4,14.4941
+Tomate rinon 1 kg,Productor local,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,2.6,9.6053
+Filete de corvina 500 g,OceanFish,Mariscos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,6.8,8.2876
+Helado de paila 1 l,Crem Helado,Congelados,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,2.5,12.7677
+Horchata lojana 25 sobres,Ile,Bebidas,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-0,Sierra,,4.4,24.0879
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,5.3,12.3262
+Canguil para microondas,Facundo,Bocadillos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,8.6,11.8766
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,5.9,10.1253
+Leche entera 1 l,Toni,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-4,Sierra,,3.5,25.5698
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,10.8,13.585
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,13.8,18.2767
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,,12.3,15.0189
+Carne de res para seco 500 g,Don Diego,Carnes,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-2,,,9.2,28.8187
+Detergente limón 1 kg,Deja,Aseo del hogar,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,,3.7,24.3087
+Banano orito 1 kg,Productor local,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,3.9,26.2274
+Atún en agua 170 g,Real,Mariscos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,13.8,10.3143
+Aliño completo 100 g,Ile,Condimentos,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,No,13.4,13.1055
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,11.1,12.4871
+Queso fresco 500 g,El Ordeño,Lácteos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,10.4,10.1879
+Tostado de maíz 200 g,Kiwa,Bocadillos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-3,Sierra,,5.8,27.232
+Fréjol canario 500 g,La Pradera,Granos y legumbres,100,2025-06-26,,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,6.2,2.3212
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,10.9,11.0155
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,10.5,15.4689
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,6,8.9955
+Uvilla 250 g,EcoAndes,Frutas y verduras,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Loja - Carigán,No,No,Si,BL-LOH-2,Sierra,,5.9,11.5377
+Pollo entero por kg,Pronaca,Carnes,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-3,,,11.5,5.4392
+Pulpa de guanabana 500 g,Facundo,Congelados,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,2.5,10.8654
+Agua mineral 600 ml,Tesalia,Bebidas,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,14.6,3.7779
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,7.3,10.2506
+Ají criollo 200 ml,Los Andes,Condimentos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,Si,4.2,15.2787
+Café de Loja molido 400 g,Café Vélez,Bebidas,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,11.6,9.0641
+Yogur de mora 1 l,Chivería,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,9.6,12.8269
+Chifles con sal 150 g,Banchis,Bocadillos,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,8,11.5193
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,No,10.1,5.482
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,Si,3.3,21.6753
+Pan de yuca 6 unidades,La Selecta,Panadería,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,4.9,15.543
+Jabón de lavar 300 g,Lava,Aseo del hogar,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,Si,5.6,12.1714
+Tomate rinon 1 kg,Productor local,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,Si,8.5,1.7999
+Filete de corvina 500 g,OceanFish,Mariscos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,,,14.6,2.6216
+Helado de paila 1 l,Crem Helado,Congelados,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,2.9,15.1495
+Horchata lojana 25 sobres,Ile,Bebidas,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,10,13.2429
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,Si,2.4,0.5732
+Canguil para microondas,Facundo,Bocadillos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,Si,12.2,2.9508
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,2.4,13.0072
+Leche entera 1 l,Toni,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,Si,6.2,0.6948
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-5,Sierra,,14.6,13.1913
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,,11.9,16.1088
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,No,11.2,6.2326
+Carne de res para seco 500 g,Don Diego,Carnes,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-2,Sierra,Si,4.4,24.3356
+Detergente limón 1 kg,Deja,Aseo del hogar,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-3,Sierra,,10.5,10.3753
+Banano orito 1 kg,Productor local,Frutas y verduras,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,3.9,9.2866
+Atún en agua 170 g,Real,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,,Si,2.4,9.9375
+Aliño completo 100 g,Ile,Condimentos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,Si,6.2,19.1164
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,13.5,22.106
+Queso fresco 500 g,El Ordeño,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,13.8,15.1101
+Tostado de maíz 200 g,Kiwa,Bocadillos,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,10.7,15.7594
+Fréjol canario 500 g,La Pradera,Granos y legumbres,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,5.8,4.0686
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,Si,8.4,11.923
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,,14.1,12.5387
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,Sierra,,4.2,14.9265
+Uvilla 250 g,EcoAndes,Frutas y verduras,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,14.4,14.1548
+Pollo entero por kg,Pronaca,Carnes,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,6.9,11.111
+Pulpa de guanabana 500 g,Facundo,Congelados,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,13.3,15.4996
+Agua mineral 600 ml,Tesalia,Bebidas,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,12.9,12.9123
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,,No,15,4.3059
+Ají criollo 200 ml,Los Andes,Condimentos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,14.6,12.6357
+Café de Loja molido 400 g,Café Vélez,Bebidas,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,7.2,4.5408
+Yogur de mora 1 l,Chivería,Lácteos,38,2025-06-18,,0.5,12.7,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,Sierra,,11.9,11.1959
+Chifles con sal 150 g,Banchis,Bocadillos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,6.8,18.0513
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,224,2025-06-18,2025-06-29,1,9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,,4.4,7.8772
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,Costa,No,2.1,4.9826
+Pan de yuca 6 unidades,La Selecta,Panadería,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,10.2,11.0971
+Jabón de lavar 300 g,Lava,Aseo del hogar,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,11.3,9.5889
+Tomate rinon 1 kg,Productor local,Frutas y verduras,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,,8.6,10.3635
+Filete de corvina 500 g,OceanFish,Mariscos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,8.9,10.9813
+Helado de paila 1 l,Crem Helado,Congelados,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,9.9,22.0654
+Horchata lojana 25 sobres,Ile,Bebidas,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,3.8,18.5652
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,,Si,2.5,3.1971
+Canguil para microondas,Facundo,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,Costa,,9.8,14.2395
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,No,7.9,14.2777
+Leche entera 1 l,Toni,Lácteos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-4,Sierra,,9.6,18.6169
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,6,8.2055
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,Costa,Si,10.8,9.0316
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,Si,3.4,2.2947
+Carne de res para seco 500 g,Don Diego,Carnes,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,,13.5,9.8057
+Detergente limón 1 kg,Deja,Aseo del hogar,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,,11.8,2.8553
+Banano orito 1 kg,Productor local,Frutas y verduras,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,Si,13.5,2.0844
+Atún en agua 170 g,Real,Mariscos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,Si,6,16.251
+Aliño completo 100 g,Ile,Condimentos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,9.3,11.882
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,,3.4,16.5615
+Queso fresco 500 g,El Ordeño,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,,Si,9.4,0.5269
+Tostado de maíz 200 g,Kiwa,Bocadillos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,4.2,17.6356
+Fréjol canario 500 g,La Pradera,Granos y legumbres,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,10.2,13.9007
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,No,2.7,20.8971
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,14.9,10.9192
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,Si,13.1,0.507
+Uvilla 250 g,EcoAndes,Frutas y verduras,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,No,3.8,21.3516
+Pollo entero por kg,Pronaca,Carnes,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,Si,5.5,2.893
+Pulpa de guanabana 500 g,Facundo,Congelados,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,,7.2,12.4346
+Agua mineral 600 ml,Tesalia,Bebidas,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,7.4,11.7488
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,13.6,3.6277
+Ají criollo 200 ml,Los Andes,Condimentos,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-1,Sierra,,2.3,17.8526
+Café de Loja molido 400 g,Café Vélez,Bebidas,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,2.2,3.4205
+Yogur de mora 1 l,Chivería,Lácteos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,,,13.6,20.336
+Chifles con sal 150 g,Banchis,Bocadillos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,11.5,14.2047
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,Si,4.8,0.601
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,5.2,12.6152
+Pan de yuca 6 unidades,La Selecta,Panadería,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,No,2.5,22.9754
+Jabón de lavar 300 g,Lava,Aseo del hogar,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,,9.6,11.6008
+Tomate rinon 1 kg,Productor local,Frutas y verduras,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,8.1,3.5819
+Filete de corvina 500 g,OceanFish,Mariscos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,,12.5,22.6772
+Helado de paila 1 l,Crem Helado,Congelados,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,4.6,10.0256
+Horchata lojana 25 sobres,Ile,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,4.9,5.5994
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,11.2,14.2874
+Canguil para microondas,Facundo,Bocadillos,262,2025-06-16,,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,Si,11.3,1.7183
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,,4.6,14.4957
+Leche entera 1 l,Toni,Lácteos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Loja - Carigán,No,No,Si,BL-LOH-4,,Si,10,2.4419
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,13.6,10.0205
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,Si,10.4,2.6316
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,10.5,14.9202
+Carne de res para seco 500 g,Don Diego,Carnes,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,Si,12.5,1.6714
+Detergente limón 1 kg,Deja,Aseo del hogar,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,,6.6,13.8212
+Banano orito 1 kg,Productor local,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,2,1.6803
+Atún en agua 170 g,Real,Mariscos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,Si,11,25.0681
+Aliño completo 100 g,Ile,Condimentos,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,3.1,11.0627
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,100,2025-06-26,2025-07-05,7,2.8,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,,5.5,2.2958
+Queso fresco 500 g,El Ordeño,Lácteos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-2,Costa,Si,7.3,23.3707
+Tostado de maíz 200 g,Kiwa,Bocadillos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,4,11.6805
+Fréjol canario 500 g,La Pradera,Granos y legumbres,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-4,Sierra,,11.5,20.2429
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,,,11.9,19.8233
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,3.6,14.66
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,2.7,12.528
+Uvilla 250 g,EcoAndes,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-2,Sierra,,9.4,25.0075
+Pollo entero por kg,Pronaca,Carnes,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,10.8,12.3113
+Pulpa de guanabana 500 g,Facundo,Congelados,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-4,Costa,,12.2,22.7753
+Agua mineral 600 ml,Tesalia,Bebidas,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,Si,2.5,16.442
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,9.9,13.539
+Ají criollo 200 ml,Los Andes,Condimentos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,No,2.2,20.8294
+Café de Loja molido 400 g,Café Vélez,Bebidas,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,7.2,11.5126
+Yogur de mora 1 l,Chivería,Lácteos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-3,Sierra,,7.8,13.2517
+Chifles con sal 150 g,Banchis,Bocadillos,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,Si,4.2,22.1302
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,8.9,11.2734
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-0,,Si,6,13.1366
+Pan de yuca 6 unidades,La Selecta,Panadería,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,8,8.187
+Jabón de lavar 300 g,Lava,Aseo del hogar,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,10.7,10.4895
+Tomate rinon 1 kg,Productor local,Frutas y verduras,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,10.9,25.3674
+Filete de corvina 500 g,OceanFish,Mariscos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,,12.4,11.5578
+Helado de paila 1 l,Crem Helado,Congelados,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,3.4,16.3538
+Horchata lojana 25 sobres,Ile,Bebidas,116,2025-06-14,2025-06-22,0.5,7,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,13.5,7.0869
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-1,Sierra,,2.9,3.1971
+Canguil para microondas,Facundo,Bocadillos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,7,24.9441
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,9.5,4.0168
+Leche entera 1 l,Toni,Lácteos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,12.7,3.2645
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,No,5.8,25.9776
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-0,Costa,,11.1,27.9916
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-1,,,9,14.8465
+Carne de res para seco 500 g,Don Diego,Carnes,224,2025-06-24,2025-07-06,8,3.6,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-2,Sierra,,9.2,3.5177
+Detergente limón 1 kg,Deja,Aseo del hogar,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,4.3,3.3004
+Banano orito 1 kg,Productor local,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,13.4,9.8766
+Atún en agua 170 g,Real,Mariscos,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Ambato - Huachi Grande,No,No,No,BA-AMB-5,Sierra,,10.8,13.7681
+Aliño completo 100 g,Ile,Condimentos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,8.1,3.1737
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,96,2025-06-19,,3,22,0.29,sin acción,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,4.5,24.6935
+Queso fresco 500 g,El Ordeño,Lácteos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,11.3,14.7789
+Tostado de maíz 200 g,Kiwa,Bocadillos,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,12.2,3.7154
+Fréjol canario 500 g,La Pradera,Granos y legumbres,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,Si,2,4.7556
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-5,Sierra,,6.3,22.0384
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,13.6,15.0146
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,9.8,4.1149
+Uvilla 250 g,EcoAndes,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,,,2.3,21.1248
+Pollo entero por kg,Pronaca,Carnes,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,,9.8,10.7588
+Pulpa de guanabana 500 g,Facundo,Congelados,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-4,Costa,,8.4,12.0536
+Agua mineral 600 ml,Tesalia,Bebidas,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,4.5,14.7371
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Loja - Carigán,No,Si,No,BL-LOH-0,Sierra,Si,3.6,21.0004
+Ají criollo 200 ml,Los Andes,Condimentos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-1,Sierra,Si,4,2.2306
+Café de Loja molido 400 g,Café Vélez,Bebidas,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,2.3,21.0665
+Yogur de mora 1 l,Chivería,Lácteos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,No,10,6.6529
+Chifles con sal 150 g,Banchis,Bocadillos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,6.3,12.6447
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-5,Sierra,Si,14.4,11.2505
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,224,2025-06-18,2025-06-29,1,9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,12.5,9.9491
+Pan de yuca 6 unidades,La Selecta,Panadería,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,,5.3,12.6049
+Jabón de lavar 300 g,Lava,Aseo del hogar,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,2.3,23.2915
+Tomate rinon 1 kg,Productor local,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,,,8.6,12.2578
+Filete de corvina 500 g,OceanFish,Mariscos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,Si,6.7,2.84
+Helado de paila 1 l,Crem Helado,Congelados,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,No,9.7,5.9584
+Horchata lojana 25 sobres,Ile,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,3.2,5.6866
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,4.9,11.5258
+Canguil para microondas,Facundo,Bocadillos,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,4.5,17.7761
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,8.1,10.4525
+Leche entera 1 l,Toni,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,9.5,12.2199
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,,8.3,27.2949
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,Si,8.9,17.9092
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,Si,10.3,2.0026
+Carne de res para seco 500 g,Don Diego,Carnes,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,No,9.8,25.2406
+Detergente limón 1 kg,Deja,Aseo del hogar,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,Si,2.2,9.392
+Banano orito 1 kg,Productor local,Frutas y verduras,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,,No,7.9,14.6332
+Atún en agua 170 g,Real,Mariscos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,13.3,22.5848
+Aliño completo 100 g,Ile,Condimentos,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Loja - Carigán,No,Si,No,BL-LOH-0,Sierra,,3.4,23.4666
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,13.3,11.8549
+Queso fresco 500 g,El Ordeño,Lácteos,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,,3.4,5.2075
+Tostado de maíz 200 g,Kiwa,Bocadillos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,Sierra,,8,16.8586
+Fréjol canario 500 g,La Pradera,Granos y legumbres,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,3.8,12.5839
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,Si,7.9,19.1781
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,9.3,11.3211
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,Si,5.6,1.4097
+Uvilla 250 g,EcoAndes,Frutas y verduras,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,12.1,23.8448
+Pollo entero por kg,Pronaca,Carnes,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-3,Sierra,Si,6.5,1.8713
+Pulpa de guanabana 500 g,Facundo,Congelados,224,2025-06-24,2025-07-06,8,3.6,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,14.6,3.6557
+Agua mineral 600 ml,Tesalia,Bebidas,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,,,7.9,16.1913
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,154,2025-06-14,,0.5,5.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,No,8.8,5.7884
+Ají criollo 200 ml,Los Andes,Condimentos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-1,Sierra,Si,3.4,12.1757
+Café de Loja molido 400 g,Café Vélez,Bebidas,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,No,11.6,6.5559
+Yogur de mora 1 l,Chivería,Lácteos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,12.3,13.9503
+Chifles con sal 150 g,Banchis,Bocadillos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-4,Sierra,No,9.7,18.3428
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,,3.5,12.7315
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,2.1,11.9708
+Pan de yuca 6 unidades,La Selecta,Panadería,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,,6.6,11.8417
+Jabón de lavar 300 g,Lava,Aseo del hogar,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,Si,9.3,11.2746
+Tomate rinon 1 kg,Productor local,Frutas y verduras,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,3,14.3765
+Filete de corvina 500 g,OceanFish,Mariscos,247,2025-06-25,2025-07-03,5,10,0.99,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,10.5,8.8773
+Helado de paila 1 l,Crem Helado,Congelados,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,6.5,13.17
+Horchata lojana 25 sobres,Ile,Bebidas,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,,Si,3.9,1.8293
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-1,Sierra,,2.2,11.0759
+Canguil para microondas,Facundo,Bocadillos,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,,2.8,5.1368
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,9.8,13.8282
+Leche entera 1 l,Toni,Lácteos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,6.1,10.7024
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,Si,14.2,3.3454
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,3.4,13.8731
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,,11.1,8.7031
+Carne de res para seco 500 g,Don Diego,Carnes,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,5.3,12.4043
+Detergente limón 1 kg,Deja,Aseo del hogar,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,,6.7,19.625
+Banano orito 1 kg,Productor local,Frutas y verduras,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-4,Costa,No,2.6,3.9124
+Atún en agua 170 g,Real,Mariscos,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-5,Sierra,,8.2,9.657
+Aliño completo 100 g,Ile,Condimentos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,11,16.7425
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-1,,,11.6,3.6127
+Queso fresco 500 g,El Ordeño,Lácteos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,Si,4.4,16.441
+Tostado de maíz 200 g,Kiwa,Bocadillos,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-3,Sierra,,11.5,27.6555
+Fréjol canario 500 g,La Pradera,Granos y legumbres,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,,12.3,0.6471
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,No,6.1,25.1664
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,3.3,17.2976
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-1,Sierra,No,14.3,23.7744
+Uvilla 250 g,EcoAndes,Frutas y verduras,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-2,Sierra,,13.2,11.8785
+Pollo entero por kg,Pronaca,Carnes,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,,14.9,14.1055
+Pulpa de guanabana 500 g,Facundo,Congelados,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,7.2,12.0012
+Agua mineral 600 ml,Tesalia,Bebidas,11,2025-06-16,2025-06-28,0.5,14.1,0.31,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,,3.1,12.1597
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,No,8.7,6.0807
+Ají criollo 200 ml,Los Andes,Condimentos,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,13.7,18.7084
+Café de Loja molido 400 g,Café Vélez,Bebidas,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Guayaquil - Vía a Daule,No,No,No,BG-GYE-2,,,3.9,22.2903
+Yogur de mora 1 l,Chivería,Lácteos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,Sierra,,12.5,13.0635
+Chifles con sal 150 g,Banchis,Bocadillos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,12.5,21.373
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,7.7,13.0946
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,,14.2,11.8198
+Pan de yuca 6 unidades,La Selecta,Panadería,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,,3.6,26.223
+Jabón de lavar 300 g,Lava,Aseo del hogar,39,2025-06-19,2025-06-30,2,10.3,0.38,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,14.9,10.1077
+Tomate rinon 1 kg,Productor local,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,Si,11.8,1.8518
+Filete de corvina 500 g,OceanFish,Mariscos,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,Costa,,8,14.6381
+Helado de paila 1 l,Crem Helado,Congelados,224,2025-06-18,,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,,10.8,9.3791
+Horchata lojana 25 sobres,Ile,Bebidas,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,Si,14.1,21.4198
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,148,2025-06-12,2025-06-19,0.5,0.6,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,Si,5.6,0.5959
+Canguil para microondas,Facundo,Bocadillos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,3,10.7858
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,,,4.4,16.8562
+Leche entera 1 l,Toni,Lácteos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,,9.4,11.0522
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-5,Sierra,,11.4,10.8498
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,11.8,19.5753
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,4.6,22.6807
+Carne de res para seco 500 g,Don Diego,Carnes,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,7,19.3715
+Detergente limón 1 kg,Deja,Aseo del hogar,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ibarra - El Olivo,No,Si,No,BI-IBR-3,Sierra,,10.5,24.0614
+Banano orito 1 kg,Productor local,Frutas y verduras,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,Si,11.9,22.3742
+Atún en agua 170 g,Real,Mariscos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,12.5,19.3681
+Aliño completo 100 g,Ile,Condimentos,40,2025-06-21,2025-06-25,0.5,12.5,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-0,Sierra,,5.3,10.4032
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,268,2025-06-16,2025-06-24,0.5,4.9,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-1,Sierra,Si,14.2,4.2512
+Queso fresco 500 g,El Ordeño,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,11.1,7.1571
+Tostado de maíz 200 g,Kiwa,Bocadillos,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-3,Sierra,,2.7,19.492
+Fréjol canario 500 g,La Pradera,Granos y legumbres,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Loja - Carigán,No,No,No,BL-LOH-4,,,8.7,19.6116
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,,12.3,11.8807
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,8.7,18.7451
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-1,Sierra,No,10.5,4.537
+Uvilla 250 g,EcoAndes,Frutas y verduras,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,13.1,9.4643
+Pollo entero por kg,Pronaca,Carnes,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,,11.9,11.4743
+Pulpa de guanabana 500 g,Facundo,Congelados,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,Si,14.4,12.4343
+Agua mineral 600 ml,Tesalia,Bebidas,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-5,Sierra,,2.4,16.3199
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,260,2025-06-25,2025-07-05,7,13,0.57,monitorear,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,Si,4.1,11.03
+Ají criollo 200 ml,Los Andes,Condimentos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-1,Sierra,,7.1,12.7036
+Café de Loja molido 400 g,Café Vélez,Bebidas,228,2025-06-23,2025-06-27,0.5,20.6,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-2,Costa,,11.3,20.3398
+Yogur de mora 1 l,Chivería,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,5.1,5.9867
+Chifles con sal 150 g,Banchis,Bocadillos,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,No,4.3,4.8864
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,206,2025-06-18,2025-06-29,1,17.1,1,donar,Ibarra - El Olivo,Si,No,Si,BI-IBR-5,,,8,13.9441
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,262,2025-06-16,2025-06-20,0.5,2,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,Si,9.4,1.9178
+Pan de yuca 6 unidades,La Selecta,Panadería,224,2025-06-18,2025-06-29,1,9,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-1,Sierra,,6.6,10.5889
+Jabón de lavar 300 g,Lava,Aseo del hogar,144,2025-06-14,2025-06-24,0.5,13.6,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,Sierra,,4.2,15.7589
+Tomate rinon 1 kg,Productor local,Frutas y verduras,271,2025-06-22,2025-07-04,6,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-3,Sierra,Si,8,8.707
+Filete de corvina 500 g,OceanFish,Mariscos,271,2025-06-22,2025-07-04,6,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,Si,3.4,9.7049
+Helado de paila 1 l,Crem Helado,Congelados,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,,11.8,25.3087
+Horchata lojana 25 sobres,Ile,Bebidas,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,Si,9.3,20.3026
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,,8.4,14.2712
+Canguil para microondas,Facundo,Bocadillos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-2,Costa,,14.3,12.7461
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-3,Sierra,,8,11.8414
+Leche entera 1 l,Toni,Lácteos,263,2025-06-19,2025-06-24,0.5,14.3,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-4,Sierra,Si,9.3,15.0652
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,32,2025-06-24,2025-06-27,0.5,21.3,0.6,monitorear,Ibarra - El Olivo,No,No,No,BI-IBR-5,Sierra,Si,14.5,22.8048
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,253,2025-06-12,2025-06-15,0.5,12.6,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-0,,,4.1,12.795
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,5.2,28.8046
+Carne de res para seco 500 g,Don Diego,Carnes,204,2025-06-18,2025-06-21,0.5,9.7,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-2,Sierra,,6.7,10.2044
+Detergente limón 1 kg,Deja,Aseo del hogar,37,2025-06-15,2025-06-18,0.5,4.2,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,No,10.2,5.0139
+Banano orito 1 kg,Productor local,Frutas y verduras,204,2025-06-18,,0.5,9.7,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-4,Costa,,7.8,8.4502
+Atún en agua 170 g,Real,Mariscos,47,2025-06-19,2025-06-25,0.5,10.3,1,donar,Ambato - Huachi Grande,No,Si,Si,BA-AMB-5,Sierra,Si,14.5,10.8882
+Aliño completo 100 g,Ile,Condimentos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Loja - Carigán,No,Si,Si,BL-LOH-0,Sierra,No,6,16.6653
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-1,Sierra,,13,8.9165
+Queso fresco 500 g,El Ordeño,Lácteos,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Guayaquil - Vía a Daule,No,Si,Si,BG-GYE-2,Costa,No,2.7,21.4613
+Tostado de maíz 200 g,Kiwa,Bocadillos,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,Si,4.7,21.1895
+Fréjol canario 500 g,La Pradera,Granos y legumbres,60,2025-06-25,2025-06-30,2,10.4,0.58,monitorear,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,12.9,9.5814
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,185,2025-06-12,2025-06-23,0.5,8.9,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,,9.8,10.1834
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,38,2025-06-18,2025-06-28,0.5,12.7,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-0,Costa,,3,14.391
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,247,2025-06-25,2025-07-03,5,10,0.99,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-1,,,14.7,8.6921
+Uvilla 250 g,EcoAndes,Frutas y verduras,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Loja - Carigán,Si,Si,Si,BL-LOH-2,Sierra,,7,1.8279
+Pollo entero por kg,Pronaca,Carnes,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-3,Sierra,No,2.4,6.5124
+Pulpa de guanabana 500 g,Facundo,Congelados,267,2025-06-13,2025-06-16,0.5,21.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,,9.7,22.5314
+Agua mineral 600 ml,Tesalia,Bebidas,224,2025-06-24,2025-07-06,8,3.6,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-5,Sierra,,2.5,3.7025
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,289,2025-06-27,2025-07-07,9,13.2,0.49,sin acción,Loja - Carigán,No,No,No,BL-LOH-0,Sierra,,11.6,14.8783
+Ají criollo 200 ml,Los Andes,Condimentos,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-1,Sierra,No,8.3,13.5403
+Café de Loja molido 400 g,Café Vélez,Bebidas,265,2025-06-15,2025-06-19,0.5,1.7,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,Si,11.7,1.9995
+Yogur de mora 1 l,Chivería,Lácteos,262,2025-06-16,2025-06-20,0.5,2,1,donar,Ambato - Huachi Grande,Si,No,Si,BA-AMB-3,Sierra,Si,4.3,2.3383
+Chifles con sal 150 g,Banchis,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Loja - Carigán,No,No,No,BL-LOH-4,Sierra,,3,14.4662
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,154,2025-06-14,2025-06-21,0.5,5.6,1,donar,Ibarra - El Olivo,Si,Si,Si,BI-IBR-5,Sierra,No,3.8,5.266
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,162,2025-06-26,2025-07-02,4,14.2,0.57,monitorear,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,9.8,17.0396
+Pan de yuca 6 unidades,La Selecta,Panadería,220,2025-06-19,2025-06-23,0.5,13.7,1,donar,Ambato - Huachi Grande,No,No,Si,BA-AMB-1,Sierra,,14.1,12.335
+Jabón de lavar 300 g,Lava,Aseo del hogar,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Loja - Carigán,Si,No,No,BL-LOH-2,,No,9.1,25.5642
+Tomate rinon 1 kg,Productor local,Frutas y verduras,165,2025-06-21,2025-06-24,0.5,13.4,1,donar,Ibarra - El Olivo,Si,Si,No,BI-IBR-3,Sierra,,14.5,12.8797
+Filete de corvina 500 g,OceanFish,Mariscos,206,2025-06-18,2025-06-29,1,17.1,1,donar,Guayaquil - Vía a Daule,Si,No,Si,BG-GYE-4,Costa,,10.4,16.094
+Helado de paila 1 l,Crem Helado,Congelados,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ambato - Huachi Grande,No,Si,No,BA-AMB-5,Sierra,,13.7,23.1032
+Horchata lojana 25 sobres,Ile,Bebidas,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,5.1,12.3898
+Mantequilla sin sal 250 g,La Holandesa,Lácteos,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,No,11.9,27.1227
+Canguil para microondas,Facundo,Bocadillos,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-2,Costa,Si,9.4,3.317
+Lenteja serrana 500 g,Mi Comisariato,Granos y legumbres,96,2025-06-19,2025-07-01,3,22,0.29,sin acción,Ambato - Huachi Grande,No,Si,Si,BA-AMB-3,Sierra,,10.9,24.0619
+Leche entera 1 l,Toni,Lácteos,12,2025-06-26,2025-06-30,2,4.6,0.26,sin acción,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,9.4,4.7721
+Rosquitas manabitas 250 g,Manabí Gourmet,Panadería,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-5,Sierra,No,8.2,19.0378
+Arroz envejecido 1 kg,Supermaxi,Granos y legumbres,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-0,Costa,,6.5,11.8679
+Pitahaya amarilla 1 kg,Frutierrez,Frutas y verduras,63,2025-06-25,2025-07-02,4,14.9,0.21,sin acción,Ambato - Huachi Grande,No,No,No,BA-AMB-1,Sierra,No,9.4,15.7558
+Carne de res para seco 500 g,Don Diego,Carnes,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,6.2,14.7981
+Detergente limón 1 kg,Deja,Aseo del hogar,261,2025-06-25,2025-07-04,6,20,0.43,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-3,,,7.6,17.6191
+Banano orito 1 kg,Productor local,Frutas y verduras,271,2025-06-22,2025-07-04,6,8.9,1,donar,Guayaquil - Vía a Daule,No,No,Si,BG-GYE-4,Costa,Si,14.6,10.0282
+Atún en agua 170 g,Real,Mariscos,115,2025-06-16,2025-06-23,0.5,22.4,1,donar,Ambato - Huachi Grande,Si,Si,Si,BA-AMB-5,Sierra,,7.3,24.0859
+Aliño completo 100 g,Ile,Condimentos,145,2025-06-15,2025-06-22,0.5,15.8,1,donar,Loja - Carigán,Si,No,Si,BL-LOH-0,Sierra,,14.5,17.3482
+Chocolate de aroma 70 por ciento,Pacari,Bebidas,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,No,10.3,25.2456
+Queso fresco 500 g,El Ordeño,Lácteos,100,2025-06-26,2025-07-05,7,2.8,1,donar,Guayaquil - Vía a Daule,Si,Si,Si,BG-GYE-2,Costa,,10.3,2.8264
+Tostado de maíz 200 g,Kiwa,Bocadillos,92,2025-06-20,2025-06-28,0.5,12.1,1,donar,Ambato - Huachi Grande,No,No,No,BA-AMB-3,Sierra,,5.5,13.3631
+Fréjol canario 500 g,La Pradera,Granos y legumbres,295,2025-06-26,2025-07-03,5,24.6,0.48,sin acción,Loja - Carigán,No,No,Si,BL-LOH-4,Sierra,,10.6,23.2205
+Plátano verde 3 unidades,Costa Verde,Frutas y verduras,42,2025-06-14,2025-06-17,0.5,24.3,0.69,monitorear,Ibarra - El Olivo,No,Si,No,BI-IBR-5,Sierra,,14.3,25.6816
+Bizcochos de Cayambe 300 g,San Pedro,Panadería,60,2025-06-22,2025-07-03,5,21.6,0.11,sin acción,Guayaquil - Vía a Daule,No,Si,No,BG-GYE-0,Costa,Si,3.5,20.6532
+Shampoo de romero 400 ml,Nature's Garden,Cuidado personal,90,2025-06-26,2025-07-08,10,22.4,0.08,sin acción,Ambato - Huachi Grande,No,Si,No,BA-AMB-1,Sierra,,4.9,22.3897
+Uvilla 250 g,EcoAndes,Frutas y verduras,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,9.4,14.4559
+Pollo entero por kg,Pronaca,Carnes,63,2025-06-25,,4,14.9,0.21,sin acción,Ibarra - El Olivo,No,No,No,BI-IBR-3,Sierra,No,5.4,16.6067
+Pulpa de guanabana 500 g,Facundo,Congelados,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-4,,,10.2,10.5581
+Agua mineral 600 ml,Tesalia,Bebidas,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Ambato - Huachi Grande,Si,No,No,BA-AMB-5,Sierra,No,14.3,25.7834
+Camarón ecuatoriano 500 g,Santa Priscila,Mariscos,224,2025-06-24,2025-07-06,8,3.6,1,donar,Loja - Carigán,Si,Si,No,BL-LOH-0,Sierra,,5.8,2.99
+Ají criollo 200 ml,Los Andes,Condimentos,283,2025-06-12,2025-06-15,0.5,12.9,1,donar,Ibarra - El Olivo,Si,No,No,BI-IBR-1,Sierra,,7.7,14.4987
+Café de Loja molido 400 g,Café Vélez,Bebidas,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Guayaquil - Vía a Daule,Si,Si,No,BG-GYE-2,Costa,,6.7,10.6871
+Yogur de mora 1 l,Chivería,Lácteos,116,2025-06-14,2025-06-22,0.5,7,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-3,Sierra,,8,6.2552
+Chifles con sal 150 g,Banchis,Bocadillos,224,2025-06-18,2025-06-29,1,9,1,donar,Loja - Carigán,Si,No,No,BL-LOH-4,Sierra,,6.4,9.7981
+Quinua ecuatoriana 500 g,Andean Harvest,Granos y legumbres,217,2025-06-16,2025-06-24,0.5,2.8,1,donar,Ibarra - El Olivo,No,No,Si,BI-IBR-5,Sierra,Si,4.5,2.4513
+Yuca fresca 1 kg,Costa Verde,Frutas y verduras,222,2025-06-18,2025-06-22,0.5,23.4,1,donar,Guayaquil - Vía a Daule,Si,No,No,BG-GYE-0,Costa,No,5.9,23.3086
+Pan de yuca 6 unidades,La Selecta,Panadería,59,2025-06-20,2025-06-23,0.5,12.2,1,donar,Ambato - Huachi Grande,Si,Si,No,BA-AMB-1,Sierra,,9.3,13.3038
+Jabón de lavar 300 g,Lava,Aseo del hogar,232,2025-06-23,2025-07-03,5,9.7,0.96,donar,Loja - Carigán,No,No,No,BL-LOH-2,Sierra,,5.2,8.7427
+Tomate rinon 1 kg,Productor local,Frutas y verduras,201,2025-06-23,2025-06-26,0.5,20.1,1,donar,Ibarra - El Olivo,No,Si,Si,BI-IBR-3,Sierra,No,7,20.9926
+Filete de corvina 500 g,OceanFish,Mariscos,26,2025-06-15,2025-06-24,0.5,13.7,0.76,aplicar descuento,Guayaquil - Vía a Daule,No,No,No,BG-GYE-4,Costa,,13.1,11.0799

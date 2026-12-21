@@ -1,0 +1,47 @@
+[
+  {
+    "raw_product": "Melloco morado",
+    "normalized_product": "melloco morado",
+    "suggested_product": "Melloco morado",
+    "suggested_metadata": {
+      "categoria": "Frutas",
+      "tipo_almacenamiento": "Refrigerado",
+      "unidad_base": "kg",
+      "vida_util_referencial_dias": 7,
+      "observacion_alergenos": "Sin alérgeno declarado",
+      "condicion_almacenamiento": "2-8 °C"
+    },
+    "source_document": "donante_a_hacienda_pimampiro.csv",
+    "status": "pending_review"
+  },
+  {
+    "raw_product": "Chocho pelado 500 g",
+    "normalized_product": "chocho pelado 500 g",
+    "suggested_product": "Chocho pelado 500 g",
+    "suggested_metadata": {
+      "categoria": "Cereales y derivados",
+      "tipo_almacenamiento": "Seco",
+      "unidad_base": "kg",
+      "vida_util_referencial_dias": 180,
+      "observacion_alergenos": "Sin alérgeno declarado",
+      "condicion_almacenamiento": "Lugar seco y ventilado"
+    },
+    "source_document": "donante_a_hacienda_pimampiro.csv",
+    "status": "pending_review"
+  },
+  {
+    "raw_product": "Panela granulada",
+    "normalized_product": "panela granulada",
+    "suggested_product": "Panela granulada",
+    "suggested_metadata": {
+      "categoria": "Azúcares y dulces",
+      "tipo_almacenamiento": "Seco",
+      "unidad_base": "kg",
+      "vida_util_referencial_dias": 365,
+      "observacion_alergenos": "Sin alérgeno declarado",
+      "condicion_almacenamiento": "Lugar seco y ventilado"
+    },
+    "source_document": "donante_b_supermercado_otavalo.csv",
+    "status": "pending_review"
+  }
+]

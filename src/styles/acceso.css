@@ -1,0 +1,254 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   KERNEL NUTRITIVO — Acceso y selección de módulo
+
+   Estructura de dos columnas heredada del GMAO, pero sin fotografía: el panel
+   de marca es verde sólido con una trama fina dibujada en CSS. Sin imagen no
+   hay descarga que esperar ni recorte que se rompa, y la puerta de entrada
+   carga instantánea.
+
+   Criterio: la puerta no explica el producto. Marca, una frase y los campos.
+   Todo lo que hay que contar vive dentro de la aplicación.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+/* El lienzo se tiñe del verde de marca en vez de quedar en gris neutro: une
+   la pantalla con el panel y evita el marco flotando en la nada. */
+.acceso-pantalla,
+.selector-pantalla {
+  min-height: 100vh;
+  /* Mosaico de hojas repetido: el motivo de la espiga convertido en textura.
+     Va como SVG embebido, así que no hay ninguna imagen que descargar. */
+  background:
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%231f7a4d%22%20stroke-opacity%3D%22.08%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate%2834%2046%29%20rotate%28-24%29%20scale%281.0%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28116%2030%29%20rotate%2840%29%20scale%280.78%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28150%20100%29%20rotate%28-56%29%20scale%280.9%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2870%20112%29%20rotate%2816%29%20scale%281.06%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2818%20140%29%20rotate%2864%29%20scale%280.74%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28128%20156%29%20rotate%28-30%29%20scale%280.84%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E"),
+    radial-gradient(90% 70% at 50% -10%, var(--accent-bg-hi), transparent 70%),
+    var(--bg);
+  background-size: 180px 180px, auto, auto;
+}
+
+.acceso-pantalla {
+  display: grid;
+  place-items: center;
+  padding: 28px 20px;
+}
+
+.acceso-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+  width: min(780px, 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg2);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+
+/* ══ BLOQUE DE MARCA ══════════════════════════════════════════════════════
+   Tomado del logotipo del equipo: espiga verde tierno sobre verde bosque, con
+   el nombre en blanco y la bajada en un blanco rebajado. Sobre fondo claro la
+   espiga pasa al verde de acento y el texto a la tinta normal. */
+.logo-lockup { display: inline-flex; align-items: center; gap: 12px; }
+.logo-espiga { flex: none; color: var(--accent); }
+.logo-texto { display: flex; flex-direction: column; min-width: 0; }
+.logo-nombre {
+  display: block;
+  font-size: 1.06rem;
+  font-weight: 800;
+  letter-spacing: -0.022em;
+  line-height: 1.15;
+  color: var(--text);
+}
+.logo-bajada {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--text-faint);
+}
+.logo-lockup.sobre-oscuro .logo-espiga { color: #cbe89a; }
+.logo-lockup.sobre-oscuro .logo-nombre { color: #fff; }
+.logo-lockup.sobre-oscuro .logo-bajada { color: rgba(255, 255, 255, 0.76); }
+
+/* ── Panel de marca ─────────────────────────────────────────────────────── */
+.acceso-marca {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 34px 30px;
+  color: #fff;
+  background: linear-gradient(165deg, #1d5140 0%, #17402f 58%, #113227 100%);
+  isolation: isolate;
+}
+.acceso-marca::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23cbe89a%22%20stroke-opacity%3D%22.18%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Cg%20transform%3D%22translate%2834%2046%29%20rotate%28-24%29%20scale%281.0%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28116%2030%29%20rotate%2840%29%20scale%280.78%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28150%20100%29%20rotate%28-56%29%20scale%280.9%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2870%20112%29%20rotate%2816%29%20scale%281.06%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2818%20140%29%20rotate%2864%29%20scale%280.74%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%28128%20156%29%20rotate%28-30%29%20scale%280.84%29%22%3E%3Cpath%20d%3D%22M0%200c-9-7.5-9-17.5%200-25.5%209%208%209%2018%200%2025.5z%22%2F%3E%3Cpath%20d%3D%22M0%20-1.5v-21%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-size: 180px 180px;
+  /* Se desplaza medio mosaico para que el patrón no arranque justo en la
+     esquina y la repetición se lea como textura, no como una cuadrícula. */
+  background-position: -36px -52px;
+}
+
+.acceso-marca-frase {
+  margin-top: auto;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  color: rgba(255, 255, 255, 0.94);
+  max-width: 20ch;
+}
+
+/* ── Tarjeta de acceso ──────────────────────────────────────────────────── */
+.acceso-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 38px 34px;
+}
+.acceso-titulo { font-size: 1.32rem; letter-spacing: -0.024em; }
+.acceso-sub { margin-top: 4px; font-size: 0.84rem; color: var(--text-dim); }
+
+.acceso-form { margin-top: 22px; display: flex; flex-direction: column; gap: 13px; }
+.acceso-form .input { height: 38px; }
+.acceso-form .btn { margin-top: 4px; }
+.acceso-error { font-size: 0.78rem; color: var(--danger); }
+
+@media (max-width: 720px) {
+  .acceso-shell { grid-template-columns: minmax(0, 1fr); width: min(420px, 100%); }
+  .acceso-marca { padding: 24px 24px 20px; }
+  .acceso-marca-frase { margin-top: 8px; font-size: 0.95rem; max-width: none; }
+  .acceso-card { padding: 28px 24px; }
+}
+
+/* ══ SELECTOR DE MÓDULO ═══════════════════════════════════════════════════ */
+.selector-pantalla { padding: 9vh 20px 48px; overflow-y: auto; }
+.selector-centro { width: min(860px, 100%); margin: 0 auto; }
+
+.selector-cabecera { text-align: center; margin-bottom: 26px; }
+.selector-cabecera .logo-lockup { justify-content: center; }
+.selector-titulo { font-size: 1.42rem; letter-spacing: -0.026em; margin-top: 14px; }
+.selector-sub { margin-top: 5px; font-size: 0.86rem; color: var(--text-dim); }
+
+.selector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(232px, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.modulo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg2);
+  transition: border-color var(--t), box-shadow var(--t);
+}
+.modulo-card:hover, .modulo-card:focus-within {
+  border-color: var(--accent-bd);
+  box-shadow: var(--shadow);
+}
+.modulo-card-icono {
+  width: 38px; height: 38px;
+  display: grid; place-items: center;
+  border-radius: var(--radius);
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+.modulo-card-titulo { font-size: 0.97rem; font-weight: 700; }
+.modulo-card-desc { font-size: 0.81rem; color: var(--text-dim); line-height: 1.5; }
+/* El botón cae al fondo aunque las tarjetas tengan texto de distinto alto */
+.modulo-card-btn { margin-top: auto; justify-content: space-between; }
+
+.selector-pie { margin-top: 24px; text-align: center; }
+
+/* ══ MENÚ DE SESIÓN ═══════════════════════════════════════════════════════
+   Se ancla bajo la barra superior en lugar de flotar sobre el botón: así no
+   depende de la posición del disparador y no se sale en móvil. */
+.sesion-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-topbar) + 1);
+  border: none;
+  background: transparent;
+  cursor: default;
+}
+.sesion-menu {
+  position: absolute;
+  top: calc(var(--topbar-h) + 6px);
+  right: 16px;
+  z-index: calc(var(--z-topbar) + 2);
+  width: min(272px, calc(100vw - 32px));
+  padding: 6px;
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius-lg);
+  background: var(--bg2);
+  box-shadow: var(--shadow-lg);
+  animation: subir var(--t-slow) both;
+}
+.sesion-menu-cabecera { padding: 10px 11px 8px; }
+.sesion-menu-nombre { font-size: 0.85rem; font-weight: 700; }
+.sesion-menu-correo {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.sesion-menu-modulo {
+  margin: 0 5px 6px;
+  padding: 9px 10px;
+  border-radius: var(--radius);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-bd);
+}
+.sesion-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 9px 11px;
+  border: none;
+  border-radius: var(--radius);
+  background: none;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--t);
+}
+.sesion-menu-item:hover { background: var(--bg3); }
+.sesion-menu-item svg { flex: none; color: var(--text-faint); }
+
+/* ══ INDICADOR DE MÓDULO EN LA BARRA SUPERIOR ═════════════════════════════ */
+.modulo-activo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg2);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: border-color var(--t), background var(--t);
+  max-width: 270px;
+}
+.modulo-activo:hover { border-color: var(--accent-bd); background: var(--accent-bg); }
+.modulo-activo svg { flex: none; width: 15px; height: 15px; color: var(--accent); }
+.modulo-activo-texto { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2; }
+.modulo-activo-rol { font-size: 0.63rem; color: var(--text-faint); }
+.modulo-activo-nombre {
+  font-weight: 700;
+  max-width: 180px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+@media (max-width: 760px) { .modulo-activo-texto { display: none; } .modulo-activo { padding: 0 9px; } }

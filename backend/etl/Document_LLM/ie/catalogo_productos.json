@@ -1,0 +1,632 @@
+{
+  "aceite_vegetal": {
+    "producto_canonico": "Aceite vegetal",
+    "id_producto": "PRO-028",
+    "aliases": [
+      "aceite vegetal",
+      "aceite de cocina"
+    ],
+    "categoria": "Aceites",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 240,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 2.2,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "aguacate": {
+    "producto_canonico": "Aguacate",
+    "id_producto": "PRO-006",
+    "aliases": [
+      "aguacate",
+      "palta"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 6,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.65,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "arroz": {
+    "producto_canonico": "Arroz",
+    "id_producto": "PRO-016",
+    "aliases": [
+      "arroz",
+      "arroz envejecido 1 kg"
+    ],
+    "categoria": "Granos",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.0,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "atun_en_lata": {
+    "producto_canonico": "Atún en lata",
+    "id_producto": "PRO-025",
+    "aliases": [
+      "atun",
+      "atun en lata",
+      "atun en agua 170 g"
+    ],
+    "categoria": "Conservas",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 365,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 4.5,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "avena": {
+    "producto_canonico": "Avena",
+    "id_producto": "PRO-030",
+    "aliases": [
+      "avena"
+    ],
+    "categoria": "Harinas",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.35,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "banano": {
+    "producto_canonico": "Banano",
+    "id_producto": "PRO-001",
+    "aliases": [
+      "banano",
+      "guineo",
+      "banano orito 1 kg",
+      "banano orito"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 5,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.75,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "brocoli": {
+    "producto_canonico": "Brócoli",
+    "id_producto": "PRO-011",
+    "aliases": [
+      "brocoli"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 6,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.0,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "camote": {
+    "producto_canonico": "Camote",
+    "id_producto": "PRO-014",
+    "aliases": [
+      "camote",
+      "batata"
+    ],
+    "categoria": "Tubérculos",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 20,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.75,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "cebolla_paitena": {
+    "producto_canonico": "Cebolla paiteña",
+    "id_producto": "PRO-008",
+    "aliases": [
+      "cebolla paitena",
+      "cebolla"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 18,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.7,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "frejol": {
+    "producto_canonico": "Fréjol",
+    "id_producto": "PRO-018",
+    "aliases": [
+      "frejol",
+      "frijol",
+      "poroto",
+      "frejol canario 500 g"
+    ],
+    "categoria": "Granos",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.45,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "galletas": {
+    "producto_canonico": "Galletas",
+    "id_producto": "PRO-024",
+    "aliases": [
+      "galletas"
+    ],
+    "categoria": "Panificados",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 90,
+    "observacion_alergenos": "Revisar etiqueta de alérgenos",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 2.1,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "harina_de_maiz": {
+    "producto_canonico": "Harina de maíz",
+    "id_producto": "PRO-029",
+    "aliases": [
+      "harina de maiz",
+      "harina de maiz precocida"
+    ],
+    "categoria": "Harinas",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.95,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "jugo_pasteurizado": {
+    "producto_canonico": "Jugo pasteurizado",
+    "id_producto": "PRO-027",
+    "aliases": [
+      "jugo pasteurizado",
+      "jugo"
+    ],
+    "categoria": "Bebidas",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 20,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.3,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "leche_uht": {
+    "producto_canonico": "Leche UHT",
+    "id_producto": "PRO-020",
+    "aliases": [
+      "leche uht",
+      "leche larga vida"
+    ],
+    "categoria": "Lácteos",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 60,
+    "observacion_alergenos": "Revisar etiqueta de alérgenos",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.95,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "lechuga": {
+    "producto_canonico": "Lechuga",
+    "id_producto": "PRO-010",
+    "aliases": [
+      "lechuga"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 4,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 0.8,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "lenteja": {
+    "producto_canonico": "Lenteja",
+    "id_producto": "PRO-017",
+    "aliases": [
+      "lenteja",
+      "lenteja serrana 500 g"
+    ],
+    "categoria": "Granos",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.5,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "manzana": {
+    "producto_canonico": "Manzana",
+    "id_producto": "PRO-002",
+    "aliases": [
+      "manzana"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 12,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.2,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "mora": {
+    "producto_canonico": "Mora",
+    "id_producto": "PRO-005",
+    "aliases": [
+      "mora"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 4,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 2.1,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "naranja": {
+    "producto_canonico": "Naranja",
+    "id_producto": "PRO-003",
+    "aliases": [
+      "naranja"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 10,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.85,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "pan": {
+    "producto_canonico": "Pan",
+    "id_producto": "PRO-023",
+    "aliases": [
+      "pan"
+    ],
+    "categoria": "Panificados",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 3,
+    "observacion_alergenos": "Revisar etiqueta de alérgenos",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 1.4,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "papa": {
+    "producto_canonico": "Papa",
+    "id_producto": "PRO-013",
+    "aliases": [
+      "papa",
+      "patata"
+    ],
+    "categoria": "Tubérculos",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 25,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.6,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "pimiento": {
+    "producto_canonico": "Pimiento",
+    "id_producto": "PRO-012",
+    "aliases": [
+      "pimiento",
+      "pimenton"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 7,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.25,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "queso_fresco": {
+    "producto_canonico": "Queso fresco",
+    "id_producto": "PRO-022",
+    "aliases": [
+      "queso",
+      "queso fresco",
+      "queso fresco 500 g",
+      "quesillo"
+    ],
+    "categoria": "Lácteos",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 10,
+    "observacion_alergenos": "Revisar etiqueta de alérgenos",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 3.8,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "quinua": {
+    "producto_canonico": "Quinua",
+    "id_producto": "PRO-019",
+    "aliases": [
+      "quinua",
+      "quinoa",
+      "quinua ecuatoriana 500 g"
+    ],
+    "categoria": "Granos",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 180,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 2.3,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "tomate_de_arbol": {
+    "producto_canonico": "Tomate de árbol",
+    "id_producto": "PRO-004",
+    "aliases": [
+      "tomate de arbol"
+    ],
+    "categoria": "Frutas",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 7,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.1,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "tomate_rinon": {
+    "producto_canonico": "Tomate riñón",
+    "id_producto": "PRO-007",
+    "aliases": [
+      "tomate rinon",
+      "tomate rinon 1 kg"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 6,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 0.9,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "vegetales_en_conserva": {
+    "producto_canonico": "Vegetales en conserva",
+    "id_producto": "PRO-026",
+    "aliases": [
+      "vegetales en conserva",
+      "conserva de vegetales"
+    ],
+    "categoria": "Conservas",
+    "tipo_almacenamiento": "Seco",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 365,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar seco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 2.8,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "yogur": {
+    "producto_canonico": "Yogur",
+    "id_producto": "PRO-021",
+    "aliases": [
+      "yogur",
+      "yogurt",
+      "yoghurt",
+      "yogur de mora 1 l"
+    ],
+    "categoria": "Lácteos",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 15,
+    "observacion_alergenos": "Revisar etiqueta de alérgenos",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 1.2,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "yuca": {
+    "producto_canonico": "Yuca",
+    "id_producto": "PRO-015",
+    "aliases": [
+      "yuca",
+      "yuca fresca 1 kg"
+    ],
+    "categoria": "Tubérculos",
+    "tipo_almacenamiento": "Ambiente",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 12,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "Lugar fresco y ventilado",
+    "valor_referencial_usd_kg": {
+      "value": 0.7,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  },
+  "zanahoria": {
+    "producto_canonico": "Zanahoria",
+    "id_producto": "PRO-009",
+    "aliases": [
+      "zanahoria"
+    ],
+    "categoria": "Verduras",
+    "tipo_almacenamiento": "Refrigerado",
+    "unidad_base": "kg",
+    "vida_util_referencial_dias": 14,
+    "observacion_alergenos": "Sin alérgeno declarado",
+    "condicion_almacenamiento": "2–8 °C",
+    "valor_referencial_usd_kg": {
+      "value": 0.65,
+      "currency": "USD",
+      "unit": "kg",
+      "reference_date": null,
+      "source": "base_banco_alimentos_imbabura.xlsm#Productos"
+    }
+  }
+}

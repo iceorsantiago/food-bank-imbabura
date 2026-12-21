@@ -1,0 +1,158 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   KERNEL NUTRITIVO — Hoja de impresión
+   El PDF del reporte se produce imprimiendo esta vista: sin dependencias,
+   con tipografía real (no rasterizada) y texto seleccionable dentro del PDF.
+   Regla del documento impreso: tema claro forzado, sin cromo de aplicación,
+   y ningún corte de página a mitad de una sección o de una fila de tabla.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 13mm 16mm;
+  }
+
+  /* El papel es blanco: el tema oscuro se descarta al imprimir. */
+  :root, :root[data-theme='dark'] {
+    --bg: #ffffff;
+    --bg2: #ffffff;
+    --bg3: #f4f6f2;
+    --bg-inset: #e8ebe4;
+    --border: #d8ddd4;
+    --border-hi: #b9c0b4;
+    --text: #12160f;
+    --text-dim: #454d43;
+    --text-faint: #5f675c;
+    --accent: #1a6a42;
+    --accent-bg: #eaf3ee;
+    --accent-bd: #b6d5c4;
+    --ok: #146132;  --ok-bg: #e9f4ec;
+    --warn: #8f4207; --warn-bg: #fdf1e6;
+    --danger: #981717; --danger-bg: #fdecec;
+    --info: #1a3fa8; --info-bg: #eaeffc;
+    --shadow: none; --shadow-sm: none; --shadow-lg: none;
+    --cat-1: #1a6a42; --cat-2: #1a3fa8; --cat-3: #8f4207; --cat-4: #5b2bb8;
+    --cat-5: #0a5f71; --cat-6: #8a1794; --cat-7: #3f6a0c; --cat-8: #7d2a0e;
+  }
+
+  html { font-size: 10.2pt; }
+  body { background: #fff; color: #12160f; }
+
+  /* Fuera todo el cromo de la aplicación */
+  .sidebar, .topbar, .shell-backdrop, .toasts, .palette-backdrop,
+  .cajon, .cajon-backdrop, .no-print, .skip-link, .tabla-barra, .tabs {
+    display: none !important;
+  }
+  .shell { display: block; }
+  .shell-main { display: block; }
+  .shell-content { padding: 0 !important; }
+
+  /* El documento pasa a ocupar la hoja completa */
+  .doc {
+    max-width: none !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+  }
+
+  .card {
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  /* Cortes de página gobernados por el contenido, no por el azar */
+  .doc-seccion { break-inside: avoid; }
+  .doc-salto   { break-before: page; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  .tabla thead { display: table-header-group; }  /* cabecera repetida por hoja */
+  .tabla tfoot { display: table-footer-group; }
+  .tabla tr { break-inside: avoid; }
+  .grid-kpi { grid-template-columns: repeat(4, 1fr); gap: 7px; }
+  .grid-2, .grid-3 { break-inside: avoid; }
+  figure, svg, .chart { break-inside: avoid; }
+
+  /* Los fondos de estado deben salir impresos: sin ellos las insignias pierden
+     su significado en blanco y negro. */
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+  a { color: var(--text); text-decoration: none; }
+  /* Las referencias externas revelan su destino en papel */
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.72em;
+    color: var(--text-faint);
+    word-break: break-all;
+  }
+  a[href^='#']::after, a[href^='/']::after { content: ''; }
+
+  .kpi { padding: 9px 10px; }
+  .kpi-valor { font-size: 15pt; }
+  .kpi-origen { display: none; }
+
+  /* Pie fijo de cada hoja del reporte */
+  .doc-pie-impresion { display: block !important; }
+}
+
+/* En pantalla el pie de impresión no se muestra */
+.doc-pie-impresion { display: none; }
+
+/* ══ DOCUMENTO EN PANTALLA ════════════════════════════════════════════════
+   Vista de reporte con aspecto de hoja: el usuario ve en pantalla lo mismo
+   que va a salir impreso.                                                   */
+.doc {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 46px 52px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+@media (max-width: 760px) { .doc { padding: 26px 20px 34px; } }
+
+.doc-membrete {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  padding-bottom: 18px;
+  border-bottom: 2px solid var(--accent);
+  flex-wrap: wrap;
+}
+.doc-membrete-marca { display: flex; align-items: center; gap: 11px; }
+.doc-emisor { font-size: 0.93rem; font-weight: 800; letter-spacing: -0.015em; }
+.doc-emisor-sub { font-size: 0.71rem; color: var(--text-faint); }
+.doc-folio { text-align: right; font-size: 0.71rem; color: var(--text-faint); line-height: 1.6; }
+.doc-folio b { display: block; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text); font-weight: 700; }
+
+.doc-titulo { font-size: 1.5rem; margin-top: 24px; letter-spacing: -0.022em; }
+.doc-destinatario { margin-top: 5px; font-size: 0.95rem; color: var(--text-dim); font-weight: 600; }
+.doc-periodo { margin-top: 3px; font-size: 0.81rem; color: var(--text-faint); }
+
+.doc-seccion { margin-top: 30px; }
+.doc-seccion-titulo {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+.doc-parrafo { font-size: 0.87rem; line-height: 1.65; color: var(--text-dim); max-width: 74ch; }
+.doc-parrafo strong { color: var(--text); font-weight: 700; }
+.doc-parrafo + .doc-parrafo { margin-top: 9px; }
+
+.doc-pie {
+  margin-top: 34px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+  font-size: 0.71rem;
+  color: var(--text-faint);
+  line-height: 1.6;
+}

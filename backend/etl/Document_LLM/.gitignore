@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.env
+# Memoria de ejecución (se regenera sola). Los mappings y el catálogo SÍ se versionan.
+ie/catalog_cache.json
+
+# Estado de la demo (se regenera con demo_aprendizaje.py). Los resultados SÍ se versionan.
+demo/memoria/
+demo/benchmark/memoria/

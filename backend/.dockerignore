@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.env
+etl/Document_LLM/
+etl/__pycache__/
+*.md

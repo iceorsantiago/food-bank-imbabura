@@ -1,0 +1,4 @@
+fecha,modelo,prompt,encabezados_evaluados,aciertos_intento_1,aciertos_intento_2,aciertos_intento_3,columnas_falladas,veredicto
+2026-09-19,openai/gpt-oss-20b,COLUMN_MAPPING_PROMPT,7,7,7,7,,por defecto
+2026-09-19,openai/gpt-oss-120b,COLUMN_MAPPING_PROMPT,7,7,7,7,,respaldo
+2026-09-19,qwen/qwen3.8-27b,COLUMN_MAPPING_PROMPT,7,5,5,5,Bultos entregados / Kilos por bulto,ultimo recurso

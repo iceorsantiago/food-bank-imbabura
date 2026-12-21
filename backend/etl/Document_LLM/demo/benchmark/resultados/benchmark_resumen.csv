@@ -1,0 +1,4 @@
+sistema,archivos,segundos_total,peticiones_al_modelo,prompt_tokens,completion_tokens,items,exactitud_pct,errores
+nuestro-frio,7,144.41,10,6207,7528,50,97.2,0
+nuestro-caliente,7,37.78,1,1461,2861,50,97.2,0
+linea-base,7,159.28,7,11400,24451,50,100.0,0

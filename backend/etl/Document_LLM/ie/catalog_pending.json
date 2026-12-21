@@ -1,0 +1,40 @@
+[
+  {
+    "raw_product": "Leche entera 1 l",
+    "normalized_product": "leche entera 1 l",
+    "suggested_product": "Leche entera 1 l",
+    "suggested_metadata": {
+      "categoria": "Lácteos",
+      "tipo_almacenamiento": "Refrigerado",
+      "unidad_base": "kg",
+      "vida_util_referencial_dias": 5,
+      "observacion_alergenos": "Revisar etiqueta de alérgenos",
+      "condicion_almacenamiento": "2-8 °C"
+    },
+    "source_document": "acta_demo.pdf",
+    "status": "pending_review"
+  },
+  {
+    "raw_product": "Pitahaya amarilla 1 kg",
+    "normalized_product": "pitahaya amarilla 1 kg",
+    "suggested_product": "Pitahaya amarilla 1 kg",
+    "suggested_metadata": {
+      "categoria": "Frutas",
+      "tipo_almacenamiento": "Ambiente",
+      "unidad_base": "kg",
+      "vida_util_referencial_dias": 7,
+      "observacion_alergenos": "Sin alérgeno declarado",
+      "condicion_almacenamiento": "Lugar seco, fresco y ventilado"
+    },
+    "source_document": "acta_demo.pdf",
+    "status": "pending_review"
+  },
+  {
+    "raw_product": "Pitahaya amarilla",
+    "normalized_product": "pitahaya amarilla",
+    "suggested_product": null,
+    "suggested_metadata": {},
+    "source_document": "demo.csv",
+    "status": "pending_review"
+  }
+]

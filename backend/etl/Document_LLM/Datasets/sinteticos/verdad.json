@@ -1,0 +1,230 @@
+{
+  "donante_d_panaderia_atuntaqui.xlsx": [
+    {
+      "nombre_organizacion": "Panadería Atuntaqui Cía. Ltda.",
+      "provincia": "Imbabura",
+      "canton": "Atuntaqui",
+      "producto": "Pan",
+      "unidades_recibidas": 120.0,
+      "peso_unitario_kg": 0.45,
+      "valor_referencial_usd_kg": 0.6,
+      "kg_recibidos": 54.0,
+      "temperatura_recepcion_c": 21.0
+    },
+    {
+      "nombre_organizacion": "Panadería Atuntaqui Cía. Ltda.",
+      "provincia": "Imbabura",
+      "canton": "Atuntaqui",
+      "producto": "Galletas",
+      "unidades_recibidas": 200.0,
+      "peso_unitario_kg": 0.25,
+      "valor_referencial_usd_kg": 0.85,
+      "kg_recibidos": 50.0,
+      "temperatura_recepcion_c": 21.0
+    },
+    {
+      "nombre_organizacion": "Panadería Atuntaqui Cía. Ltda.",
+      "provincia": "Imbabura",
+      "canton": "Atuntaqui",
+      "producto": "Harina de maíz",
+      "unidades_recibidas": 40.0,
+      "peso_unitario_kg": 25.0,
+      "valor_referencial_usd_kg": 1.2,
+      "kg_recibidos": 1000,
+      "temperatura_recepcion_c": 21.0
+    },
+    {
+      "nombre_organizacion": "Panadería Atuntaqui Cía. Ltda.",
+      "provincia": "Imbabura",
+      "canton": "Atuntaqui",
+      "producto": "Avena",
+      "unidades_recibidas": 60.0,
+      "peso_unitario_kg": 0.5,
+      "valor_referencial_usd_kg": 1.05,
+      "kg_recibidos": 30.0,
+      "temperatura_recepcion_c": 21.0
+    },
+    {
+      "nombre_organizacion": "Panadería Atuntaqui Cía. Ltda.",
+      "provincia": "Imbabura",
+      "canton": "Atuntaqui",
+      "producto": "Quinua",
+      "unidades_recibidas": 15.0,
+      "peso_unitario_kg": 30.0,
+      "valor_referencial_usd_kg": 3.4,
+      "kg_recibidos": 450,
+      "temperatura_recepcion_c": 21.0
+    }
+  ],
+  "donante_e_finca_urcuqui.pdf": [
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Papa",
+      "unidades_recibidas": 30.0,
+      "peso_unitario_kg": 25.0,
+      "valor_referencial_usd_kg": 0.44,
+      "kg_recibidos": 750,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Yuca",
+      "unidades_recibidas": 18.0,
+      "peso_unitario_kg": 30.0,
+      "valor_referencial_usd_kg": 0.5,
+      "kg_recibidos": 540,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Camote",
+      "unidades_recibidas": 22.0,
+      "peso_unitario_kg": 25.0,
+      "valor_referencial_usd_kg": 0.52,
+      "kg_recibidos": 550,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Zanahoria",
+      "unidades_recibidas": 26.0,
+      "peso_unitario_kg": 20.0,
+      "valor_referencial_usd_kg": 0.38,
+      "kg_recibidos": 520,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Cebolla paiteña",
+      "unidades_recibidas": 14.0,
+      "peso_unitario_kg": 22.0,
+      "valor_referencial_usd_kg": 0.55,
+      "kg_recibidos": 308,
+      "temperatura_recepcion_c": 17.4
+    }
+  ],
+  "donante_f_asociacion_antonio_ante.docx": [
+    {
+      "nombre_organizacion": "Asociación Agrícola Antonio Ante",
+      "provincia": "Imbabura",
+      "canton": "Antonio Ante",
+      "producto": "Brócoli",
+      "unidades_recibidas": 40.0,
+      "peso_unitario_kg": 12.0,
+      "valor_referencial_usd_kg": 0.72,
+      "kg_recibidos": 480,
+      "temperatura_recepcion_c": 6.5
+    },
+    {
+      "nombre_organizacion": "Asociación Agrícola Antonio Ante",
+      "provincia": "Imbabura",
+      "canton": "Antonio Ante",
+      "producto": "Lechuga",
+      "unidades_recibidas": 55.0,
+      "peso_unitario_kg": 8.0,
+      "valor_referencial_usd_kg": 0.45,
+      "kg_recibidos": 440,
+      "temperatura_recepcion_c": 6.5
+    },
+    {
+      "nombre_organizacion": "Asociación Agrícola Antonio Ante",
+      "provincia": "Imbabura",
+      "canton": "Antonio Ante",
+      "producto": "Mora",
+      "unidades_recibidas": 30.0,
+      "peso_unitario_kg": 5.0,
+      "valor_referencial_usd_kg": 2.8,
+      "kg_recibidos": 150,
+      "temperatura_recepcion_c": 6.5
+    },
+    {
+      "nombre_organizacion": "Asociación Agrícola Antonio Ante",
+      "provincia": "Imbabura",
+      "canton": "Antonio Ante",
+      "producto": "Tomate riñón",
+      "unidades_recibidas": 35.0,
+      "peso_unitario_kg": 18.0,
+      "valor_referencial_usd_kg": 0.65,
+      "kg_recibidos": 630,
+      "temperatura_recepcion_c": 6.5
+    },
+    {
+      "nombre_organizacion": "Asociación Agrícola Antonio Ante",
+      "provincia": "Imbabura",
+      "canton": "Antonio Ante",
+      "producto": "Pimiento",
+      "unidades_recibidas": 25.0,
+      "peso_unitario_kg": 10.0,
+      "valor_referencial_usd_kg": 0.8,
+      "kg_recibidos": 250,
+      "temperatura_recepcion_c": 6.5
+    }
+  ],
+  "donante_g_acta_sin_bordes.pdf": [
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Papa",
+      "unidades_recibidas": 30.0,
+      "peso_unitario_kg": 25.0,
+      "valor_referencial_usd_kg": 0.44,
+      "kg_recibidos": 750,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Yuca",
+      "unidades_recibidas": 18.0,
+      "peso_unitario_kg": 30.0,
+      "valor_referencial_usd_kg": 0.5,
+      "kg_recibidos": 540,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Camote",
+      "unidades_recibidas": 22.0,
+      "peso_unitario_kg": 25.0,
+      "valor_referencial_usd_kg": 0.52,
+      "kg_recibidos": 550,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Zanahoria",
+      "unidades_recibidas": 26.0,
+      "peso_unitario_kg": 20.0,
+      "valor_referencial_usd_kg": 0.38,
+      "kg_recibidos": 520,
+      "temperatura_recepcion_c": 17.4
+    },
+    {
+      "nombre_organizacion": "Finca Santa Marta de Urcuquí",
+      "provincia": "Imbabura",
+      "canton": "Urcuquí",
+      "producto": "Cebolla paiteña",
+      "unidades_recibidas": 14.0,
+      "peso_unitario_kg": 22.0,
+      "valor_referencial_usd_kg": 0.55,
+      "kg_recibidos": 308,
+      "temperatura_recepcion_c": 17.4
+    }
+  ]
+}

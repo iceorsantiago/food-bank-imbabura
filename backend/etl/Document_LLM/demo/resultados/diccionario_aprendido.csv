@@ -1,0 +1,12 @@
+fase,archivo,columna_cruda,clave_del_esquema
+1-virgen,donante_a_hacienda_pimampiro.csv,articulo,producto
+1-virgen,donante_a_hacienda_pimampiro.csv,bultos entregados,unidades_recibidas
+1-virgen,donante_a_hacienda_pimampiro.csv,guia de remision,(ninguna)
+1-virgen,donante_a_hacienda_pimampiro.csv,kilos por bulto,peso_unitario_kg
+1-virgen,donante_a_hacienda_pimampiro.csv,organizacion donante,nombre_organizacion
+1-virgen,donante_a_hacienda_pimampiro.csv,temperatura de ingreso,temperatura_recepcion_c
+1-virgen,donante_a_hacienda_pimampiro.csv,valor unitario usd,valor_referencial_usd_kg
+1-virgen,donante_b_supermercado_otavalo.csv,codigo de barras,(ninguna)
+1-virgen,donante_b_supermercado_otavalo.csv,peso neto por unidad kg,peso_unitario_kg
+1-virgen,donante_b_supermercado_otavalo.csv,temp de ingreso c,temperatura_recepcion_c
+1-virgen,donante_b_supermercado_otavalo.csv,und entregadas,unidades_recibidas

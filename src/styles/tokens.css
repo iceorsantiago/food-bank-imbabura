@@ -1,0 +1,204 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   KERNEL NUTRITIVO — Tokens de diseño
+   Dirección: "verde cosecha". Neutros de base con tinte vegetal frío, un solo
+   acento verde (≤10% de la superficie) y la familia ámbar/rojo reservada
+   exclusivamente para merma, caducidad e incidencias — nunca decorativa.
+   Todo token existe en ambos temas. El tema oscuro se activa con
+   data-theme="dark" en <html>.
+   ══════════════════════════════════════════════════════════════════════════ */
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ── Superficies ───────────────────────────────────────────────────────── */
+  --bg:            #f6f7f5;  /* lienzo de la app */
+  --bg2:           #ffffff;  /* tarjetas, tablas, paneles elevados */
+  --bg3:           #edefea;  /* cabeceras de tabla, zonas hundidas */
+  --bg-inset:      #e5e8e1;  /* pistas de barras, slots vacíos */
+  --border:        #e2e5de;
+  --border-hi:     #c8cdc2;
+
+  /* ── Tinta ─────────────────────────────────────────────────────────────── */
+  --text:          #151814;  /* primaria */
+  --text-dim:      #5a6158;  /* secundaria: labels, ayudas */
+  --text-faint:    #767d73;  /* terciaria: metadatos, captions */
+  --text-on-accent:#ffffff;
+
+  /* ── Acento: verde cosecha ─────────────────────────────────────────────── */
+  --accent:        #1f7a4d;
+  --accent-dim:    #17603c;
+  --accent-hi:     #299761;
+  --accent-bg:     rgba(31, 122, 77, 0.08);
+  --accent-bg-hi:  rgba(31, 122, 77, 0.14);
+  --accent-bd:     rgba(31, 122, 77, 0.28);
+
+  /* ── Semánticos de dominio ─────────────────────────────────────────────── */
+  /* ok      → apto, entregado, cerrado, relación activa                      */
+  --ok:            #15803d;
+  --ok-bg:         rgba(21, 128, 61, 0.09);
+  --ok-bd:         rgba(21, 128, 61, 0.22);
+  /* warn    → merma, caducidad próxima, severidad media, en seguimiento      */
+  --warn:          #b45309;
+  --warn-bg:       rgba(180, 83, 9, 0.09);
+  --warn-bd:       rgba(180, 83, 9, 0.22);
+  /* danger  → descarte, rechazo, severidad alta, error de validación         */
+  --danger:        #b91c1c;
+  --danger-bg:     rgba(185, 28, 28, 0.09);
+  --danger-bd:     rgba(185, 28, 28, 0.22);
+  /* info    → trazabilidad, procedencia, referencias cruzadas                */
+  --info:          #1d4ed8;
+  --info-bg:       rgba(29, 78, 216, 0.09);
+  --info-bd:       rgba(29, 78, 216, 0.22);
+  /* neutral → estados sin carga: borrador, no aplica                         */
+  --neutral:       #5a6158;
+  --neutral-bg:    rgba(90, 97, 88, 0.09);
+  --neutral-bd:    rgba(90, 97, 88, 0.22);
+
+  /* ── Serie categórica para gráficos ────────────────────────────────────────
+     Orden fijo, nunca cíclico: la serie 9 se pliega en "Otros", no se inventa
+     un noveno tono. El orden no es estético, es el mecanismo de seguridad para
+     daltonismo, y por eso no se reordena.
+
+     Verificado con scripts/buscar-paleta.mjs sobre la superficie real de la
+     app (#ffffff claro / #121613 oscuro). Los seis controles en verde:
+       banda de luminosidad · piso de croma · ΔE CVD adyacente 8,4 (protan)
+       · piso de visión normal 19,3 · contraste ≥ 3:1 en los ocho.  */
+  --cat-1: #1f7a4d;  /* verde de marca */
+  --cat-2: #2a78d6;
+  --cat-3: #eb6834;
+  --cat-4: #199e70;
+  --cat-5: #c98500;
+  --cat-6: #d55181;
+  --cat-7: #4a3aa7;
+  --cat-8: #e34948;
+
+  /* ── Rampa secuencial: un solo tono, claro → oscuro ────────────────────────
+     Para magnitud (kg, densidad), nunca para identidad. Generada en OKLCH con
+     scripts/buscar-rampa.mjs: luminosidad monótona, salto ΔL ≥ 0,06 y extremo
+     claro a 2,14:1 sobre blanco, para que el primer paso no desaparezca. */
+  --seq-1: #70c294;
+  --seq-2: #49ae7a;
+  --seq-3: #249963;
+  --seq-4: #008250;
+  --seq-5: #006a40;
+  --seq-6: #0e5233;
+
+  /* ── Geometría ─────────────────────────────────────────────────────────── */
+  --radius-sm:  4px;
+  --radius:     7px;
+  --radius-lg:  12px;
+  --radius-pill: 999px;
+
+  /* ── Tipografía ────────────────────────────────────────────────────────── */
+  --font-sans: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', 'Consolas', monospace;
+
+  /* ── Elevación ─────────────────────────────────────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(15, 26, 18, 0.05);
+  --shadow:    0 1px 2px rgba(15, 26, 18, 0.04), 0 2px 8px rgba(15, 26, 18, 0.06);
+  --shadow-lg: 0 12px 32px rgba(15, 26, 18, 0.14);
+
+  /* ── Movimiento ────────────────────────────────────────────────────────── */
+  --t-fast: 0.12s ease;
+  --t:      0.16s ease;
+  --t-slow: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ── Capas ─────────────────────────────────────────────────────────────── */
+  --z-topbar:   100;
+  --z-backdrop: 110;
+  --z-sidebar:  120;  /* sobre el backdrop: el menú debe recibir los toques */
+  --z-drawer:   300;
+  --z-modal:    400;
+  --z-palette:  500;
+  --z-toast:    600;
+
+  /* ── Medidas del shell ─────────────────────────────────────────────────── */
+  --sidebar-w: 246px;
+  --topbar-h:  58px;
+}
+
+/* ══ TEMA OSCURO ══════════════════════════════════════════════════════════
+   No es el claro invertido: los acentos suben en luminosidad y bajan en
+   saturación para no vibrar sobre fondos casi negros, y los fondos de estado
+   ganan opacidad porque un 9% sobre negro es invisible.                     */
+:root[data-theme='dark'] {
+  --bg:            #0b0e0c;
+  --bg2:           #121613;
+  --bg3:           #1a1f1b;
+  --bg-inset:      #232922;
+  --border:        #2a312c;
+  --border-hi:     #3c453e;
+
+  --text:          #e8ede8;
+  --text-dim:      #9ba69d;
+  --text-faint:    #6c776f;
+  --text-on-accent:#06110b;
+
+  --accent:        #4bbf87;
+  --accent-dim:    #3fa974;
+  --accent-hi:     #6ad3a1;
+  --accent-bg:     rgba(75, 191, 135, 0.13);
+  --accent-bg-hi:  rgba(75, 191, 135, 0.2);
+  --accent-bd:     rgba(75, 191, 135, 0.32);
+
+  --ok:            #4ade80;
+  --ok-bg:         rgba(74, 222, 128, 0.12);
+  --ok-bd:         rgba(74, 222, 128, 0.28);
+  --warn:          #fb923c;
+  --warn-bg:       rgba(251, 146, 60, 0.12);
+  --warn-bd:       rgba(251, 146, 60, 0.28);
+  --danger:        #f87171;
+  --danger-bg:     rgba(248, 113, 113, 0.12);
+  --danger-bd:     rgba(248, 113, 113, 0.28);
+  --info:          #60a5fa;
+  --info-bg:       rgba(96, 165, 250, 0.12);
+  --info-bd:       rgba(96, 165, 250, 0.28);
+  --neutral:       #9ba69d;
+  --neutral-bg:    rgba(155, 166, 157, 0.12);
+  --neutral-bd:    rgba(155, 166, 157, 0.28);
+
+  /* El tema oscuro no es el claro invertido: son pasos elegidos y validados
+     contra la superficie oscura. Mismo orden de tonos, distinta luminosidad.
+     ΔE CVD adyacente 8,4 · visión normal 19,3 · contraste ≥ 3:1 en los ocho. */
+  --cat-1: #3fa974;
+  --cat-2: #3987e5;
+  --cat-3: #d95926;
+  --cat-4: #199e70;
+  --cat-5: #c98500;
+  --cat-6: #d55181;
+  --cat-7: #9085e9;
+  --cat-8: #e66767;
+
+  /* La rampa secuencial invierte su ancla en oscuro: el paso 1 es el más
+     tenue respecto del fondo, que aquí es el más oscuro, no el más claro. */
+  --seq-1: #23784f;
+  --seq-2: #0c935c;
+  --seq-3: #00ad6c;
+  --seq-4: #2bc681;
+  --seq-5: #58dd9a;
+  --seq-6: #87f2b7;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow:    0 1px 3px rgba(0, 0, 0, 0.5), 0 4px 16px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.62);
+}
+
+/* Activos que cambian con el tema */
+:root[data-theme='dark'] .solo-claro { display: none; }
+:root:not([data-theme='dark']) .solo-oscuro { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0s; --t: 0s; --t-slow: 0s; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

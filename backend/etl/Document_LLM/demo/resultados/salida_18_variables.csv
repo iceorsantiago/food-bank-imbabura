@@ -1,0 +1,31 @@
+archivo_origen,nombre_organizacion,provincia,canton,email,area_contacto,codigo_qr,categoria,producto,tipo_almacenamiento,unidad_base,vida_util_referencial_dias,valor_referencial_usd_kg,observacion_alergenos,condicion_almacenamiento,kg_recibidos,unidades_recibidas,peso_unitario_kg,temperatura_recepcion_c
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Tubérculos,Papa,Ambiente,kg,25,0.42,Sin alérgeno declarado,Lugar fresco y ventilado,1000.0,40.0,25.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Verduras,Zanahoria,Refrigerado,kg,14,0.38,Sin alérgeno declarado,2–8 °C,500.0,25.0,20.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Verduras,Cebolla paiteña,Ambiente,kg,18,0.55,Sin alérgeno declarado,Lugar fresco y ventilado,396.0,18.0,22.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Granos,Fréjol,Seco,kg,180,1.8,Sin alérgeno declarado,Lugar seco y ventilado,540.0,12.0,45.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Verduras,Tomate riñón,Refrigerado,kg,6,0.65,Sin alérgeno declarado,2–8 °C,540.0,30.0,18.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Frutas,Melloco morado,Refrigerado,kg,7,0.9,Sin alérgeno declarado,2-8 °C,135.0,9.0,15.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Verduras,Brócoli,Refrigerado,kg,6,0.72,Sin alérgeno declarado,2–8 °C,168.0,14.0,12.0,6.0
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Verduras,Lechuga,Refrigerado,kg,4,0.45,Sin alérgeno declarado,2–8 °C,160.0,20.0,8.0,6.0
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Tubérculos,Camote,Ambiente,kg,20,0.5,Sin alérgeno declarado,Lugar fresco y ventilado,400.0,16.0,25.0,18.5
+donante_a_hacienda_pimampiro.csv,Hacienda La Pimampireña,Imbabura,Pimampiro,NaN,NaN,NaN,Cereales y derivados,Chocho pelado 500 g,Seco,kg,180,2.1,Sin alérgeno declarado,Lugar seco y ventilado,17.5,35.0,0.5,6.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Lácteos,Leche UHT,Ambiente,kg,60,0.95,Revisar etiqueta de alérgenos,Lugar fresco y ventilado,240.0,240.0,1.0,4.2
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Lácteos,Yogur,Refrigerado,kg,15,1.4,Revisar etiqueta de alérgenos,2–8 °C,162.0,180.0,0.9,4.2
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Lácteos,Queso fresco,Refrigerado,kg,10,3.2,Revisar etiqueta de alérgenos,2–8 °C,45.0,90.0,0.5,4.2
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Conservas,Atún en lata,Seco,kg,365,1.15,Sin alérgeno declarado,Lugar seco y ventilado,108.0,600.0,0.18,20.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Panificados,Galletas,Seco,kg,90,0.8,Revisar etiqueta de alérgenos,Lugar seco y ventilado,112.5,450.0,0.25,20.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Aceites,Aceite vegetal,Seco,kg,240,2.35,Sin alérgeno declarado,Lugar seco y ventilado,120.0,120.0,1.0,20.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Azúcares y dulces,Panela granulada,Seco,kg,365,1.1,Sin alérgeno declarado,Lugar seco y ventilado,80.0,80.0,1.0,20.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Harinas,Avena,Seco,kg,180,1.05,Sin alérgeno declarado,Lugar seco y ventilado,75.0,150.0,0.5,20.0
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Bebidas,Jugo pasteurizado,Refrigerado,kg,20,1.25,Sin alérgeno declarado,2–8 °C,200.0,200.0,1.0,4.2
+donante_b_supermercado_otavalo.csv,Supermercado Otavalo S.A.,Imbabura,Otavalo,NaN,NaN,NaN,Panificados,Pan,Ambiente,kg,3,0.6,Revisar etiqueta de alérgenos,Lugar fresco y ventilado,135.0,300.0,0.45,20.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Granos,Quinua,Seco,kg,180,3.4,Sin alérgeno declarado,Lugar seco y ventilado,660.0,22.0,30.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Granos,Lenteja,Seco,kg,180,1.95,Sin alérgeno declarado,Lugar seco y ventilado,1260.0,28.0,45.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Harinas,Harina de maíz,Seco,kg,180,1.2,Sin alérgeno declarado,Lugar seco y ventilado,875.0,35.0,25.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Tubérculos,Yuca,Ambiente,kg,12,0.48,Sin alérgeno declarado,Lugar fresco y ventilado,600.0,20.0,30.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Frutas,Banano,Ambiente,kg,5,0.35,Sin alérgeno declarado,Lugar fresco y ventilado,1080.0,60.0,18.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Frutas,Mora,Refrigerado,kg,4,2.8,Sin alérgeno declarado,2–8 °C,75.0,15.0,5.0,5.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Frutas,Tomate de árbol,Refrigerado,kg,7,1.15,Sin alérgeno declarado,2–8 °C,216.0,18.0,12.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Frutas,Aguacate,Ambiente,kg,6,1.6,Sin alérgeno declarado,Lugar fresco y ventilado,384.0,24.0,16.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Frutas,Naranja,Ambiente,kg,10,0.4,Sin alérgeno declarado,Lugar fresco y ventilado,900.0,45.0,20.0,19.0
+donante_c_cooperativa_cotacachi.csv,Cooperativa Agrícola Cotacachi,Imbabura,Cotacachi,NaN,NaN,NaN,Granos,Arroz,Seco,kg,180,1.05,Sin alérgeno declarado,Lugar seco y ventilado,2250.0,50.0,45.0,19.0

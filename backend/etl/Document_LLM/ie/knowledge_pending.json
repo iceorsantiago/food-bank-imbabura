@@ -1,0 +1,9 @@
+[
+  {
+    "kind": "COLUMN_MAPPING",
+    "source": "Peso x unidad",
+    "proposed": "campo_inventado",
+    "reason": "destino fuera del esquema",
+    "status": "pending_review"
+  }
+]

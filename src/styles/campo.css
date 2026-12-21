@@ -1,0 +1,332 @@
+/* ══ MODO BODEGA ═══════════════════════════════════════════════════════════
+   Las pantallas de escaneo, pensadas para un teléfono en una mano.
+
+   Se diseñan primero a 390 px y crecen desde ahí, al revés que el resto de la
+   aplicación: quien las usa está de pie junto a una caja, no sentado. De ahí
+   las tres reglas que gobiernan todo lo de abajo:
+     · ningún objetivo táctil baja de 48 px de alto;
+     · la acción va anclada al pulgar, no al final del desplazamiento;
+     · el texto de dato no baja de 15 px, que es lo que se lee a un brazo.
+   ════════════════════════════════════════════════════════════════════════ */
+
+.campo {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+/* ── Barra superior ─────────────────────────────────────────────────────── */
+.campo-barra {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+}
+.campo-marca,
+.campo-salir {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
+  color: var(--text-dim);
+}
+.campo-marca { background: var(--accent); color: var(--text-on-accent); }
+.campo-salir:hover { background: var(--bg3); color: var(--text); }
+.campo-barra-texto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+.campo-barra-texto strong {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.campo-barra-texto span { font-size: 0.74rem; color: var(--text-faint); }
+
+/* ── Cuerpo ─────────────────────────────────────────────────────────────── */
+.campo-cuerpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 12px 24px;
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+}
+/* Hueco para que la acción anclada no tape la última tarjeta. */
+.campo-cuerpo-lote { padding-bottom: 148px; }
+.campo-centrado {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text-dim);
+  gap: 10px;
+}
+.campo-vacio-titulo { font-size: 1.05rem; font-weight: 700; color: var(--text); }
+.campo-vacio-texto { font-size: 0.9rem; max-width: 34ch; }
+
+/* ── Escáner ────────────────────────────────────────────────────────────── */
+.campo-escaner {
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+  padding: 22px 16px;
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+  background: var(--bg2);
+}
+.campo-escaner .btn { min-height: 52px; font-size: 1rem; padding-inline: 22px; }
+.campo-pista {
+  font-size: 0.82rem;
+  color: var(--text-faint);
+  text-align: center;
+  max-width: 32ch;
+}
+
+/* ── Entrada manual ─────────────────────────────────────────────────────── */
+.campo-manual { display: grid; gap: 7px; }
+.campo-etiqueta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.campo-fila { display: flex; gap: 8px; }
+.campo-input {
+  flex: 1;
+  min-height: 50px;
+  /* 16 px evita que iOS haga zoom al enfocar el campo. */
+  font-size: 1rem;
+}
+.campo-boton { min-height: 50px; padding-inline: 20px; }
+.campo-boton-ancho { width: 100%; min-height: 54px; font-size: 1rem; justify-content: center; }
+.campo-error { font-size: 0.85rem; color: var(--danger); }
+
+/* ── Lista de lotes recientes ───────────────────────────────────────────── */
+.campo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.campo-contador {
+  margin-left: auto;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.76rem;
+  color: var(--text-dim);
+}
+.campo-recientes { display: grid; gap: 9px; }
+.campo-lista { display: grid; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.campo-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 64px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg2);
+  color: inherit;
+}
+.campo-item:hover { border-color: var(--accent); }
+.campo-item-icono {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+.campo-item-texto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.3;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+.campo-item-texto strong { font-size: 0.95rem; color: var(--text); }
+.campo-pastilla {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.campo-pastilla small { font-size: 0.64rem; font-weight: 500; opacity: 0.75; }
+.campo-pastilla.es-hecho { background: var(--ok-bg); color: var(--ok); }
+.campo-pastilla.es-pendiente { background: var(--bg3); color: var(--text-faint); }
+
+/* ── Tarjetas de la ficha ───────────────────────────────────────────────── */
+.campo-tarjeta {
+  display: grid;
+  gap: 11px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg2);
+}
+.campo-datos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px 14px;
+  margin: 0;
+}
+.campo-datos > div { display: grid; gap: 2px; min-width: 0; }
+.campo-dato-ancho { grid-column: 1 / -1; }
+.campo-datos dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.campo-datos dd {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.campo-dato-fuerte { font-size: 1.15rem !important; font-weight: 800 !important; }
+
+/* ── Los cinco pasos ────────────────────────────────────────────────────── */
+.campo-pasos { display: grid; gap: 0; list-style: none; padding: 0; margin: 0; }
+.campo-paso {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 9px 0 9px 2px;
+}
+/* El hilo que une los pasos; no se dibuja debajo del último. */
+.campo-paso:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 32px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--border);
+}
+.campo-paso.es-hecho:not(:last-child)::before { background: var(--ok); }
+.campo-paso-marca {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--bg2);
+  color: transparent;
+}
+.campo-paso.es-hecho .campo-paso-marca {
+  border-color: var(--ok);
+  background: var(--ok);
+  color: var(--text-on-accent);
+}
+.campo-paso.es-siguiente .campo-paso-marca {
+  border-color: var(--accent);
+  border-style: dashed;
+}
+.campo-paso-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.35;
+  padding-top: 2px;
+}
+.campo-paso-texto strong { font-size: 0.95rem; }
+.campo-paso-texto span { font-size: 0.8rem; color: var(--text-faint); }
+.campo-paso:not(.es-hecho):not(.es-siguiente) .campo-paso-texto strong { color: var(--text-faint); }
+.campo-paso.es-siguiente .campo-paso-texto strong { color: var(--accent); }
+
+/* ── Etiqueta QR ────────────────────────────────────────────────────────── */
+.campo-tarjeta-qr { justify-items: center; }
+.etiqueta-qr { display: grid; justify-items: center; gap: 9px; }
+.etiqueta-qr-marco {
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+.etiqueta-qr-marco img { display: block; border-radius: 8px; }
+.etiqueta-qr-id { font-size: 0.85rem; font-weight: 700; }
+/* Descargar la etiqueta es una acción de dedo como cualquier otra. */
+.etiqueta-qr .btn { min-height: 48px; padding-inline: 18px; }
+
+/* ── Acción anclada ─────────────────────────────────────────────────────── */
+.campo-accion {
+  position: sticky;
+  bottom: 0;
+  z-index: 6;
+  display: grid;
+  gap: 9px;
+  padding: 12px 12px calc(12px + env(safe-area-inset-bottom));
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -10px 26px rgb(0 0 0 / 7%);
+}
+.campo-accion-completa {
+  grid-auto-flow: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ok);
+}
+.campo-aviso {
+  padding: 11px 13px;
+  border-radius: 11px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.campo-aviso.es-ok { background: var(--ok-bg); color: var(--ok); }
+.campo-aviso.es-warn { background: var(--warn-bg); color: var(--warn); }
+.campo-aviso.es-danger { background: var(--danger-bg); color: var(--danger); }
+
+/* ── Pantallas anchas ───────────────────────────────────────────────────── */
+@media (min-width: 720px) {
+  .campo-cuerpo { padding: 20px 20px 32px; gap: 16px; }
+  .campo-cuerpo-lote { padding-bottom: 20px; }
+  .campo-datos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* Con sitio, la acción deja de flotar y vuelve al flujo del documento. */
+  .campo-accion {
+    position: static;
+    max-width: 640px;
+    width: 100%;
+    margin: 0 auto 28px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: none;
+  }
+}

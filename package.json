@@ -1,0 +1,50 @@
+{
+  "name": "kernel-nutritivo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "oxlint src/",
+    "test": "node --test tests/frontend/*.test.mjs",
+    "test:backend": "python3 -m pytest tests/backend -q",
+    "humo": "node scripts/smoke.mjs salida",
+    "verificar": "node scripts/revisar-pantallas.mjs capturas",
+    "verificar:movil": "node scripts/revisar-pantallas.mjs capturas --movil",
+    "verificar:flujo": "node scripts/verificar-flujo.mjs",
+    "verificar:oscuro": "node scripts/revisar-pantallas.mjs capturas --tema=dark",
+    "verificar:acceso": "node scripts/verificar-acceso.mjs capturas",
+    "verificar:alcance": "node scripts/verificar-alcance.mjs",
+    "verificar:automatizacion": "node scripts/verificar-automatizacion.mjs salida/descargas",
+    "verificar:datos": "node scripts/verificar-e2e-db.mjs salida",
+    "verificar:checkpoints": "node scripts/verificar-checkpoints.mjs",
+    "verificar:todo": "npm run lint && npm test && npm run verificar:datos && npm run verificar:acceso && npm run verificar:alcance && npm run verificar:automatizacion && npm run verificar:etiqueta && npm run verificar:checkpoints && npm run verificar:flujo && npm run verificar",
+    "capturas": "node scripts/capturas-presentacion.mjs capturas/presentacion",
+    "capturas:oscuro": "node scripts/capturas-presentacion.mjs capturas/presentacion-oscuro --oscuro",
+    "verificar:etiqueta": "node scripts/verificar-etiqueta-qr.mjs salida/etiquetas"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.4",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "oxlint": "^1.81.0",
+    "puppeteer-core": "^25.11.0",
+    "vite": "^8.3.0"
+  },
+  "description": "Food traceability and automatic impact reporting for the Imbabura Food Bank (hackathon prototype)",
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "license": "MIT"
+}

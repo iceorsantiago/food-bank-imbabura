@@ -1,0 +1,63 @@
+services:
+  db:
+    image: postgres:16
+    container_name: kernel_nutritivo_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kernel_nutritivo
+      POSTGRES_USER: kernel
+      POSTGRES_PASSWORD: kernel_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - kernel_nutritivo_pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kernel -d kernel_nutritivo"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  etl:
+    build: .
+    container_name: kernel_nutritivo_etl
+    command: ["python", "etl/import_from_excel.py", "--workbook",
+              "/data/base_banco_alimentos_imbabura.xlsm"]
+    volumes:
+      - ../data:/data:ro
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://kernel:kernel_dev_password@db:5432/kernel_nutritivo}
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  api:
+    build: .
+    container_name: kernel_nutritivo_api
+    command: ["flask", "--app", "api.app", "run", "--host", "0.0.0.0", "-p", "8000"]
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://kernel:kernel_dev_password@db:5432/kernel_nutritivo}
+    depends_on:
+      db:
+        condition: service_healthy
+      etl:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://localhost:8000/api/salud')\""]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  kernel_nutritivo_pgdata:

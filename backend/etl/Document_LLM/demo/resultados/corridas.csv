@@ -1,0 +1,7 @@
+fase,archivo,columnas_desconocidas_al_entrar,llamadas_al_modelo,mappings_aprendidos,items_extraidos,kg_totales,tamano_diccionario,unknown_products
+1-virgen,donante_a_hacienda_pimampiro.csv,7,1,7,10,3856.5,102,2
+1-virgen,donante_b_supermercado_otavalo.csv,4,1,4,10,1277.5,106,1
+1-virgen,donante_c_cooperativa_cotacachi.csv,0,0,0,10,8300.0,106,0
+2-entrenado,donante_a_hacienda_pimampiro.csv,0,0,0,10,3856.5,106,2
+2-entrenado,donante_b_supermercado_otavalo.csv,0,0,0,10,1277.5,106,1
+2-entrenado,donante_c_cooperativa_cotacachi.csv,0,0,0,10,8300.0,106,0

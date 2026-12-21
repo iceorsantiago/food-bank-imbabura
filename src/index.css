@@ -1,0 +1,9 @@
+/* Kernel Nutritivo — orden de capas: tokens → base → componentes → impresión.
+   La impresión va al final porque sobreescribe tokens a propósito. */
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/components.css';
+@import './styles/experience.css';
+@import './styles/acceso.css';
+@import './styles/campo.css';
+@import './styles/print.css';

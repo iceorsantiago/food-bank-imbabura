@@ -1,0 +1,991 @@
+﻿ID_Producto,Nombre_Producto,Categoria,ID_Proveedor,Nombre_Proveedor,Cantidad_Stock,Nivel_Reorden,Cantidad_Reorden,Precio_Unitario_USD,Fecha_Recepcion,Fecha_Ultimo_Pedido,Fecha_Caducidad,Ubicacion_Bodega,Volumen_Ventas,Rotacion_Inventario,Estado
+EC-P00001,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,22,72,70,3.85,2024-08-16,2024-06-29,2024-09-19,Ambato - Huachi Grande,32,19,Descontinuado
+EC-P00002,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,45,77,2,17.8,2024-11-01,2024-05-29,2024-05-08,Santo Domingo - Vía Quevedo,85,1,Descontinuado
+EC-P00003,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,30,38,83,5.55,2024-08-03,2024-06-10,2024-09-22,Guayaquil - Vía a Daule,31,34,Pendiente de reposición
+EC-P00004,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,12,59,62,1.44,2024-12-08,2025-02-19,2024-04-17,Manta - Los Esteros,95,99,Activo
+EC-P00005,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,37,30,74,3.98,2024-07-03,2024-10-11,2024-10-05,Ibarra - El Olivo,62,25,Pendiente de reposición
+EC-P00006,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,55,33,14,1.8,2024-12-03,2024-05-26,2024-09-05,Cuenca - Parque Industrial,34,62,Descontinuado
+EC-P00007,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,96,52,16,2.66,2024-03-18,2024-05-07,2024-06-20,Loja - Carigán,67,13,Activo
+EC-P00008,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,44,90,17,2.75,2025-02-03,2024-04-09,2025-02-05,Quito - Calderon,21,91,Descontinuado
+EC-P00009,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,91,84,11,2.46,2024-12-04,2024-06-02,2025-01-08,Ambato - Huachi Grande,56,90,Activo
+EC-P00010,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,43,10,15,0.85,2024-11-18,2024-11-14,2024-07-08,Santo Domingo - Vía Quevedo,27,69,Activo
+EC-P00011,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,62,81,91,1.42,2024-12-18,2024-05-24,2025-01-07,Guayaquil - Vía a Daule,100,42,Descontinuado
+EC-P00012,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,91,98,6,1.85,2024-10-19,2024-12-11,2024-10-14,Manta - Los Esteros,100,20,Pendiente de reposición
+EC-P00013,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,26,79,31,2.88,2024-12-13,2025-02-09,2024-07-18,Ibarra - El Olivo,47,41,Descontinuado
+EC-P00014,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,95,50,76,3.98,2024-04-05,2024-09-21,2024-05-06,Cuenca - Parque Industrial,69,5,Activo
+EC-P00015,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,54,26,16,6.18,2024-03-11,2024-06-30,2024-06-14,Loja - Carigán,63,97,Activo
+EC-P00016,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,94,13,15,7.46,2024-02-27,2024-04-02,2024-10-05,Quito - Calderon,20,24,Pendiente de reposición
+EC-P00017,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,27,93,88,1.65,2024-11-16,2024-03-09,,Ambato - Huachi Grande,66,13,Activo
+EC-P00018,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,49,49,26,6.56,2024-09-10,2024-05-19,2024-07-01,Santo Domingo - Vía Quevedo,78,61,Descontinuado
+EC-P00019,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,55,93,84,17.1,2024-05-29,2024-11-08,2024-05-05,Guayaquil - Vía a Daule,46,84,Activo
+EC-P00020,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,65,61,82,1.78,2024-05-31,2025-02-08,2024-12-28,Manta - Los Esteros,29,11,Pendiente de reposición
+EC-P00021,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,72,70,99,2.31,2024-10-07,2024-05-28,2024-06-22,Ibarra - El Olivo,82,32,Descontinuado
+EC-P00022,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,49,73,48,11.52,2024-08-17,2024-10-01,2024-09-03,Cuenca - Parque Industrial,52,62,Activo
+EC-P00023,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,81,99,28,1.99,2024-09-30,2025-02-14,2024-04-25,Loja - Carigán,20,85,Descontinuado
+EC-P00024,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,46,55,1.03,2024-04-09,2024-03-06,2024-08-12,Quito - Calderon,73,63,Activo
+EC-P00025,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,63,4,85,12.78,2024-12-21,2025-01-13,2024-09-30,Ambato - Huachi Grande,59,71,Activo
+EC-P00026,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,31,43,80,1.65,2024-05-28,2025-02-22,2024-05-30,Santo Domingo - Vía Quevedo,46,78,Pendiente de reposición
+EC-P00027,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,97,88,81,0.66,2024-11-05,2024-07-07,2024-06-26,Guayaquil - Vía a Daule,97,18,Descontinuado
+EC-P00028,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,72,87,39,5.13,2024-06-24,2025-02-24,2024-03-17,Manta - Los Esteros,94,57,Activo
+EC-P00029,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,16,9,32,4.45,2024-07-16,2024-08-21,2025-02-07,Ibarra - El Olivo,50,98,Pendiente de reposición
+EC-P00030,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,77,20,5,4.16,2024-08-18,2024-11-19,2024-12-20,Cuenca - Parque Industrial,61,62,Descontinuado
+EC-P00031,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,19,36,72,1.68,2024-05-03,2024-03-28,2024-03-06,Loja - Carigán,31,81,Pendiente de reposición
+EC-P00032,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,18,52,22,3.48,2024-08-23,2024-10-13,2024-09-28,Quito - Calderon,42,32,Pendiente de reposición
+EC-P00033,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,47,48,73,6.18,2024-08-13,2024-06-28,2024-03-05,Ambato - Huachi Grande,42,51,Descontinuado
+EC-P00034,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,77,45,75,31.95,2024-11-05,2024-08-19,,Santo Domingo - Vía Quevedo,25,37,Descontinuado
+EC-P00035,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,46,28,73,9.9,2024-05-28,2024-10-28,2024-12-26,Guayaquil - Vía a Daule,65,57,Descontinuado
+EC-P00036,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,39,22,73,1.64,2024-06-11,2024-07-23,2024-10-28,Manta - Los Esteros,60,2,Activo
+EC-P00037,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,75,69,100,3.85,2024-07-11,2025-01-19,2025-02-16,Ibarra - El Olivo,43,18,Pendiente de reposición
+EC-P00038,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,48,48,39,3.07,2024-03-17,2025-01-25,2024-10-30,Cuenca - Parque Industrial,51,50,Descontinuado
+EC-P00039,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,61,90,26,2.31,2024-12-22,2024-09-07,2024-09-19,Loja - Carigán,79,84,Descontinuado
+EC-P00040,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,60,90,85,2.88,2025-01-21,2024-03-20,2024-08-24,Quito - Calderon,47,9,Descontinuado
+EC-P00041,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,24,55,51,4.97,2024-04-26,2025-02-24,2024-11-25,Ambato - Huachi Grande,39,15,Descontinuado
+EC-P00042,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,12,7,48,2.37,2024-06-24,2024-12-25,2024-06-05,Santo Domingo - Vía Quevedo,66,4,Descontinuado
+EC-P00043,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,84,13,88,15.97,2025-01-26,2024-12-04,2024-07-22,Guayaquil - Vía a Daule,25,34,Pendiente de reposición
+EC-P00044,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,51,100,70,3.3,2024-04-30,2024-10-21,2024-09-22,Manta - Los Esteros,40,21,Descontinuado
+EC-P00045,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,65,36,37,2.87,2024-04-21,2024-06-12,2025-01-24,Ibarra - El Olivo,32,70,Pendiente de reposición
+EC-P00046,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,67,88,32,1.28,2024-04-06,2024-05-01,2024-11-17,Cuenca - Parque Industrial,66,42,Descontinuado
+EC-P00047,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,14,74,71,1.33,2024-08-18,2024-11-22,2024-05-16,Loja - Carigán,37,22,Descontinuado
+EC-P00048,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,45,24,61,5.55,2025-01-21,2025-02-07,2025-02-15,Quito - Calderon,44,34,Pendiente de reposición
+EC-P00049,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,92,46,13,4.8,2024-07-28,2024-10-18,2024-03-26,Ambato - Huachi Grande,24,75,Descontinuado
+EC-P00050,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,41,84,90,3.98,2025-01-28,2024-11-28,2024-11-12,Santo Domingo - Vía Quevedo,42,65,Activo
+EC-P00051,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,41,36,78,4.63,2024-07-04,2024-10-04,,Guayaquil - Vía a Daule,38,75,Pendiente de reposición
+EC-P00052,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,85,45,71,3.19,2024-03-20,2024-12-28,2025-02-02,Manta - Los Esteros,95,72,Descontinuado
+EC-P00053,Yogur de mora 1 l,Lácteos,EC-S006,,44,80,84,3.74,2024-08-30,2024-10-17,2024-03-05,Ibarra - El Olivo,96,68,Descontinuado
+EC-P00054,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,92,87,84,2.05,2024-10-19,2024-06-14,2024-05-22,Cuenca - Parque Industrial,61,31,Pendiente de reposición
+EC-P00055,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,62,89,18,10.26,2024-03-12,2025-02-12,2024-11-28,Loja - Carigán,35,36,Activo
+EC-P00056,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,26,18,62,2.22,2024-07-28,2024-07-21,2025-02-02,Quito - Calderon,57,86,Descontinuado
+EC-P00057,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,59,78,6,4.16,2024-11-03,2024-06-10,2024-11-26,Ambato - Huachi Grande,32,3,Activo
+EC-P00058,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,88,37,61,2.78,2025-02-03,2024-11-13,2024-03-19,Santo Domingo - Vía Quevedo,63,35,Descontinuado
+EC-P00059,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,91,59,49,5.97,2024-10-23,2024-04-05,2024-06-26,Guayaquil - Vía a Daule,30,63,Activo
+EC-P00060,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,28,17,28,6.18,2024-10-24,2024-08-20,2024-08-27,Manta - Los Esteros,38,25,Activo
+EC-P00061,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,51,60,98,1.6,2024-05-01,2024-12-12,2024-09-26,Ibarra - El Olivo,44,95,Descontinuado
+EC-P00062,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,46,27,76,5.5,2024-09-15,2024-09-23,2025-01-13,Cuenca - Parque Industrial,64,96,Activo
+EC-P00063,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,82,65,69,3.65,2024-04-11,2024-11-12,2024-08-08,Loja - Carigán,30,78,Pendiente de reposición
+EC-P00064,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,100,92,26,5.13,2024-05-05,2025-01-23,2025-02-16,Quito - Calderon,84,9,Activo
+EC-P00065,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,51,53,88,5.34,2025-01-31,2024-06-30,2024-09-24,Ambato - Huachi Grande,54,59,Descontinuado
+EC-P00066,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,61,43,29,13.87,2025-02-03,2024-10-25,2024-03-03,Santo Domingo - Vía Quevedo,67,6,Descontinuado
+EC-P00067,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,99,87,10,24.0,2024-12-08,2024-02-29,2024-03-17,Guayaquil - Vía a Daule,93,70,Activo
+EC-P00068,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,13,60,100,1.79,2024-07-18,2025-01-16,,Manta - Los Esteros,44,32,Pendiente de reposición
+EC-P00069,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,45,63,75,7.21,2025-01-28,2024-11-20,2025-02-09,Ibarra - El Olivo,83,5,Descontinuado
+EC-P00070,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,73,87,46,4.26,2024-09-24,2025-01-15,2024-05-11,Cuenca - Parque Industrial,47,67,Descontinuado
+EC-P00071,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,39,21,5,3.3,2024-11-24,2024-05-01,2025-01-08,,51,98,Pendiente de reposición
+EC-P00072,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,29,72,96,9.84,2024-05-03,2024-11-26,2025-01-09,Quito - Calderon,85,52,Activo
+EC-P00073,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,12,60,73,3.42,2025-02-03,2024-03-16,2024-09-01,Ambato - Huachi Grande,20,35,Descontinuado
+EC-P00074,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,96,33,72,3.96,2024-03-10,2024-05-16,2024-07-12,Santo Domingo - Vía Quevedo,74,100,Activo
+EC-P00075,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,35,92,74,1.85,2024-11-25,2025-02-03,2024-11-14,Guayaquil - Vía a Daule,76,32,Activo
+EC-P00076,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,89,34,15,5.76,2024-12-31,2024-03-08,2024-08-24,Manta - Los Esteros,60,2,Descontinuado
+EC-P00077,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,60,36,28,4.48,2024-06-30,2024-09-18,2024-12-20,Ibarra - El Olivo,26,29,Activo
+EC-P00078,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,20,34,74,4.63,2024-09-21,2024-10-24,2025-02-15,Cuenca - Parque Industrial,50,83,Descontinuado
+EC-P00079,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,28,40,27,1.28,2024-12-14,2024-07-29,2024-10-27,Loja - Carigán,30,56,Activo
+EC-P00080,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,20,55,15,2.75,2024-12-09,2024-04-12,2024-09-09,Quito - Calderon,86,61,Pendiente de reposición
+EC-P00081,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,38,93,61,4.92,2024-12-10,2024-07-15,2024-08-30,Ambato - Huachi Grande,67,100,Activo
+EC-P00082,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,99,1,4,2.56,2024-12-13,2025-01-27,2024-08-19,Santo Domingo - Vía Quevedo,50,53,Pendiente de reposición
+EC-P00083,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,92,52,80,2.22,2024-06-03,2024-10-22,2024-03-21,Guayaquil - Vía a Daule,72,96,Descontinuado
+EC-P00084,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,41,29,76,2.22,2024-02-26,2024-09-13,2024-10-01,Manta - Los Esteros,59,4,Descontinuado
+EC-P00085,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,44,67,48,5.76,2024-09-05,2024-09-21,,Ibarra - El Olivo,90,11,Activo
+EC-P00086,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,47,7,63,1.99,2024-05-18,2024-09-20,2024-04-30,Cuenca - Parque Industrial,29,20,Pendiente de reposición
+EC-P00087,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,21,63,65,1.54,2024-10-08,2024-11-10,2025-02-22,Loja - Carigán,38,73,Descontinuado
+EC-P00088,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,85,33,50,1.92,2024-03-06,2024-07-15,2025-01-21,Quito - Calderon,64,38,Descontinuado
+EC-P00089,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,29,4,17,8.8,2025-01-19,2024-11-13,2024-06-17,Ambato - Huachi Grande,59,52,Activo
+EC-P00090,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,64,21,13,3.28,2025-01-30,2024-10-11,2024-11-16,Santo Domingo - Vía Quevedo,51,26,Pendiente de reposición
+EC-P00091,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,66,40,96,8.55,2024-02-28,2024-06-22,2025-02-06,Guayaquil - Vía a Daule,24,61,Activo
+EC-P00092,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,75,81,17,4.45,2024-07-09,2025-02-17,2025-02-20,Manta - Los Esteros,69,38,Activo
+EC-P00093,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,53,63,2,8.32,2024-08-02,2024-10-12,2024-03-20,Ibarra - El Olivo,56,95,Activo
+EC-P00094,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,43,63,80,1.73,2024-06-23,2024-07-31,2025-02-11,Cuenca - Parque Industrial,33,96,Descontinuado
+EC-P00095,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,74,30,24,2.98,2024-08-09,2024-10-13,2024-07-31,Loja - Carigán,82,12,Activo
+EC-P00096,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,27,22,89,7.21,2024-05-01,2024-07-28,2024-05-20,Quito - Calderon,91,77,Descontinuado
+EC-P00097,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,91,73,77,,2025-02-01,2024-08-24,2024-12-07,Ambato - Huachi Grande,51,49,Descontinuado
+EC-P00098,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,52,81,53,2.2,2024-08-28,2024-11-27,2025-02-24,Santo Domingo - Vía Quevedo,95,88,Pendiente de reposición
+EC-P00099,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,43,66,85,2.05,2024-04-20,2024-09-14,2024-04-19,Guayaquil - Vía a Daule,66,65,Descontinuado
+EC-P00100,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,56,86,23,2.74,2024-04-15,2024-04-29,2024-04-09,Manta - Los Esteros,67,56,Pendiente de reposición
+EC-P00101,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,66,40,8,5.34,2024-11-27,2025-01-18,2025-01-06,Ibarra - El Olivo,43,49,Activo
+EC-P00102,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,84,92,18,1.39,2024-10-29,2024-12-29,,Cuenca - Parque Industrial,92,69,Activo
+EC-P00103,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,37,5,1,4.8,2025-01-02,2024-02-26,2024-11-28,Loja - Carigán,68,99,Activo
+EC-P00104,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,29,36,40,3.98,2024-11-08,2024-03-30,2024-09-07,Quito - Calderon,60,96,Pendiente de reposición
+EC-P00105,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,13,88,7,9.79,2024-07-28,2024-05-15,2024-07-03,Ambato - Huachi Grande,24,21,Pendiente de reposición
+EC-P00106,Canguil para microondas,Bocadillos,EC-S003,,63,81,94,2.66,2024-06-04,2024-04-20,2024-11-19,Santo Domingo - Vía Quevedo,56,2,Activo
+EC-P00107,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,95,63,73,7.7,2024-11-17,2024-06-05,2024-03-08,Guayaquil - Vía a Daule,61,38,Pendiente de reposición
+EC-P00108,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,58,5,1,1.64,2024-10-02,2024-10-14,2024-04-06,Manta - Los Esteros,53,80,Activo
+EC-P00109,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,57,36,53,3.42,2024-06-04,2024-06-16,2024-03-28,Ibarra - El Olivo,56,32,Pendiente de reposición
+EC-P00110,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,33,18,92,5.34,2024-06-03,2024-09-26,2024-07-18,Cuenca - Parque Industrial,98,56,Descontinuado
+EC-P00111,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,62,89,6,18.5,2024-09-08,2024-06-06,2025-01-15,Loja - Carigán,23,11,Descontinuado
+EC-P00112,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,89,57,92,4.8,2024-08-15,2024-06-14,2024-12-23,Quito - Calderon,38,16,Activo
+EC-P00113,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,23,42,87,7.96,2025-02-01,2024-07-15,2024-03-24,Ambato - Huachi Grande,63,5,Pendiente de reposición
+EC-P00114,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,56,12,59,101.38,2024-09-17,2024-08-27,2025-02-02,Santo Domingo - Vía Quevedo,35,16,Activo
+EC-P00115,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,86,100,74,6.5,2024-03-25,2025-01-17,2024-05-30,Guayaquil - Vía a Daule,80,94,Activo
+EC-P00116,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,60,61,2,6.6,2024-05-13,2024-08-12,2024-08-27,Manta - Los Esteros,96,50,Activo
+EC-P00117,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,70,30,69,2.87,2024-08-13,2025-02-03,2024-07-14,Ibarra - El Olivo,44,42,Descontinuado
+EC-P00118,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,47,72,73,3.42,2024-05-21,2024-03-30,2024-04-30,Cuenca - Parque Industrial,93,27,Pendiente de reposición
+EC-P00119,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,95,93,16,4.0,2024-11-26,2024-09-06,,Loja - Carigán,60,19,Activo
+EC-P00120,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,20,42,21,3.56,2024-11-28,2025-01-27,2025-02-20,Quito - Calderon,61,25,Descontinuado
+EC-P00121,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,19,17,14,4.13,2024-08-30,2024-06-29,2024-03-10,Ambato - Huachi Grande,58,23,Activo
+EC-P00122,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,74,72,18,20.89,2024-11-15,2024-02-27,2025-02-05,Santo Domingo - Vía Quevedo,83,54,Activo
+EC-P00123,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,61,50,9,4.63,2024-10-08,2024-02-26,2025-01-19,Guayaquil - Vía a Daule,24,92,Activo
+EC-P00124,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,34,42,86,4.26,2024-05-16,2024-10-07,2024-04-01,Manta - Los Esteros,28,23,Descontinuado
+EC-P00125,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,29,20,85,4.95,2024-10-27,2025-02-20,2024-03-02,Ibarra - El Olivo,31,31,Activo
+EC-P00126,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,14,99,97,3.44,2024-04-21,2025-01-06,2024-06-26,Cuenca - Parque Industrial,28,45,Descontinuado
+EC-P00127,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,20,20,56,1.54,2025-01-06,2024-06-01,2024-05-06,Loja - Carigán,62,69,Pendiente de reposición
+EC-P00128,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,40,38,32,2.85,2024-10-25,2024-06-08,2025-01-03,Quito - Calderon,21,45,Pendiente de reposición
+EC-P00129,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,91,82,58,2.13,2024-04-27,2024-10-21,2025-02-22,Ambato - Huachi Grande,43,45,Descontinuado
+EC-P00130,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,99,96,39,9.6,2024-06-22,2024-06-19,2024-09-28,Santo Domingo - Vía Quevedo,94,89,Pendiente de reposición
+EC-P00131,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,34,46,45,1.49,2024-10-09,2024-12-11,2024-12-22,Guayaquil - Vía a Daule,49,25,Pendiente de reposición
+EC-P00132,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,100,21,64,7.21,2024-06-19,2024-03-11,2024-08-29,Manta - Los Esteros,20,13,Pendiente de reposición
+EC-P00133,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,79,98,97,6.39,2024-12-10,2025-01-17,2024-05-17,Ibarra - El Olivo,26,21,Pendiente de reposición
+EC-P00134,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,62,2,98,3.3,2024-05-23,2024-10-18,2024-09-05,Cuenca - Parque Industrial,50,11,Descontinuado
+EC-P00135,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,25,44,96,14.76,2024-07-04,2024-03-09,2024-09-01,Loja - Carigán,36,16,Activo
+EC-P00136,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,47,2,76,2.14,2024-05-13,2024-06-29,,Quito - Calderon,48,36,Descontinuado
+EC-P00137,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,15,44,88,2.67,2024-08-31,2025-02-13,2024-04-28,Ambato - Huachi Grande,56,12,Descontinuado
+EC-P00138,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,19,65,48,5.55,2024-09-09,2025-02-14,2024-09-12,Santo Domingo - Vía Quevedo,59,53,Descontinuado
+EC-P00139,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,58,77,96,17.28,2024-09-11,2024-04-17,2024-03-30,Guayaquil - Vía a Daule,25,17,Descontinuado
+EC-P00140,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,11,30,4,3.98,2024-08-02,2024-09-29,2024-12-14,Manta - Los Esteros,84,4,Activo
+EC-P00141,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,99,44,52,2.06,2024-10-25,2024-05-21,2024-06-20,Ibarra - El Olivo,36,2,Descontinuado
+EC-P00142,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,26,82,19,1.6,2024-09-23,2024-07-10,2024-03-30,,76,88,Activo
+EC-P00143,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,70,31,55,4.95,2024-07-31,2024-07-27,2024-07-07,Loja - Carigán,23,80,Descontinuado
+EC-P00144,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,50,3,88,3.69,2024-07-21,2024-06-30,2024-09-22,Quito - Calderon,69,73,Descontinuado
+EC-P00145,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,55,91,35,2.99,2024-05-08,2024-05-22,2025-02-17,Ambato - Huachi Grande,81,19,Activo
+EC-P00146,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,31,87,19,7.12,2024-05-23,2024-07-13,2024-05-01,Santo Domingo - Vía Quevedo,41,10,Activo
+EC-P00147,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,63,92,26,7.4,2024-08-18,2025-02-12,2024-04-29,Guayaquil - Vía a Daule,93,99,Activo
+EC-P00148,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,73,31,49,5.76,2025-01-26,2024-03-02,2024-03-06,Manta - Los Esteros,22,47,Descontinuado
+EC-P00149,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,12,86,98,3.98,2024-10-10,2024-06-29,2024-09-29,Ibarra - El Olivo,75,86,Descontinuado
+EC-P00150,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,53,86,54,3.09,2024-08-14,2025-02-04,2024-11-06,Cuenca - Parque Industrial,44,3,Descontinuado
+EC-P00151,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,68,7,37,2.66,2024-08-08,2024-04-11,2024-12-28,Loja - Carigán,69,1,Descontinuado
+EC-P00152,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,80,9,29,8.91,2024-08-26,2024-11-20,2024-10-09,Quito - Calderon,54,62,Activo
+EC-P00153,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,92,68,79,14.76,2024-12-24,2024-08-18,,Ambato - Huachi Grande,40,57,Descontinuado
+EC-P00154,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,31,98,72,1.54,2024-08-26,2024-10-07,2024-12-04,Santo Domingo - Vía Quevedo,91,29,Activo
+EC-P00155,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,31,44,9,2.67,2024-05-30,2024-05-16,2024-08-05,Guayaquil - Vía a Daule,46,9,Descontinuado
+EC-P00156,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,76,97,20,6.47,2024-03-27,2024-08-24,2024-05-11,Manta - Los Esteros,52,82,Descontinuado
+EC-P00157,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,57,99,23,1.92,2024-07-25,2024-05-25,2024-04-19,Ibarra - El Olivo,89,21,Pendiente de reposición
+EC-P00158,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,92,99,93,3.98,2025-02-19,2024-07-13,2024-03-26,Cuenca - Parque Industrial,43,90,Descontinuado
+EC-P00159,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,,88,74,97,9.27,2024-05-28,2024-05-31,2024-08-24,Loja - Carigán,79,5,Activo
+EC-P00160,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,99,8,27,5.32,2024-07-16,2024-07-13,2024-08-10,Quito - Calderon,41,50,Descontinuado
+EC-P00161,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,44,84,63,2.75,2024-07-29,2024-04-11,2024-09-25,Ambato - Huachi Grande,51,67,Descontinuado
+EC-P00162,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,48,77,81,25.42,2025-01-28,2024-10-05,2024-12-07,Santo Domingo - Vía Quevedo,70,74,Pendiente de reposición
+EC-P00163,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,27,92,56,5.56,2024-04-18,2024-10-19,2024-12-18,Guayaquil - Vía a Daule,29,32,Descontinuado
+EC-P00164,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,34,96,76,5.47,2024-10-03,2024-12-06,2025-01-15,Manta - Los Esteros,90,34,Descontinuado
+EC-P00165,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,41,94,4,2.77,2025-02-04,2024-07-26,2024-04-23,Ibarra - El Olivo,88,92,Descontinuado
+EC-P00166,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,56,12,85,4.8,2024-12-10,2024-03-20,2024-04-19,Cuenca - Parque Industrial,52,46,Activo
+EC-P00167,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,22,40,7,4.97,2024-09-12,2024-12-31,2025-01-26,Loja - Carigán,98,60,Activo
+EC-P00168,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,40,2,58,1.85,2024-10-31,2024-08-13,2024-11-08,Quito - Calderon,71,10,Activo
+EC-P00169,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,50,99,73,8.52,2024-05-12,2024-08-23,2024-05-17,Ambato - Huachi Grande,42,1,Pendiente de reposición
+EC-P00170,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,89,92,62,5.28,2024-03-02,2024-07-08,,Santo Domingo - Vía Quevedo,46,11,Pendiente de reposición
+EC-P00171,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,76,54,76,2.05,2024-10-01,2024-08-17,2024-05-26,Guayaquil - Vía a Daule,69,27,Pendiente de reposición
+EC-P00172,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,67,60,21,2.35,2024-04-03,2024-05-20,2024-09-06,Manta - Los Esteros,30,6,Activo
+EC-P00173,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,62,78,97,8.9,2024-04-08,2024-08-29,2024-03-26,Ibarra - El Olivo,62,97,Descontinuado
+EC-P00174,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,75,10,68,2.77,2024-09-11,2025-01-10,2024-12-03,Cuenca - Parque Industrial,90,42,Activo
+EC-P00175,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,75,47,33,12.0,2024-06-26,2024-12-09,2024-05-23,Loja - Carigán,33,12,Descontinuado
+EC-P00176,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,29,32,26,2.49,2024-09-21,2024-06-15,2024-09-15,Quito - Calderon,64,85,Descontinuado
+EC-P00177,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,34,55,22,5.15,2024-10-11,2024-06-29,2024-11-15,Ambato - Huachi Grande,77,85,Activo
+EC-P00178,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,15,66,85,8.52,2024-10-18,2024-07-03,2024-03-15,Santo Domingo - Vía Quevedo,60,40,Pendiente de reposición
+EC-P00179,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,88,56,81,11.0,2024-05-10,2024-03-10,2024-09-14,Guayaquil - Vía a Daule,98,86,Descontinuado
+EC-P00180,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,40,81,40,7.38,2024-10-09,2024-04-28,2024-10-30,Manta - Los Esteros,40,48,Pendiente de reposición
+EC-P00181,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,10,86,23,8.55,2024-06-29,2024-11-26,2024-12-13,Ibarra - El Olivo,24,52,Pendiente de reposición
+EC-P00182,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,21,87,12,18.69,2024-11-17,2024-09-02,2024-09-07,Cuenca - Parque Industrial,20,38,Descontinuado
+EC-P00183,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,75,25,99,11.1,2024-10-20,2024-05-29,2024-07-13,Loja - Carigán,89,42,Activo
+EC-P00184,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,56,50,80,7.68,2025-02-24,2024-03-12,2024-10-22,Quito - Calderon,99,5,Descontinuado
+EC-P00185,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,69,65,91,2.98,2024-07-05,2024-07-26,2024-04-08,Ambato - Huachi Grande,98,50,Pendiente de reposición
+EC-P00186,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,56,53,77,4.63,2024-07-12,2024-07-24,2025-01-28,Santo Domingo - Vía Quevedo,69,69,Activo
+EC-P00187,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,24,69,2,2.13,2024-10-05,2024-04-13,,Guayaquil - Vía a Daule,20,20,Pendiente de reposición
+EC-P00188,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,30,85,21,4.95,2024-12-19,2024-09-24,2024-11-20,Manta - Los Esteros,32,83,Descontinuado
+EC-P00189,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,36,90,57,20.5,2024-12-11,2024-08-07,2024-05-18,Ibarra - El Olivo,35,68,Pendiente de reposición
+EC-P00190,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,93,76,82,2.14,2024-05-25,2024-07-28,2025-01-19,Cuenca - Parque Industrial,76,51,Pendiente de reposición
+EC-P00191,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,96,38,17,6.23,2024-04-19,2024-10-01,2024-11-11,Loja - Carigán,72,84,Activo
+EC-P00192,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,60,88,65,3.7,2024-08-29,2025-01-16,2024-06-15,Quito - Calderon,94,15,Activo
+EC-P00193,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,97,77,13,6.72,2024-11-11,2024-09-15,2024-07-02,Ambato - Huachi Grande,43,40,Pendiente de reposición
+EC-P00194,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,11,6,100,,2024-03-05,2024-09-16,2024-02-25,Santo Domingo - Vía Quevedo,88,24,Descontinuado
+EC-P00195,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,14,66,1,6.18,2024-08-13,2024-12-13,2024-02-27,Guayaquil - Vía a Daule,86,15,Pendiente de reposición
+EC-P00196,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,88,100,17,2.66,2024-12-11,2024-10-28,2024-12-09,Manta - Los Esteros,25,28,Descontinuado
+EC-P00197,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,24,15,6,5.23,2025-02-22,2024-06-16,2024-05-07,Ibarra - El Olivo,35,4,Descontinuado
+EC-P00198,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,93,62,65,7.38,2024-06-09,2024-06-22,2024-04-17,Cuenca - Parque Industrial,78,87,Activo
+EC-P00199,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,68,68,97,5.13,2024-07-08,2024-07-15,2024-06-23,Loja - Carigán,37,31,Descontinuado
+EC-P00200,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,28,94,80,2.49,2024-05-23,2025-01-23,2024-06-19,Quito - Calderon,31,1,Pendiente de reposición
+EC-P00201,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,21,30,32,1.85,2025-01-22,2025-02-07,2024-03-10,Ambato - Huachi Grande,43,54,Pendiente de reposición
+EC-P00202,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,92,96,56,5.76,2024-11-18,2024-06-25,2024-07-20,Santo Domingo - Vía Quevedo,32,22,Descontinuado
+EC-P00203,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,68,12,42,9.95,2024-12-05,2025-02-21,2024-12-22,Guayaquil - Vía a Daule,39,6,Pendiente de reposición
+EC-P00204,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,46,43,46,3.6,2025-01-10,2024-10-05,,Manta - Los Esteros,68,59,Pendiente de reposición
+EC-P00205,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,47,20,65,1.86,2025-01-19,2025-01-12,2024-03-31,Ibarra - El Olivo,49,19,Pendiente de reposición
+EC-P00206,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,52,88,55,6.6,2024-05-27,2024-05-05,2024-11-13,Cuenca - Parque Industrial,100,46,Descontinuado
+EC-P00207,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,51,62,95,4.92,2024-04-07,2024-03-28,2025-01-15,Loja - Carigán,52,21,Activo
+EC-P00208,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,14,63,74,2.14,2024-04-28,2025-02-19,2024-11-28,Quito - Calderon,59,63,Pendiente de reposición
+EC-P00209,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,62,44,11,45.54,2025-01-08,2024-04-16,2024-07-13,Ambato - Huachi Grande,92,37,Descontinuado
+EC-P00210,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,40,53,7,3.7,2025-02-21,2024-03-06,2024-06-21,Santo Domingo - Vía Quevedo,70,20,Pendiente de reposición
+EC-P00211,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,50,100,91,24.48,2024-12-28,2024-07-17,2024-12-05,Guayaquil - Vía a Daule,29,31,Activo
+EC-P00212,Camarón ecuatoriano 500 g,Mariscos,EC-S005,,77,20,37,4.23,2024-07-03,2024-03-06,2024-11-05,Manta - Los Esteros,42,19,Pendiente de reposición
+EC-P00213,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,31,89,7,6.08,2024-08-26,2024-12-07,2024-05-21,,46,54,Descontinuado
+EC-P00214,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,35,19,30,6.92,2025-01-06,2024-11-30,2024-11-09,Cuenca - Parque Industrial,88,6,Pendiente de reposición
+EC-P00215,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,31,54,52,4.4,2025-02-20,2024-12-08,2024-12-13,Loja - Carigán,69,77,Activo
+EC-P00216,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,56,62,64,2.05,2024-08-22,2024-09-03,2025-01-20,Quito - Calderon,56,73,Pendiente de reposición
+EC-P00217,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,90,62,54,2.56,2025-01-20,2024-09-07,2024-12-15,Ambato - Huachi Grande,70,83,Descontinuado
+EC-P00218,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,79,31,66,2.05,2024-04-10,2024-10-13,2024-08-20,Santo Domingo - Vía Quevedo,92,13,Descontinuado
+EC-P00219,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,29,83,91,1.85,2024-11-29,2025-02-07,2025-01-04,Guayaquil - Vía a Daule,81,53,Pendiente de reposición
+EC-P00220,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,46,51,92,2.21,2024-05-07,2024-12-24,2024-06-09,Manta - Los Esteros,47,25,Descontinuado
+EC-P00221,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,42,4,53,9.95,2025-01-10,2024-07-05,,Ibarra - El Olivo,37,53,Activo
+EC-P00222,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,16,56,13,7.42,2025-02-10,2024-03-10,2024-10-02,Cuenca - Parque Industrial,56,28,Descontinuado
+EC-P00223,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,89,95,41,19.17,2024-09-24,2024-07-06,2024-10-15,Loja - Carigán,76,96,Descontinuado
+EC-P00224,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,20,43,43,27.5,2025-01-07,2024-02-27,2024-03-29,Quito - Calderon,73,6,Activo
+EC-P00225,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,37,94,76,12.3,2024-06-17,2025-01-19,2025-02-04,Ambato - Huachi Grande,94,66,Pendiente de reposición
+EC-P00226,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,97,41,68,1.28,2025-01-14,2024-10-04,2025-01-07,Santo Domingo - Vía Quevedo,35,16,Descontinuado
+EC-P00227,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,98,77,7,6.23,2024-10-02,2024-11-19,2024-08-05,Guayaquil - Vía a Daule,92,29,Descontinuado
+EC-P00228,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,37,8,50,5.55,2024-07-06,2024-05-17,2025-01-23,Manta - Los Esteros,47,62,Descontinuado
+EC-P00229,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,97,99,96,3.84,2024-04-25,2025-01-22,2024-11-27,Ibarra - El Olivo,57,42,Pendiente de reposición
+EC-P00230,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,97,77,99,19.9,2024-11-22,2024-04-24,2024-03-18,Cuenca - Parque Industrial,74,98,Pendiente de reposición
+EC-P00231,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,90,92,56,2.58,2024-07-28,2024-04-27,2024-03-14,Loja - Carigán,71,13,Activo
+EC-P00232,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,46,31,89,21.3,2025-01-04,2024-03-21,2024-03-06,Quito - Calderon,59,65,Pendiente de reposición
+EC-P00233,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,40,8,98,4.4,2024-07-26,2025-02-06,2024-06-09,Ambato - Huachi Grande,86,12,Descontinuado
+EC-P00234,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,77,52,28,3.28,2024-12-19,2024-11-19,2024-05-01,Santo Domingo - Vía Quevedo,48,43,Activo
+EC-P00235,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,62,79,23,1.28,2024-07-22,2024-02-28,2024-10-18,Guayaquil - Vía a Daule,32,80,Activo
+EC-P00236,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,59,17,1,26.7,2024-07-21,2024-08-26,2024-12-03,Manta - Los Esteros,69,82,Activo
+EC-P00237,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,23,38,54,9.25,2025-01-17,2024-07-14,2024-04-15,Ibarra - El Olivo,40,15,Activo
+EC-P00238,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,39,16,57,3.84,2024-12-21,2024-04-09,,Cuenca - Parque Industrial,98,12,Activo
+EC-P00239,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,68,29,31,6.96,2024-08-06,2024-06-03,2024-09-09,Loja - Carigán,53,20,Pendiente de reposición
+EC-P00240,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,75,46,75,9.79,2024-08-26,2024-09-30,2024-10-26,Quito - Calderon,43,77,Pendiente de reposición
+EC-P00241,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,96,16,48,5.32,2024-11-04,2024-04-04,2025-01-26,Ambato - Huachi Grande,45,68,Activo
+EC-P00242,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,17,38,93,9.9,2025-02-14,2024-08-20,2024-07-28,Santo Domingo - Vía Quevedo,100,63,Activo
+EC-P00243,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,23,38,25,0.82,2024-05-13,2025-02-21,2025-01-15,Guayaquil - Vía a Daule,84,78,Descontinuado
+EC-P00244,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,15,27,21,3.42,2024-06-11,2025-02-21,2024-09-03,Manta - Los Esteros,37,67,Pendiente de reposición
+EC-P00245,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,71,7,6,6.67,2024-08-29,2024-12-02,2024-09-04,Ibarra - El Olivo,52,68,Pendiente de reposición
+EC-P00246,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,97,26,15,2.31,2024-08-21,2025-02-03,2024-11-10,Cuenca - Parque Industrial,33,58,Descontinuado
+EC-P00247,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,29,18,86,2.4,2024-10-24,2024-11-16,2024-05-11,Loja - Carigán,53,69,Activo
+EC-P00248,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,46,64,17,4.58,2024-03-01,2025-01-06,2025-01-31,Quito - Calderon,96,55,Descontinuado
+EC-P00249,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,76,15,99,9.79,2025-02-01,2024-07-26,2024-05-06,Ambato - Huachi Grande,60,49,Descontinuado
+EC-P00250,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,59,91,24,2.66,2024-10-27,2024-06-29,2024-12-16,Santo Domingo - Vía Quevedo,54,87,Activo
+EC-P00251,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,92,54,73,3.41,2025-02-07,2025-01-17,2024-12-13,Guayaquil - Vía a Daule,79,1,Pendiente de reposición
+EC-P00252,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,28,27,22,4.92,2024-05-15,2024-08-15,2024-05-11,Manta - Los Esteros,70,30,Descontinuado
+EC-P00253,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,19,47,25,4.28,2024-12-18,2025-02-24,2025-01-28,Ibarra - El Olivo,96,37,Descontinuado
+EC-P00254,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,85,28,21,2.67,2024-08-20,2024-06-30,2024-06-12,Cuenca - Parque Industrial,45,89,Activo
+EC-P00255,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,57,63,41,1.39,2024-08-25,2025-02-17,,Loja - Carigán,53,94,Descontinuado
+EC-P00256,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,95,29,28,3.84,2024-07-20,2025-01-16,2024-05-20,Quito - Calderon,52,46,Descontinuado
+EC-P00257,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,84,69,77,4.48,2025-01-22,2024-12-28,2024-06-01,Ambato - Huachi Grande,39,69,Pendiente de reposición
+EC-P00258,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,31,32,69,2.06,2024-02-29,2024-06-04,2024-11-21,Santo Domingo - Vía Quevedo,38,23,Activo
+EC-P00259,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,41,52,75,4.79,2024-04-06,2024-04-24,2024-10-13,Guayaquil - Vía a Daule,57,62,Pendiente de reposición
+EC-P00260,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,97,57,84,7.7,2024-09-27,2024-08-29,2025-02-06,Manta - Los Esteros,95,28,Activo
+EC-P00261,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,43,88,33,0.82,2024-07-19,2025-02-03,2024-12-23,Ibarra - El Olivo,84,75,Descontinuado
+EC-P00262,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,74,4,67,1.54,2024-03-26,2024-04-13,2024-05-24,Cuenca - Parque Industrial,31,34,Pendiente de reposición
+EC-P00263,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,70,96,92,1.33,2024-04-18,2024-10-25,2024-05-28,Loja - Carigán,27,58,Pendiente de reposición
+EC-P00264,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,69,53,32,8.51,2024-09-11,2024-05-28,2024-06-13,Quito - Calderon,28,56,Activo
+EC-P00265,Helado de paila 1 l,Congelados,EC-S002,,67,68,50,1.44,2024-09-23,2024-11-21,2024-04-09,Ambato - Huachi Grande,67,82,Descontinuado
+EC-P00266,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,18,62,2,2.98,2024-03-26,2024-04-28,2024-09-06,Santo Domingo - Vía Quevedo,61,78,Descontinuado
+EC-P00267,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,22,89,25,21.63,2024-02-25,2024-11-27,2024-07-20,Guayaquil - Vía a Daule,30,62,Descontinuado
+EC-P00268,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,88,99,41,5.86,2024-07-30,2024-05-20,2024-07-21,Manta - Los Esteros,93,99,Pendiente de reposición
+EC-P00269,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,78,75,3,7.7,2024-08-08,2024-12-18,2024-07-05,Ibarra - El Olivo,63,100,Activo
+EC-P00270,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,83,52,32,4.92,2024-10-17,2024-08-26,2024-03-21,Cuenca - Parque Industrial,47,7,Activo
+EC-P00271,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,42,88,17,8.98,2024-10-19,2024-12-06,2024-06-24,Loja - Carigán,34,51,Descontinuado
+EC-P00272,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,49,46,8,2.67,2024-10-22,2024-03-31,,Quito - Calderon,82,21,Descontinuado
+EC-P00273,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,17,88,41,2.31,2024-10-21,2025-02-19,2025-01-18,Ambato - Huachi Grande,45,29,Pendiente de reposición
+EC-P00274,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,52,64,54,2.3,2024-11-22,2024-09-09,2024-10-23,Santo Domingo - Vía Quevedo,21,55,Pendiente de reposición
+EC-P00275,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,79,45,39,5.97,2024-10-29,2024-11-07,2024-05-11,Guayaquil - Vía a Daule,55,20,Pendiente de reposición
+EC-P00276,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,35,41,84,1.85,2024-08-17,2024-07-28,2024-11-23,Manta - Los Esteros,62,14,Pendiente de reposición
+EC-P00277,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,76,11,15,1.92,2024-10-20,2024-05-25,2024-09-17,Ibarra - El Olivo,22,91,Activo
+EC-P00278,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,93,8,51,8.8,2024-02-28,2024-05-15,2025-02-04,Cuenca - Parque Industrial,93,85,Pendiente de reposición
+EC-P00279,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,40,81,78,16.4,2025-02-17,2024-07-16,2024-03-04,Loja - Carigán,39,65,Pendiente de reposición
+EC-P00280,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,19,94,17,9.83,2024-08-22,2024-06-08,2024-06-14,Quito - Calderon,96,74,Descontinuado
+EC-P00281,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,70,96,21,1.78,2024-11-26,2024-09-10,2024-08-03,Ambato - Huachi Grande,100,15,Descontinuado
+EC-P00282,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,90,52,50,3.7,2024-06-29,2024-04-15,2024-05-07,Santo Domingo - Vía Quevedo,63,14,Descontinuado
+EC-P00283,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,77,79,65,3.84,2024-09-01,2024-03-17,2024-07-31,Guayaquil - Vía a Daule,62,75,Pendiente de reposición
+EC-P00284,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,38,22,71,4.97,2024-10-07,2024-05-16,2024-05-08,,33,62,Activo
+EC-P00285,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,93,25,23,7.21,2024-06-21,2024-08-17,2024-04-29,Ibarra - El Olivo,72,83,Pendiente de reposición
+EC-P00286,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,23,100,77,2.13,2024-05-10,2024-08-10,2024-03-04,Cuenca - Parque Industrial,63,26,Descontinuado
+EC-P00287,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,51,1,61,8.36,2024-03-29,2024-06-18,2024-11-17,Loja - Carigán,96,26,Activo
+EC-P00288,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,57,62,72,3.28,2025-02-21,2024-09-25,2024-08-10,Quito - Calderon,23,4,Pendiente de reposición
+EC-P00289,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,59,74,100,3.85,2024-03-26,2024-09-15,,Ambato - Huachi Grande,63,69,Activo
+EC-P00290,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,89,15,22,8.9,2024-11-17,2025-02-11,2024-05-03,Santo Domingo - Vía Quevedo,79,42,Descontinuado
+EC-P00291,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,53,98,25,,2024-09-23,2024-09-04,2024-12-20,Guayaquil - Vía a Daule,55,51,Activo
+EC-P00292,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,11,56,62,3.74,2024-04-14,2025-01-10,2024-10-10,Manta - Los Esteros,40,5,Pendiente de reposición
+EC-P00293,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,59,27,63,1.74,2024-06-15,2024-06-27,2025-02-01,Ibarra - El Olivo,92,82,Descontinuado
+EC-P00294,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,34,29,65,2.06,2024-05-03,2024-10-04,2024-11-22,Cuenca - Parque Industrial,90,23,Descontinuado
+EC-P00295,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,25,75,27,19.17,2025-01-02,2024-10-05,2024-05-04,Loja - Carigán,31,36,Activo
+EC-P00296,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,81,22,20,11.0,2024-06-01,2025-02-23,2024-08-22,Quito - Calderon,95,77,Descontinuado
+EC-P00297,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,81,74,45,2.87,2025-01-20,2025-01-27,2025-01-12,Ambato - Huachi Grande,42,23,Descontinuado
+EC-P00298,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,71,4,37,2.56,2024-09-15,2024-10-24,2024-12-27,Santo Domingo - Vía Quevedo,81,25,Descontinuado
+EC-P00299,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,52,22,37,2.22,2024-10-28,2024-07-10,2024-03-24,Guayaquil - Vía a Daule,56,44,Activo
+EC-P00300,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,26,54,90,2.77,2024-10-15,2024-06-19,2025-01-21,Manta - Los Esteros,25,81,Activo
+EC-P00301,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,84,8,54,8.64,2025-01-14,2024-04-23,2024-03-09,Ibarra - El Olivo,60,38,Activo
+EC-P00302,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,28,86,44,9.95,2024-05-23,2024-11-18,2024-07-29,Cuenca - Parque Industrial,48,12,Pendiente de reposición
+EC-P00303,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,94,77,89,6.18,2024-09-30,2024-06-20,2024-06-21,Loja - Carigán,40,84,Descontinuado
+EC-P00304,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,47,75,53,6.39,2025-02-06,2024-10-03,2024-07-03,Quito - Calderon,70,20,Descontinuado
+EC-P00305,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,20,51,21,5.5,2024-03-19,2024-07-28,2024-06-18,Ambato - Huachi Grande,71,26,Pendiente de reposición
+EC-P00306,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,84,20,58,2.05,2024-04-08,2025-01-10,,Santo Domingo - Vía Quevedo,86,64,Pendiente de reposición
+EC-P00307,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,100,31,43,7.7,2024-09-13,2025-01-06,2024-12-26,Guayaquil - Vía a Daule,88,52,Pendiente de reposición
+EC-P00308,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,74,90,26,0.89,2024-05-23,2025-02-07,2024-07-17,Manta - Los Esteros,24,11,Descontinuado
+EC-P00309,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,27,12,93,11.1,2024-03-04,2024-07-12,2024-03-27,Ibarra - El Olivo,88,83,Descontinuado
+EC-P00310,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,91,55,94,2.88,2024-03-11,2024-04-10,2024-04-26,Cuenca - Parque Industrial,42,93,Activo
+EC-P00311,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,82,21,85,5.47,2024-04-14,2024-03-19,2024-07-08,Loja - Carigán,39,18,Pendiente de reposición
+EC-P00312,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,84,91,86,1.54,2025-01-08,2024-12-07,2024-11-22,Quito - Calderon,83,95,Pendiente de reposición
+EC-P00313,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,18,46,26,21.3,2024-04-10,2024-10-10,2024-09-13,Ambato - Huachi Grande,57,95,Pendiente de reposición
+EC-P00314,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,12,59,62,4.95,2024-06-03,2025-01-16,2024-08-05,Santo Domingo - Vía Quevedo,75,92,Pendiente de reposición
+EC-P00315,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,85,4,75,5.33,2024-08-18,2024-04-03,2024-11-03,Guayaquil - Vía a Daule,95,70,Pendiente de reposición
+EC-P00316,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,33,60,67,5.13,2024-06-16,2024-05-24,2024-12-28,Manta - Los Esteros,20,7,Descontinuado
+EC-P00317,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,59,59,10,6.23,2024-08-18,2024-11-10,2024-03-15,Ibarra - El Olivo,57,50,Activo
+EC-P00318,Banano orito 1 kg,Frutas y verduras,EC-S007,,22,69,87,5.09,2025-02-09,2024-06-15,2025-02-20,Cuenca - Parque Industrial,34,26,Pendiente de reposición
+EC-P00319,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,67,79,98,6.72,2025-02-13,2024-08-11,2024-04-06,Loja - Carigán,73,36,Activo
+EC-P00320,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,78,24,31,8.96,2024-06-01,2024-06-03,2024-03-07,Quito - Calderon,60,41,Activo
+EC-P00321,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,72,32,80,2.52,2024-07-06,2024-11-17,2024-04-10,Ambato - Huachi Grande,25,9,Pendiente de reposición
+EC-P00322,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,63,48,22,4.26,2024-05-30,2025-02-18,2024-07-18,Santo Domingo - Vía Quevedo,21,90,Descontinuado
+EC-P00323,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,30,91,34,2.75,2024-07-11,2024-11-18,,Guayaquil - Vía a Daule,97,88,Activo
+EC-P00324,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,36,64,63,16.4,2024-03-15,2025-02-18,2024-03-30,Manta - Los Esteros,91,35,Pendiente de reposición
+EC-P00325,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,88,27,92,4.7,2024-11-27,2024-04-30,2024-06-22,Ibarra - El Olivo,57,37,Descontinuado
+EC-P00326,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,95,25,91,47.9,2024-09-04,2024-04-24,2024-10-18,Cuenca - Parque Industrial,87,5,Descontinuado
+EC-P00327,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,30,59,76,3.7,2024-03-20,2025-01-14,2024-04-11,Loja - Carigán,61,3,Descontinuado
+EC-P00328,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,31,55,5,1.92,2024-09-10,2025-02-18,2024-10-29,Quito - Calderon,71,46,Activo
+EC-P00329,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,16,20,45,7.96,2024-04-30,2024-10-18,2024-06-07,Ambato - Huachi Grande,81,62,Activo
+EC-P00330,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,14,16,93,2.06,2024-07-23,2024-03-03,2024-06-21,Santo Domingo - Vía Quevedo,39,30,Activo
+EC-P00331,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,44,67,15,2.66,2024-03-13,2024-03-10,2024-03-23,Guayaquil - Vía a Daule,82,51,Activo
+EC-P00332,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,69,82,58,1.65,2024-07-07,2024-04-29,2024-04-30,Manta - Los Esteros,34,22,Descontinuado
+EC-P00333,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,71,10,49,1.23,2024-08-11,2024-03-16,2024-05-26,Ibarra - El Olivo,66,43,Activo
+EC-P00334,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,92,39,50,1.37,2024-12-27,2024-12-07,2024-11-09,Cuenca - Parque Industrial,30,41,Pendiente de reposición
+EC-P00335,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,49,17,54,3.56,2024-09-23,2024-11-30,2024-11-27,Loja - Carigán,45,96,Descontinuado
+EC-P00336,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,52,8,37,5.55,2024-08-31,2024-08-15,2024-08-16,Quito - Calderon,38,81,Activo
+EC-P00337,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,56,97,29,2.4,2024-02-28,2024-07-17,2024-11-29,Ambato - Huachi Grande,82,100,Pendiente de reposición
+EC-P00338,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,16,23,76,6.07,2024-07-21,2025-02-09,2025-02-08,Santo Domingo - Vía Quevedo,50,27,Pendiente de reposición
+EC-P00339,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,52,79,87,2.58,2024-06-11,2024-04-04,2024-03-10,Guayaquil - Vía a Daule,36,100,Descontinuado
+EC-P00340,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,91,68,80,12.25,2024-08-12,2024-10-14,,Manta - Los Esteros,81,85,Pendiente de reposición
+EC-P00341,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,58,58,28,5.17,2024-03-18,2024-08-05,2025-01-29,Ibarra - El Olivo,85,63,Activo
+EC-P00342,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,47,29,70,16.4,2024-08-09,2024-12-07,2024-07-25,Cuenca - Parque Industrial,61,44,Activo
+EC-P00343,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,50,56,63,2.56,2024-03-27,2024-05-16,2024-09-17,Loja - Carigán,70,100,Descontinuado
+EC-P00344,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,43,73,14,3.56,2024-07-28,2024-09-07,2024-08-26,Quito - Calderon,59,65,Activo
+EC-P00345,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,68,60,21,8.23,2024-02-27,2024-10-02,2024-04-29,Ambato - Huachi Grande,79,46,Activo
+EC-P00346,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,19,100,83,2.4,2024-04-25,2024-07-21,2024-03-22,Santo Domingo - Vía Quevedo,66,28,Descontinuado
+EC-P00347,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,70,84,72,7.96,2024-07-20,2024-12-08,2024-07-14,Guayaquil - Vía a Daule,71,20,Activo
+EC-P00348,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,97,20,72,3.09,2024-02-29,2025-02-06,2024-12-10,Manta - Los Esteros,29,59,Pendiente de reposición
+EC-P00349,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,87,24,19,2.66,2024-05-11,2024-12-13,2024-04-17,Ibarra - El Olivo,83,3,Descontinuado
+EC-P00350,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,58,81,66,27.5,2024-06-24,2025-02-13,2025-01-02,Cuenca - Parque Industrial,85,78,Activo
+EC-P00351,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,16,53,12,4.1,2024-06-11,2025-01-20,2024-06-06,Loja - Carigán,21,29,Descontinuado
+EC-P00352,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,65,35,3,2.99,2024-08-11,2025-01-18,2024-09-27,Quito - Calderon,25,13,Activo
+EC-P00353,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,15,49,40,4.0,2024-12-06,2024-06-14,2024-09-14,Ambato - Huachi Grande,68,74,Descontinuado
+EC-P00354,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,75,85,27,4.16,2024-05-30,2024-06-09,2024-06-24,Santo Domingo - Vía Quevedo,26,68,Descontinuado
+EC-P00355,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,80,61,23,5.28,2024-07-27,2024-07-31,2024-03-04,,63,75,Pendiente de reposición
+EC-P00356,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,84,95,22,2.84,2024-06-20,2024-05-14,2024-10-07,Manta - Los Esteros,48,82,Descontinuado
+EC-P00357,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,17,3,33,3.09,2024-03-21,2024-09-14,,Ibarra - El Olivo,49,17,Pendiente de reposición
+EC-P00358,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,64,31,91,2.02,2024-06-19,2024-08-04,2024-10-10,Cuenca - Parque Industrial,85,42,Descontinuado
+EC-P00359,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,76,81,85,4.4,2024-03-04,2024-12-10,2024-09-08,Loja - Carigán,65,68,Activo
+EC-P00360,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,77,95,82,5.33,2024-04-17,2024-10-19,2024-07-18,Quito - Calderon,29,46,Pendiente de reposición
+EC-P00361,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,18,14,77,2.14,2025-01-05,2024-05-12,2024-05-25,Ambato - Huachi Grande,78,4,Pendiente de reposición
+EC-P00362,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,51,55,76,4.45,2025-02-19,2024-09-26,2025-01-24,Santo Domingo - Vía Quevedo,21,13,Descontinuado
+EC-P00363,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,68,12,73,4.62,2024-08-05,2025-01-11,2024-07-04,Guayaquil - Vía a Daule,84,95,Pendiente de reposición
+EC-P00364,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,46,6,64,9.6,2024-07-23,2024-06-23,2024-12-22,Manta - Los Esteros,63,29,Descontinuado
+EC-P00365,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,98,40,93,1.49,2025-02-19,2025-02-11,2024-10-20,Ibarra - El Olivo,30,53,Activo
+EC-P00366,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,50,20,74,2.06,2025-02-13,2024-08-03,2024-10-05,Cuenca - Parque Industrial,30,57,Pendiente de reposición
+EC-P00367,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,88,83,42,15.97,2024-05-29,2024-09-09,2024-10-25,Loja - Carigán,61,59,Descontinuado
+EC-P00368,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,26,16,69,1.32,2024-06-30,2024-03-26,2024-08-19,Quito - Calderon,64,79,Descontinuado
+EC-P00369,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,43,38,63,9.84,2024-03-31,2025-02-02,2024-04-09,Ambato - Huachi Grande,88,65,Pendiente de reposición
+EC-P00370,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,46,20,30,2.14,2024-03-06,2024-02-29,2024-09-13,Santo Domingo - Vía Quevedo,54,24,Pendiente de reposición
+EC-P00371,Pollo entero por kg,Carnes,EC-S004,,19,73,60,2.18,2024-03-12,2024-08-11,2024-06-12,Guayaquil - Vía a Daule,70,48,Pendiente de reposición
+EC-P00372,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,61,100,94,3.7,2024-07-20,2025-01-14,2024-10-04,Manta - Los Esteros,76,2,Pendiente de reposición
+EC-P00373,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,43,40,30,6.72,2024-07-13,2024-10-02,2024-12-19,Ibarra - El Olivo,95,26,Activo
+EC-P00374,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,80,54,21,8.46,2024-08-24,2024-09-30,,Cuenca - Parque Industrial,81,37,Activo
+EC-P00375,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,34,47,99,8.24,2025-01-23,2024-07-03,2024-11-23,Loja - Carigán,97,47,Pendiente de reposición
+EC-P00376,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,50,88,8.52,2024-08-23,2024-11-13,2024-11-03,Quito - Calderon,78,28,Descontinuado
+EC-P00377,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,89,42,76,5.5,2024-12-15,2024-11-30,2024-12-10,Ambato - Huachi Grande,94,81,Pendiente de reposición
+EC-P00378,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,26,21,47,8.2,2024-08-03,2024-08-16,2024-05-02,Santo Domingo - Vía Quevedo,40,59,Descontinuado
+EC-P00379,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,26,95,36,3.85,2024-07-29,2025-01-06,2025-02-10,Guayaquil - Vía a Daule,92,14,Activo
+EC-P00380,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,37,38,24,3.56,2024-06-15,2024-09-02,2024-08-20,Manta - Los Esteros,93,32,Activo
+EC-P00381,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,76,98,41,1.62,2024-11-14,2024-05-23,2024-10-14,Ibarra - El Olivo,62,48,Pendiente de reposición
+EC-P00382,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,80,43,80,6.72,2024-06-26,2024-09-05,2024-04-12,Cuenca - Parque Industrial,64,53,Activo
+EC-P00383,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,100,3,32,1.99,2024-08-19,2024-10-01,2025-02-10,Loja - Carigán,98,91,Pendiente de reposición
+EC-P00384,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,21,87,67,3.19,2025-01-03,2025-01-23,2024-03-31,Quito - Calderon,64,69,Descontinuado
+EC-P00385,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,33,78,79,5.32,2024-11-05,2024-07-11,2024-04-21,Ambato - Huachi Grande,60,25,Descontinuado
+EC-P00386,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,43,63,99,3.85,2024-11-08,2024-12-13,2025-01-12,Santo Domingo - Vía Quevedo,39,77,Descontinuado
+EC-P00387,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,34,1,79,5.08,2024-06-12,2024-12-20,2024-09-08,Guayaquil - Vía a Daule,58,36,Descontinuado
+EC-P00388,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,82,25,94,,2024-03-30,2024-03-16,2025-02-15,Manta - Los Esteros,66,14,Pendiente de reposición
+EC-P00389,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,17,63,3,3.11,2024-08-02,2024-08-24,2024-12-27,Ibarra - El Olivo,93,26,Pendiente de reposición
+EC-P00390,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,36,81,54,4.39,2024-07-07,2024-12-20,2024-08-31,Cuenca - Parque Industrial,73,60,Descontinuado
+EC-P00391,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,65,79,52,7.68,2024-05-12,2024-10-03,,Loja - Carigán,56,94,Descontinuado
+EC-P00392,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,45,28,6,4.48,2024-03-18,2025-01-23,2024-08-22,Quito - Calderon,35,16,Descontinuado
+EC-P00393,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,35,78,68,2.58,2024-04-12,2025-01-19,2024-07-04,Ambato - Huachi Grande,95,91,Descontinuado
+EC-P00394,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,96,83,50,1.6,2024-10-04,2024-03-30,2024-05-30,Santo Domingo - Vía Quevedo,81,89,Descontinuado
+EC-P00395,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,56,75,13,5.5,2024-09-04,2024-04-04,2024-05-21,Guayaquil - Vía a Daule,42,53,Pendiente de reposición
+EC-P00396,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,49,94,18,4.92,2024-12-12,2024-08-10,2024-04-16,Manta - Los Esteros,38,11,Activo
+EC-P00397,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,100,10,89,1.28,2024-04-23,2025-01-01,2024-06-21,Ibarra - El Olivo,76,38,Pendiente de reposición
+EC-P00398,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,30,81,99,8.01,2024-07-22,2025-01-30,2024-06-15,Cuenca - Parque Industrial,99,3,Pendiente de reposición
+EC-P00399,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,20,91,12,4.16,2024-11-26,2024-12-13,2024-12-01,Loja - Carigán,35,50,Activo
+EC-P00400,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,85,15,16,6.24,2024-05-13,2025-02-19,2024-07-15,Quito - Calderon,46,24,Descontinuado
+EC-P00401,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,86,90,39,2.09,2024-10-20,2024-02-28,2024-09-07,Ambato - Huachi Grande,98,85,Activo
+EC-P00402,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,65,79,49,4.12,2024-04-02,2024-06-10,2024-10-17,Santo Domingo - Vía Quevedo,100,9,Descontinuado
+EC-P00403,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,67,98,92,5.32,2024-04-22,2024-08-31,2024-12-07,Guayaquil - Vía a Daule,35,98,Pendiente de reposición
+EC-P00404,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,88,4,79,6.6,2024-04-24,2024-06-02,2024-08-14,Manta - Los Esteros,23,39,Descontinuado
+EC-P00405,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,14,77,78,8.2,2024-08-02,2024-08-28,2024-09-01,Ibarra - El Olivo,32,24,Descontinuado
+EC-P00406,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,85,92,66,5.73,2024-03-28,2025-01-01,2024-05-03,Cuenca - Parque Industrial,54,85,Pendiente de reposición
+EC-P00407,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,74,65,5,6.23,2025-01-30,2024-07-27,2024-03-16,Loja - Carigán,21,42,Descontinuado
+EC-P00408,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,21,28,72,8.32,2025-01-28,2024-02-28,,Quito - Calderon,69,51,Pendiente de reposición
+EC-P00409,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,22,24,94,5.76,2024-07-19,2024-07-21,2024-11-13,Ambato - Huachi Grande,47,71,Activo
+EC-P00410,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,91,14,99,5.97,2025-02-10,2025-01-25,2025-01-22,Santo Domingo - Vía Quevedo,50,5,Pendiente de reposición
+EC-P00411,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,85,57,25,3.6,2025-02-18,2024-09-26,2024-06-20,Guayaquil - Vía a Daule,30,42,Descontinuado
+EC-P00412,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,12,28,11,3.19,2024-05-18,2025-01-05,2024-04-17,Manta - Los Esteros,46,88,Pendiente de reposición
+EC-P00413,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,43,65,66,6.6,2024-12-21,2024-09-03,2025-01-16,Ibarra - El Olivo,78,73,Pendiente de reposición
+EC-P00414,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,92,92,28,1.43,2025-01-21,2024-09-10,2024-12-22,Cuenca - Parque Industrial,50,67,Descontinuado
+EC-P00415,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,23,85,94,2.56,2024-10-12,2024-07-23,2025-01-28,Loja - Carigán,92,72,Pendiente de reposición
+EC-P00416,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,77,1,41,0.89,2024-11-05,2025-02-05,2024-03-21,Quito - Calderon,58,55,Descontinuado
+EC-P00417,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,65,10,81,1.85,2024-08-27,2025-02-12,2024-05-08,Ambato - Huachi Grande,71,61,Pendiente de reposición
+EC-P00418,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,82,29,62,14.7,2024-08-08,2024-03-18,2024-12-09,Santo Domingo - Vía Quevedo,77,27,Pendiente de reposición
+EC-P00419,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,20,17,71,7.96,2024-10-22,2025-01-07,2024-11-16,Guayaquil - Vía a Daule,50,65,Activo
+EC-P00420,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,31,65,94,9.27,2024-12-03,2024-10-17,2024-03-06,Manta - Los Esteros,63,7,Pendiente de reposición
+EC-P00421,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,36,75,35,3.09,2024-04-13,2024-06-17,2024-11-23,Ibarra - El Olivo,26,41,Descontinuado
+EC-P00422,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,59,20,17,5.5,2024-12-06,2024-06-30,2024-06-12,Cuenca - Parque Industrial,45,15,Descontinuado
+EC-P00423,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,11,10,80,1.23,2024-06-05,2024-09-27,2024-08-02,Loja - Carigán,48,65,Descontinuado
+EC-P00424,Jabón de lavar 300 g,Aseo del hogar,EC-S001,,24,77,32,13.25,2024-03-18,2024-06-10,2024-03-04,Quito - Calderon,80,42,Descontinuado
+EC-P00425,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,75,80,87,8.01,2024-07-06,2024-10-03,,Ambato - Huachi Grande,49,40,Pendiente de reposición
+EC-P00426,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,11,72,5,13.87,2024-07-08,2024-10-11,2025-02-11,,89,4,Activo
+EC-P00427,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,60,64,36,9.6,2024-09-02,2024-02-25,2025-02-15,Guayaquil - Vía a Daule,34,48,Descontinuado
+EC-P00428,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,91,6,37,2.39,2024-05-01,2024-08-07,2024-08-06,Manta - Los Esteros,38,70,Pendiente de reposición
+EC-P00429,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,43,78,85,2.58,2024-03-09,2024-08-30,2024-06-22,Ibarra - El Olivo,48,98,Pendiente de reposición
+EC-P00430,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,25,60,36,1.6,2025-02-16,2024-08-26,2024-10-30,Cuenca - Parque Industrial,31,41,Pendiente de reposición
+EC-P00431,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,96,9,57,12.98,2025-01-26,2024-06-16,2024-08-06,Loja - Carigán,78,67,Activo
+EC-P00432,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,30,29,70,6.15,2024-06-22,2024-10-13,2024-09-20,Quito - Calderon,80,43,Pendiente de reposición
+EC-P00433,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,56,4,74,3.85,2024-03-15,2024-07-04,2024-09-22,Ambato - Huachi Grande,61,73,Activo
+EC-P00434,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,91,71,17,3.11,2025-01-10,2024-08-01,2024-06-03,Santo Domingo - Vía Quevedo,74,57,Activo
+EC-P00435,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,27,64,78,1.85,2024-08-17,2024-05-04,2024-05-23,Guayaquil - Vía a Daule,57,4,Activo
+EC-P00436,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,28,90,70,2.35,2024-11-05,2025-02-14,2025-01-28,Manta - Los Esteros,76,78,Activo
+EC-P00437,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,92,67,51,3.98,2024-04-05,2024-12-09,2024-05-19,Ibarra - El Olivo,23,78,Descontinuado
+EC-P00438,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,37,33,80,18.54,2024-12-21,2024-05-10,2024-05-04,Cuenca - Parque Industrial,27,73,Pendiente de reposición
+EC-P00439,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,28,24,97,2.66,2024-09-22,2024-05-12,2024-07-09,Loja - Carigán,82,5,Descontinuado
+EC-P00440,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,30,42,8,7.7,2024-05-02,2025-01-06,2024-07-11,Quito - Calderon,48,23,Activo
+EC-P00441,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,98,83,5,16.4,2024-07-06,2025-01-31,2024-12-26,Ambato - Huachi Grande,39,79,Activo
+EC-P00442,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,65,88,20,2.14,2025-01-28,2024-11-20,,Santo Domingo - Vía Quevedo,89,37,Pendiente de reposición
+EC-P00443,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,42,3,21,1.78,2024-09-19,2025-01-27,2024-09-25,Guayaquil - Vía a Daule,35,22,Activo
+EC-P00444,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,63,60,54,2.31,2024-12-26,2024-05-21,2024-04-15,Manta - Los Esteros,33,31,Pendiente de reposición
+EC-P00445,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,85,54,18,3.84,2024-07-28,2024-10-23,2024-07-13,Ibarra - El Olivo,85,44,Descontinuado
+EC-P00446,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,44,75,72,0.99,2024-12-14,2024-11-29,2024-08-02,Cuenca - Parque Industrial,96,38,Descontinuado
+EC-P00447,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,26,69,90,4.12,2024-12-12,2024-06-08,2024-07-19,Loja - Carigán,47,35,Activo
+EC-P00448,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,49,59,73,5.32,2024-04-18,2024-04-06,2024-05-26,Quito - Calderon,93,45,Descontinuado
+EC-P00449,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,59,79,87,6.6,2024-09-03,2024-10-03,2024-07-31,Ambato - Huachi Grande,47,18,Activo
+EC-P00450,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,19,81,33,1.23,2024-06-29,2025-02-22,2024-12-24,Santo Domingo - Vía Quevedo,39,85,Pendiente de reposición
+EC-P00451,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,47,41,63,2.56,2024-04-15,2024-06-01,2025-01-09,Guayaquil - Vía a Daule,39,54,Activo
+EC-P00452,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,98,62,97,4.89,2024-03-30,2024-08-25,2025-02-09,Manta - Los Esteros,59,19,Activo
+EC-P00453,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,51,72,85,2.77,2024-03-23,2024-04-14,2024-10-23,Ibarra - El Olivo,23,17,Activo
+EC-P00454,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,100,99,8,9.6,2025-02-19,2024-10-26,2024-12-07,Cuenca - Parque Industrial,54,92,Descontinuado
+EC-P00455,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,55,50,56,1.69,2024-06-01,2024-11-09,2024-10-25,Loja - Carigán,62,26,Pendiente de reposición
+EC-P00456,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,14,87,8,4.12,2024-03-10,2024-11-11,2025-01-30,Quito - Calderon,90,14,Activo
+EC-P00457,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,29,33,88,0.85,2024-07-19,2024-08-23,2024-05-15,Ambato - Huachi Grande,50,35,Descontinuado
+EC-P00458,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,100,1,26,5.5,2024-08-02,2024-03-21,2024-07-19,Santo Domingo - Vía Quevedo,47,79,Activo
+EC-P00459,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,49,28,74,4.92,2025-01-09,2025-01-14,,Guayaquil - Vía a Daule,70,38,Descontinuado
+EC-P00460,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,75,61,19,1.71,2025-02-23,2025-01-29,2024-10-02,Manta - Los Esteros,79,69,Pendiente de reposición
+EC-P00461,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,82,12,94,3.65,2024-02-28,2024-06-20,2025-01-21,Ibarra - El Olivo,69,93,Activo
+EC-P00462,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,68,82,58,4.44,2024-04-08,2024-08-24,2024-04-05,Cuenca - Parque Industrial,90,2,Pendiente de reposición
+EC-P00463,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,70,96,85,2.4,2024-02-26,2024-09-03,2024-10-27,Loja - Carigán,34,3,Activo
+EC-P00464,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,49,48,62,14.93,2024-09-16,2024-02-25,2024-08-14,Quito - Calderon,96,37,Activo
+EC-P00465,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,89,26,36,7.73,2024-10-24,2024-07-30,2024-06-14,Ambato - Huachi Grande,48,94,Activo
+EC-P00466,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,88,53,44,9.58,2025-01-04,2024-12-24,2025-02-06,Santo Domingo - Vía Quevedo,56,14,Descontinuado
+EC-P00467,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,39,88,100,8.8,2024-11-25,2025-01-30,2024-05-15,Guayaquil - Vía a Daule,28,18,Pendiente de reposición
+EC-P00468,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,87,91,94,2.05,2024-07-04,2024-09-25,2024-06-25,Manta - Los Esteros,47,4,Descontinuado
+EC-P00469,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,93,50,43,4.28,2024-06-27,2024-05-16,2024-10-09,Ibarra - El Olivo,76,35,Descontinuado
+EC-P00470,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,23,21,59,2.14,2024-08-15,2024-03-10,2024-10-07,Cuenca - Parque Industrial,81,8,Activo
+EC-P00471,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,94,34,21,5.09,2024-03-18,2024-03-20,2024-11-01,Loja - Carigán,74,70,Pendiente de reposición
+EC-P00472,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,38,43,91,3.84,2024-04-20,2024-08-18,2025-02-18,Quito - Calderon,72,64,Activo
+EC-P00473,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,11,9,65,1.99,2024-10-13,2024-12-04,2024-06-10,Ambato - Huachi Grande,48,96,Descontinuado
+EC-P00474,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,60,27,58,26.06,2024-12-26,2024-06-27,2024-11-19,Santo Domingo - Vía Quevedo,43,91,Activo
+EC-P00475,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,50,36,81,10.65,2024-09-26,2024-05-12,2024-06-04,Guayaquil - Vía a Daule,27,6,Descontinuado
+EC-P00476,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,90,3,49,2.75,2024-05-06,2024-05-03,,Manta - Los Esteros,51,87,Descontinuado
+EC-P00477,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,,86,80,80,3.69,2024-03-18,2024-05-13,2024-05-20,Ibarra - El Olivo,22,67,Descontinuado
+EC-P00478,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,86,66,24,2.14,2024-07-29,2025-02-04,2025-01-20,Cuenca - Parque Industrial,30,6,Descontinuado
+EC-P00479,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,54,17,90,8.45,2025-01-23,2024-08-07,2025-02-08,Loja - Carigán,60,20,Activo
+EC-P00480,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,27,64,43,2.77,2024-11-14,2024-11-30,2024-03-22,Quito - Calderon,70,58,Descontinuado
+EC-P00481,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,50,58,78,2.88,2024-10-14,2024-04-17,2024-05-29,Ambato - Huachi Grande,83,49,Activo
+EC-P00482,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,68,10,29,1.99,2024-10-31,2024-06-07,2024-03-23,Santo Domingo - Vía Quevedo,37,11,Descontinuado
+EC-P00483,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,22,60,73,4.33,2024-07-09,2024-11-08,2024-07-12,Guayaquil - Vía a Daule,62,3,Pendiente de reposición
+EC-P00484,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,50,14,6,9.8,2024-06-02,2024-12-19,2024-09-08,Manta - Los Esteros,60,72,Pendiente de reposición
+EC-P00485,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,26,12,43,,2025-01-17,2024-09-16,2025-02-24,Ibarra - El Olivo,73,20,Pendiente de reposición
+EC-P00486,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,62,31,24,20.5,2024-04-30,2024-06-10,2025-02-06,Cuenca - Parque Industrial,89,100,Pendiente de reposición
+EC-P00487,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,79,72,6,3.42,2024-07-11,2024-05-06,2024-05-01,Loja - Carigán,67,63,Activo
+EC-P00488,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,73,90,77,3.56,2024-02-26,2024-08-15,2024-03-06,Quito - Calderon,75,19,Pendiente de reposición
+EC-P00489,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,18,50,77,1.34,2024-11-03,2024-08-30,2025-02-19,Ambato - Huachi Grande,44,19,Activo
+EC-P00490,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,79,74,87,3.84,2024-08-07,2024-04-09,2024-10-18,Santo Domingo - Vía Quevedo,80,26,Pendiente de reposición
+EC-P00491,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,23,13,15,19.9,2024-03-27,2024-05-21,2024-11-21,Guayaquil - Vía a Daule,31,28,Pendiente de reposición
+EC-P00492,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,18,64,86,1.03,2024-09-13,2024-06-09,2024-11-09,Manta - Los Esteros,73,38,Activo
+EC-P00493,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,24,35,14,2.66,2024-05-04,2024-06-24,,Ibarra - El Olivo,91,71,Pendiente de reposición
+EC-P00494,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,53,41,30,3.3,2024-03-16,2025-01-13,2024-09-19,Cuenca - Parque Industrial,24,77,Descontinuado
+EC-P00495,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,85,83,13,1.43,2024-04-05,2024-03-17,2025-02-02,Loja - Carigán,49,75,Pendiente de reposición
+EC-P00496,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,15,34,57,5.56,2024-08-22,2025-01-12,2025-01-16,Quito - Calderon,49,96,Descontinuado
+EC-P00497,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,66,49,41,8.9,2024-06-27,2024-10-08,2024-07-26,,27,37,Descontinuado
+EC-P00498,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,17,63,66,2.31,2025-01-25,2025-01-24,2024-11-21,Santo Domingo - Vía Quevedo,23,46,Pendiente de reposición
+EC-P00499,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,13,61,77,5.28,2024-07-22,2025-02-21,2025-01-29,Guayaquil - Vía a Daule,42,18,Pendiente de reposición
+EC-P00500,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,34,49,27,3.98,2024-03-09,2024-11-24,2025-02-13,Manta - Los Esteros,78,20,Descontinuado
+EC-P00501,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,85,89,41,8.24,2024-04-22,2024-04-07,2025-02-15,Ibarra - El Olivo,68,93,Descontinuado
+EC-P00502,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,12,95,49,1.06,2024-06-09,2024-06-13,2024-11-10,Cuenca - Parque Industrial,25,23,Pendiente de reposición
+EC-P00503,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,82,6,53,5.5,2024-11-07,2024-04-29,2024-05-09,Loja - Carigán,21,58,Activo
+EC-P00504,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,71,97,44,3.28,2024-11-27,2024-02-26,2024-07-07,Quito - Calderon,58,14,Descontinuado
+EC-P00505,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,58,17,26,5.98,2024-06-23,2024-07-07,2025-01-03,Ambato - Huachi Grande,62,89,Pendiente de reposición
+EC-P00506,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,15,76,81,1.78,2024-11-16,2024-06-17,2025-02-06,Santo Domingo - Vía Quevedo,90,26,Pendiente de reposición
+EC-P00507,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,68,25,16,3.24,2024-04-04,2024-08-19,2024-06-27,Guayaquil - Vía a Daule,25,83,Activo
+EC-P00508,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,13,32,79,1.92,2024-05-07,2025-02-16,2024-10-11,Manta - Los Esteros,38,61,Descontinuado
+EC-P00509,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,45,7,58,6.47,2024-09-02,2024-04-05,2024-08-26,Ibarra - El Olivo,86,77,Descontinuado
+EC-P00510,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,40,22,74,2.52,2024-03-22,2024-09-23,,Cuenca - Parque Industrial,76,70,Pendiente de reposición
+EC-P00511,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,62,23,25,16.51,2024-07-23,2024-04-29,2024-03-08,Loja - Carigán,34,68,Descontinuado
+EC-P00512,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,79,3,36,4.4,2024-08-16,2025-01-25,2024-08-30,Quito - Calderon,46,29,Descontinuado
+EC-P00513,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,75,91,68,2.46,2024-10-31,2024-04-23,2024-12-10,Ambato - Huachi Grande,96,73,Pendiente de reposición
+EC-P00514,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,76,8,2,8.12,2024-10-04,2024-11-08,2024-05-28,Santo Domingo - Vía Quevedo,24,53,Activo
+EC-P00515,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,96,51,40,2.05,2024-03-16,2024-05-04,2024-11-26,Guayaquil - Vía a Daule,61,4,Descontinuado
+EC-P00516,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,69,17,27,2.13,2025-01-14,2024-06-18,2024-05-29,Manta - Los Esteros,79,75,Pendiente de reposición
+EC-P00517,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,48,71,86,2.88,2024-04-29,2024-07-02,2024-08-29,Ibarra - El Olivo,95,3,Descontinuado
+EC-P00518,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,82,3,82,2.39,2024-10-03,2024-12-10,2024-08-26,Cuenca - Parque Industrial,48,31,Activo
+EC-P00519,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,43,21,31,2.58,2025-02-19,2024-06-25,2025-01-17,Loja - Carigán,22,25,Pendiente de reposición
+EC-P00520,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,90,68,74,12.78,2024-04-02,2024-11-26,2024-10-30,Quito - Calderon,81,26,Pendiente de reposición
+EC-P00521,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,13,39,98,0.99,2024-06-02,2024-11-05,2024-09-18,Ambato - Huachi Grande,46,46,Pendiente de reposición
+EC-P00522,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,62,79,95,0.82,2024-05-16,2024-07-06,2024-12-30,Santo Domingo - Vía Quevedo,34,12,Activo
+EC-P00523,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,17,85,74,4.28,2024-05-01,2025-01-29,2024-03-30,Guayaquil - Vía a Daule,76,89,Activo
+EC-P00524,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,100,86,94,5.78,2024-08-11,2024-04-12,2024-06-04,Manta - Los Esteros,77,57,Activo
+EC-P00525,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,54,69,68,1.62,2024-07-24,2024-11-05,2024-05-13,Ibarra - El Olivo,77,56,Descontinuado
+EC-P00526,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,98,24,4,3.94,2024-03-08,2024-12-21,2024-05-23,Cuenca - Parque Industrial,89,80,Activo
+EC-P00527,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,20,9,12,30.35,2024-06-26,2025-02-22,,Loja - Carigán,46,32,Descontinuado
+EC-P00528,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,43,7,63,9.27,2024-09-26,2024-07-24,2024-03-08,Quito - Calderon,66,71,Activo
+EC-P00529,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,29,91,48,12.78,2024-10-05,2024-07-10,2024-08-16,Ambato - Huachi Grande,28,40,Activo
+EC-P00530,Bizcochos de Cayambe 300 g,Panadería,EC-S003,,37,45,62,6.05,2024-12-08,2025-01-12,2024-04-20,Santo Domingo - Vía Quevedo,34,23,Pendiente de reposición
+EC-P00531,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,85,28,32,7.3,2025-01-17,2024-06-25,2025-01-28,Guayaquil - Vía a Daule,57,41,Pendiente de reposición
+EC-P00532,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,26,67,46,3.76,2024-12-08,2024-09-12,2024-04-04,Manta - Los Esteros,54,46,Pendiente de reposición
+EC-P00533,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,91,78,61,22.25,2024-05-05,2024-10-27,2024-08-10,Ibarra - El Olivo,63,15,Pendiente de reposición
+EC-P00534,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,50,46,38,5.73,2024-10-01,2024-07-03,2024-07-31,Cuenca - Parque Industrial,88,70,Activo
+EC-P00535,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,98,65,76,11.52,2024-09-27,2024-07-19,2024-06-27,Loja - Carigán,62,47,Activo
+EC-P00536,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,37,53,61,0.99,2024-04-03,2024-07-17,2024-03-21,Quito - Calderon,90,89,Pendiente de reposición
+EC-P00537,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,78,68,68,2.58,2024-09-12,2024-03-05,2024-12-25,Ambato - Huachi Grande,89,24,Pendiente de reposición
+EC-P00538,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,48,27,73,2.72,2025-01-13,2024-04-12,2024-05-30,Santo Domingo - Vía Quevedo,52,97,Descontinuado
+EC-P00539,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,74,10,74,22.0,2024-07-27,2024-10-02,2024-03-20,Guayaquil - Vía a Daule,100,66,Pendiente de reposición
+EC-P00540,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,18,7,58,2.87,2024-11-26,2024-08-05,2024-06-26,Manta - Los Esteros,88,96,Descontinuado
+EC-P00541,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,95,66,69,2.12,2024-06-08,2024-03-28,2025-02-04,Ibarra - El Olivo,92,72,Pendiente de reposición
+EC-P00542,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,39,93,57,2.22,2024-06-04,2024-05-28,2025-01-03,Cuenca - Parque Industrial,26,44,Pendiente de reposición
+EC-P00543,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,48,72,55,2.77,2024-09-18,2024-05-12,2024-06-30,Loja - Carigán,51,41,Activo
+EC-P00544,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,58,15,87,5.66,2024-07-10,2024-06-30,,Quito - Calderon,52,81,Pendiente de reposición
+EC-P00545,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,39,55,39,2.98,2024-08-15,2024-07-07,2024-06-20,Ambato - Huachi Grande,47,59,Pendiente de reposición
+EC-P00546,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,84,28,29,4.53,2025-02-09,2025-02-15,2024-12-14,Santo Domingo - Vía Quevedo,54,32,Descontinuado
+EC-P00547,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,30,55,4,6.39,2024-08-25,2024-07-28,2025-01-31,Guayaquil - Vía a Daule,56,31,Activo
+EC-P00548,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,14,84,15,7.15,2025-01-28,2025-02-07,2024-12-12,Manta - Los Esteros,51,73,Activo
+EC-P00549,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,21,15,27,2.05,2025-02-05,2024-10-11,2024-08-08,Ibarra - El Olivo,37,41,Activo
+EC-P00550,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,17,19,74,4.06,2024-10-04,2024-12-08,2024-07-23,Cuenca - Parque Industrial,58,27,Descontinuado
+EC-P00551,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,34,92,26,2.22,2024-09-01,2024-04-10,2024-12-27,Loja - Carigán,28,71,Activo
+EC-P00552,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,56,48,82,4.39,2024-10-18,2024-12-21,2025-01-11,Quito - Calderon,71,65,Pendiente de reposición
+EC-P00553,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,64,71,69,3.74,2024-10-10,2024-06-14,2024-10-10,Ambato - Huachi Grande,60,67,Activo
+EC-P00554,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,87,62,2,5.47,2024-07-09,2024-03-25,2024-09-30,Santo Domingo - Vía Quevedo,22,38,Pendiente de reposición
+EC-P00555,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,24,25,52,4.63,2024-05-25,2024-05-23,2024-09-17,Guayaquil - Vía a Daule,24,77,Pendiente de reposición
+EC-P00556,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,47,1,60,4.47,2025-01-29,2024-05-19,2024-04-18,Manta - Los Esteros,32,87,Descontinuado
+EC-P00557,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,61,8,45,4.4,2024-06-20,2024-09-27,2024-09-17,Ibarra - El Olivo,73,64,Descontinuado
+EC-P00558,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,48,2,16,2.3,2024-03-26,2024-11-24,2024-06-08,Cuenca - Parque Industrial,27,1,Descontinuado
+EC-P00559,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,37,96,82,4.28,2024-10-06,2025-01-14,2024-12-06,Loja - Carigán,35,23,Pendiente de reposición
+EC-P00560,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,45,36,97,17.8,2024-12-27,2024-05-26,2025-01-25,Quito - Calderon,36,6,Activo
+EC-P00561,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,87,97,28,1.39,2024-06-12,2024-09-23,,Ambato - Huachi Grande,58,21,Activo
+EC-P00562,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,37,47,34,9.12,2024-07-30,2024-10-31,2024-07-20,Santo Domingo - Vía Quevedo,38,89,Pendiente de reposición
+EC-P00563,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,59,62,57,10.25,2024-09-11,2024-07-16,2024-02-25,Guayaquil - Vía a Daule,90,94,Pendiente de reposición
+EC-P00564,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,62,40,86,6.18,2024-07-15,2024-11-16,2024-06-05,Manta - Los Esteros,45,86,Pendiente de reposición
+EC-P00565,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,63,12,82,1.81,2024-09-23,2024-07-01,2024-05-23,Ibarra - El Olivo,56,31,Pendiente de reposición
+EC-P00566,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,38,72,39,6.05,2024-07-10,2024-06-24,2024-10-10,Cuenca - Parque Industrial,59,8,Activo
+EC-P00567,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,76,21,3,6.15,2025-01-21,2024-08-10,2024-03-14,Loja - Carigán,31,47,Descontinuado
+EC-P00568,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,34,94,69,0.68,2025-01-03,2024-03-12,2024-07-17,,96,30,Pendiente de reposición
+EC-P00569,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,25,62,11,2.67,2024-10-01,2024-12-01,2024-09-07,Ambato - Huachi Grande,57,98,Pendiente de reposición
+EC-P00570,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,86,16,37,2.31,2024-03-27,2024-05-09,2024-12-20,Santo Domingo - Vía Quevedo,34,66,Activo
+EC-P00571,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,41,21,47,4.8,2024-03-07,2025-01-01,2024-04-26,Guayaquil - Vía a Daule,50,99,Activo
+EC-P00572,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,77,54,10,2.49,2024-07-27,2024-10-02,2024-12-22,Manta - Los Esteros,64,73,Activo
+EC-P00573,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,41,61,69,1.03,2024-07-26,2025-02-03,2024-07-27,Ibarra - El Olivo,30,100,Descontinuado
+EC-P00574,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,44,8,52,3.14,2024-05-11,2024-12-10,2024-08-04,Cuenca - Parque Industrial,42,66,Activo
+EC-P00575,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,53,89,100,11.0,2024-07-01,2024-04-06,2024-10-06,Loja - Carigán,22,83,Pendiente de reposición
+EC-P00576,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,68,29,100,4.1,2024-11-13,2024-09-27,2024-07-16,Quito - Calderon,70,26,Pendiente de reposición
+EC-P00577,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,96,34,57,6.84,2024-11-23,2024-10-20,2024-06-19,Ambato - Huachi Grande,71,17,Descontinuado
+EC-P00578,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,33,4,31,6.23,2024-03-13,2025-01-12,,Santo Domingo - Vía Quevedo,46,92,Activo
+EC-P00579,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,33,89,15,2.31,2024-08-27,2024-06-20,2024-10-28,Guayaquil - Vía a Daule,90,52,Descontinuado
+EC-P00580,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,90,17,17,2.88,2024-03-31,2024-09-03,2024-03-10,Manta - Los Esteros,82,84,Pendiente de reposición
+EC-P00581,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,31,29,57,2.49,2024-10-26,2024-06-18,2024-10-11,Ibarra - El Olivo,25,22,Activo
+EC-P00582,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,92,3,81,,2024-04-05,2024-02-25,2024-12-19,Cuenca - Parque Industrial,62,20,Pendiente de reposición
+EC-P00583,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,,66,31,18,2.66,2024-04-06,2024-12-28,2024-04-08,Loja - Carigán,85,39,Pendiente de reposición
+EC-P00584,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,83,17,39,11.0,2024-06-03,2024-07-11,2024-03-31,Quito - Calderon,33,20,Activo
+EC-P00585,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,84,9,46,4.1,2024-06-08,2024-05-19,2024-12-10,Ambato - Huachi Grande,30,68,Pendiente de reposición
+EC-P00586,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,76,57,78,7.7,2024-06-18,2024-06-27,2024-04-28,Santo Domingo - Vía Quevedo,52,86,Descontinuado
+EC-P00587,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,26,1,9,5.34,2025-02-10,2024-04-05,2024-12-02,Guayaquil - Vía a Daule,82,8,Pendiente de reposición
+EC-P00588,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,61,31,100,11.56,2024-12-30,2024-03-16,2024-09-26,Manta - Los Esteros,95,61,Activo
+EC-P00589,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,15,75,78,1.82,2025-02-01,2025-02-12,2025-02-14,Ibarra - El Olivo,71,21,Descontinuado
+EC-P00590,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,73,83,74,4.97,2024-03-29,2025-02-05,2024-07-22,Cuenca - Parque Industrial,87,10,Descontinuado
+EC-P00591,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,41,76,47,2.73,2024-09-15,2024-04-20,2024-06-06,Loja - Carigán,50,50,Pendiente de reposición
+EC-P00592,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,14,75,10,10.65,2024-10-04,2025-01-25,2024-07-01,Quito - Calderon,65,62,Activo
+EC-P00593,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,99,59,12,5.5,2024-06-24,2024-09-20,2025-02-12,Ambato - Huachi Grande,52,57,Pendiente de reposición
+EC-P00594,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,80,6,92,4.1,2025-01-14,2025-01-20,2024-09-16,Santo Domingo - Vía Quevedo,26,71,Descontinuado
+EC-P00595,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,49,89,65,2.56,2024-05-24,2024-08-11,,Guayaquil - Vía a Daule,37,48,Activo
+EC-P00596,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,25,74,100,4.89,2024-06-07,2024-12-07,2024-12-04,Manta - Los Esteros,41,59,Descontinuado
+EC-P00597,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,39,78,97,6.01,2024-10-29,2024-10-19,2024-07-17,Ibarra - El Olivo,54,89,Pendiente de reposición
+EC-P00598,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,94,58,17,2.78,2024-08-01,2024-07-05,2024-12-19,Cuenca - Parque Industrial,57,74,Pendiente de reposición
+EC-P00599,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,11,17,59,5.97,2024-07-20,2024-03-27,2024-04-08,Loja - Carigán,69,100,Pendiente de reposición
+EC-P00600,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,21,52,80,4.12,2024-06-03,2024-11-04,2025-01-01,Quito - Calderon,49,37,Pendiente de reposición
+EC-P00601,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,38,91,94,6.07,2024-07-12,2025-02-17,2024-11-21,Ambato - Huachi Grande,53,87,Descontinuado
+EC-P00602,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,58,23,66,1.98,2024-04-29,2024-05-12,2025-02-24,Santo Domingo - Vía Quevedo,82,61,Pendiente de reposición
+EC-P00603,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,85,16,74,3.16,2024-11-18,2024-10-08,2024-12-03,Guayaquil - Vía a Daule,58,36,Pendiente de reposición
+EC-P00604,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,63,62,98,2.14,2024-05-30,2024-03-21,2025-01-22,Manta - Los Esteros,62,45,Pendiente de reposición
+EC-P00605,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,54,86,69,4.45,2024-11-26,2024-08-15,2024-04-08,Ibarra - El Olivo,29,8,Descontinuado
+EC-P00606,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,30,25,11,7.4,2024-12-25,2024-07-12,2024-06-28,Cuenca - Parque Industrial,42,76,Activo
+EC-P00607,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,57,25,98,2.4,2024-06-14,2024-02-25,2024-05-14,Loja - Carigán,78,37,Activo
+EC-P00608,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,18,72,71,1.99,2024-05-05,2024-08-12,2024-06-20,Quito - Calderon,25,81,Activo
+EC-P00609,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,16,34,89,18.54,2024-12-26,2024-02-27,2024-04-29,Ambato - Huachi Grande,35,52,Pendiente de reposición
+EC-P00610,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,39,80,68,2.66,2024-07-20,2024-08-06,2024-08-15,Santo Domingo - Vía Quevedo,46,54,Descontinuado
+EC-P00611,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,59,82,69,2.7,2024-05-04,2024-03-25,2024-03-03,Guayaquil - Vía a Daule,30,34,Descontinuado
+EC-P00612,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,79,28,4,12.3,2025-02-01,2024-09-20,,Manta - Los Esteros,42,46,Activo
+EC-P00613,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,78,61,6,0.68,2024-05-27,2024-10-06,2024-12-18,Ibarra - El Olivo,49,60,Activo
+EC-P00614,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,22,10,53,3.78,2024-08-08,2024-10-26,2024-04-14,Cuenca - Parque Industrial,64,7,Activo
+EC-P00615,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,10,17,70,0.45,2024-12-29,2024-12-23,2024-09-08,Loja - Carigán,100,63,Pendiente de reposición
+EC-P00616,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,34,32,22,4.32,2024-05-02,2024-11-02,2025-02-07,Quito - Calderon,42,27,Activo
+EC-P00617,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,74,62,6,3.98,2024-12-27,2025-01-13,2024-08-14,Ambato - Huachi Grande,65,96,Activo
+EC-P00618,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,10,11,29,4.43,2025-02-13,2024-10-08,2024-07-22,Santo Domingo - Vía Quevedo,29,72,Pendiente de reposición
+EC-P00619,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,11,87,64,4.79,2024-08-30,2024-06-08,2024-06-05,Guayaquil - Vía a Daule,29,6,Activo
+EC-P00620,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,99,68,1,6.05,2024-07-13,2024-02-25,2024-09-08,Manta - Los Esteros,59,16,Descontinuado
+EC-P00621,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,64,14,44,6.56,2024-06-23,2024-05-16,2024-12-29,Ibarra - El Olivo,53,33,Activo
+EC-P00622,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,58,55,5,3.8,2024-12-31,2024-04-17,2025-01-06,Cuenca - Parque Industrial,62,89,Activo
+EC-P00623,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,26,100,13,2.22,2024-11-23,2024-09-18,2025-01-07,Loja - Carigán,45,45,Descontinuado
+EC-P00624,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,72,72,68,1.39,2024-09-29,2024-06-26,2024-11-17,Quito - Calderon,39,78,Activo
+EC-P00625,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,36,82,85,6.82,2024-04-28,2024-03-29,2024-08-05,Ambato - Huachi Grande,27,67,Descontinuado
+EC-P00626,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,24,21,4,5.97,2024-04-05,2024-06-27,2024-10-28,Santo Domingo - Vía Quevedo,85,17,Pendiente de reposición
+EC-P00627,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,16,75,42,2.06,2024-07-23,2024-03-21,2024-05-24,Guayaquil - Vía a Daule,22,46,Activo
+EC-P00628,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,39,19,18,14.9,2024-03-30,2024-07-18,2025-01-20,Manta - Los Esteros,58,90,Activo
+EC-P00629,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,89,56,74,2.75,2024-11-10,2024-07-30,,Ibarra - El Olivo,27,51,Pendiente de reposición
+EC-P00630,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,57,82,59,6.56,2024-09-10,2024-11-20,2024-06-11,Cuenca - Parque Industrial,44,57,Activo
+EC-P00631,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,61,22,98,25.65,2024-03-07,2024-10-02,2024-11-09,Loja - Carigán,90,11,Activo
+EC-P00632,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,56,28,76,2.67,2024-10-25,2025-02-04,2024-09-02,Quito - Calderon,93,69,Activo
+EC-P00633,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,21,24,2,2.17,2024-04-05,2024-09-11,2024-09-28,Ambato - Huachi Grande,87,36,Pendiente de reposición
+EC-P00634,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,59,29,100,5.28,2024-04-04,2024-11-29,2025-01-01,Santo Domingo - Vía Quevedo,74,16,Descontinuado
+EC-P00635,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,20,68,20,11.94,2025-01-09,2024-07-04,2024-11-02,Guayaquil - Vía a Daule,38,51,Activo
+EC-P00636,Leche entera 1 l,Lácteos,EC-S005,,99,6,88,3.09,2024-05-15,2024-07-16,2024-12-14,Manta - Los Esteros,49,9,Activo
+EC-P00637,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,24,27,35,8.52,2024-10-14,2025-01-31,2024-11-20,Ibarra - El Olivo,49,58,Activo
+EC-P00638,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,78,94,7,4.79,2024-09-06,2024-11-03,2024-05-22,Cuenca - Parque Industrial,69,40,Pendiente de reposición
+EC-P00639,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,52,31,18,0.82,2024-04-28,2024-11-21,2025-02-02,,77,16,Pendiente de reposición
+EC-P00640,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,45,70,98,2.09,2024-08-10,2024-07-27,2024-05-09,Quito - Calderon,25,39,Pendiente de reposición
+EC-P00641,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,89,35,19,4.45,2025-01-31,2024-10-08,2024-05-07,Ambato - Huachi Grande,49,55,Descontinuado
+EC-P00642,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,63,57,11,5.36,2025-01-11,2024-12-23,2024-05-10,Santo Domingo - Vía Quevedo,20,100,Descontinuado
+EC-P00643,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,49,3,7,6.0,2024-09-19,2024-10-31,2024-03-13,Guayaquil - Vía a Daule,75,46,Pendiente de reposición
+EC-P00644,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,26,59,54,7.96,2024-08-10,2024-11-24,2024-03-19,Manta - Los Esteros,92,49,Activo
+EC-P00645,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,93,68,71,0.82,2025-02-09,2024-03-11,2024-09-17,Ibarra - El Olivo,30,37,Descontinuado
+EC-P00646,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,81,16,69,4.58,2025-01-06,2024-08-04,,Cuenca - Parque Industrial,23,96,Pendiente de reposición
+EC-P00647,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,74,60,27,4.4,2024-06-17,2024-05-22,2024-11-17,Loja - Carigán,99,68,Pendiente de reposición
+EC-P00648,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,19,78,90,4.1,2024-12-24,2024-04-15,2024-07-29,Quito - Calderon,72,84,Descontinuado
+EC-P00649,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,64,97,91,2.56,2024-11-25,2024-08-20,2024-08-02,Ambato - Huachi Grande,48,100,Activo
+EC-P00650,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,49,93,15,4.0,2024-04-27,2024-05-01,2024-04-27,Santo Domingo - Vía Quevedo,52,31,Pendiente de reposición
+EC-P00651,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,99,10,88,11.1,2024-07-14,2024-12-05,2025-01-20,Guayaquil - Vía a Daule,69,98,Activo
+EC-P00652,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,60,1,42,2.35,2024-11-16,2024-08-27,2024-10-15,Manta - Los Esteros,42,91,Activo
+EC-P00653,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,90,1,40,0.9,2024-10-20,2025-01-11,2025-02-16,Ibarra - El Olivo,52,19,Descontinuado
+EC-P00654,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,79,53,12,9.27,2024-08-18,2024-05-29,2025-01-10,Cuenca - Parque Industrial,45,95,Descontinuado
+EC-P00655,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,22,58,2,0.45,2025-02-07,2024-06-28,2024-11-14,Loja - Carigán,33,68,Activo
+EC-P00656,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,51,47,6,2.75,2024-11-23,2024-08-11,2024-06-18,Quito - Calderon,53,4,Pendiente de reposición
+EC-P00657,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,65,63,41,16.4,2024-04-02,2025-01-07,2024-03-29,Ambato - Huachi Grande,28,26,Pendiente de reposición
+EC-P00658,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,55,25,87,3.42,2024-05-13,2024-03-02,2025-01-29,Santo Domingo - Vía Quevedo,69,48,Pendiente de reposición
+EC-P00659,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,18,86,20,1.6,2024-12-26,2024-12-04,2024-11-29,Guayaquil - Vía a Daule,64,34,Descontinuado
+EC-P00660,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,37,3,45,11.1,2024-10-25,2024-04-22,2024-11-21,Manta - Los Esteros,39,28,Descontinuado
+EC-P00661,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,88,40,29,14.4,2025-02-24,2024-06-24,2024-02-25,Ibarra - El Olivo,96,87,Descontinuado
+EC-P00662,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,20,51,33,3.48,2024-04-03,2025-01-24,2025-02-12,Cuenca - Parque Industrial,80,41,Activo
+EC-P00663,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,99,54,71,1.54,2024-10-22,2024-08-14,,Loja - Carigán,80,10,Descontinuado
+EC-P00664,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,46,88,20,5.11,2024-10-08,2024-12-08,2024-04-01,Quito - Calderon,59,79,Pendiente de reposición
+EC-P00665,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,19,77,66,11.0,2024-11-07,2025-02-16,2024-08-25,Ambato - Huachi Grande,62,100,Activo
+EC-P00666,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,12,83,93,1.43,2024-10-27,2024-06-28,2024-07-24,Santo Domingo - Vía Quevedo,22,9,Pendiente de reposición
+EC-P00667,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,69,98,89,2.18,2024-10-29,2024-04-09,2024-06-01,Guayaquil - Vía a Daule,29,34,Descontinuado
+EC-P00668,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,63,38,77,0.89,2024-12-23,2025-02-12,2024-04-26,Manta - Los Esteros,23,18,Activo
+EC-P00669,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,78,16,37,4.35,2024-10-12,2024-12-04,2024-06-01,Ibarra - El Olivo,25,96,Pendiente de reposición
+EC-P00670,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,72,20,71,2.4,2024-06-29,2024-05-17,2024-10-29,Cuenca - Parque Industrial,87,68,Descontinuado
+EC-P00671,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,58,24,25,9.95,2024-08-24,2024-11-17,2024-03-21,Loja - Carigán,75,26,Activo
+EC-P00672,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,22,61,2.58,2025-01-04,2024-09-29,2025-02-08,Quito - Calderon,54,100,Descontinuado
+EC-P00673,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,54,53,33,1.92,2024-04-07,2025-01-17,2024-07-05,Ambato - Huachi Grande,94,82,Pendiente de reposición
+EC-P00674,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,64,10,100,2.75,2024-10-14,2024-06-05,2024-10-27,Santo Domingo - Vía Quevedo,97,52,Activo
+EC-P00675,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,12,54,48,0.82,2024-11-06,2024-12-20,2024-04-21,Guayaquil - Vía a Daule,31,88,Pendiente de reposición
+EC-P00676,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,61,14,49,4.45,2024-06-10,2024-12-12,2024-07-25,Manta - Los Esteros,74,35,Descontinuado
+EC-P00677,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,28,62,81,4.45,2024-03-27,2024-06-25,2024-10-07,Ibarra - El Olivo,28,30,Descontinuado
+EC-P00678,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,23,6,40,2.31,2024-03-20,2024-12-19,2024-06-19,Cuenca - Parque Industrial,95,24,Pendiente de reposición
+EC-P00679,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,87,51,67,,2025-01-07,2024-06-05,2024-05-06,Loja - Carigán,55,100,Pendiente de reposición
+EC-P00680,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,59,31,3,9.95,2024-09-15,2025-01-21,,Quito - Calderon,48,51,Activo
+EC-P00681,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,13,88,11,3.09,2024-11-19,2024-05-05,2024-12-14,Ambato - Huachi Grande,100,52,Pendiente de reposición
+EC-P00682,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,81,87,15,6.39,2025-01-08,2025-01-25,2024-09-09,Santo Domingo - Vía Quevedo,94,10,Pendiente de reposición
+EC-P00683,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,61,77,45,2.75,2024-03-21,2024-02-29,2024-06-22,Guayaquil - Vía a Daule,51,48,Pendiente de reposición
+EC-P00684,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,80,91,36,1.23,2024-03-24,2024-07-08,2024-10-26,Manta - Los Esteros,81,74,Activo
+EC-P00685,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,39,57,54,2.14,2024-12-06,2024-03-06,2024-08-11,Ibarra - El Olivo,77,32,Activo
+EC-P00686,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,69,21,68,59.23,2024-12-23,2024-11-26,2024-09-21,Cuenca - Parque Industrial,36,35,Descontinuado
+EC-P00687,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,60,43,32,2.31,2024-07-05,2024-10-04,2024-07-09,Loja - Carigán,77,60,Activo
+EC-P00688,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,22,43,3,3.94,2025-02-01,2024-07-26,2024-10-08,Quito - Calderon,45,87,Pendiente de reposición
+EC-P00689,Tostado de maíz 200 g,Bocadillos,EC-S002,,79,47,51,9.45,2024-07-19,2025-02-16,2025-01-28,Ambato - Huachi Grande,83,69,Descontinuado
+EC-P00690,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,47,63,86,4.12,2024-05-19,2025-02-13,2024-05-07,Santo Domingo - Vía Quevedo,76,29,Activo
+EC-P00691,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,20,25,73,5.06,2024-10-08,2024-07-02,2024-09-25,Guayaquil - Vía a Daule,78,1,Descontinuado
+EC-P00692,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,41,22,11,7.7,2024-06-19,2024-04-23,2024-04-17,Manta - Los Esteros,86,30,Activo
+EC-P00693,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,46,80,88,5.74,2024-09-19,2024-06-07,2024-06-17,Ibarra - El Olivo,62,22,Descontinuado
+EC-P00694,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,67,57,36,1.54,2024-08-02,2024-04-10,2024-05-27,Cuenca - Parque Industrial,78,60,Activo
+EC-P00695,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,51,19,96,4.0,2024-11-23,2025-02-09,2024-06-26,Loja - Carigán,73,42,Activo
+EC-P00696,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,42,12,28,1.85,2024-03-10,2024-04-01,2024-05-10,Quito - Calderon,80,8,Descontinuado
+EC-P00697,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,85,86,21,6.24,2024-06-30,2024-07-24,,Ambato - Huachi Grande,78,53,Pendiente de reposición
+EC-P00698,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,23,43,75,2.49,2024-11-08,2024-10-31,2024-04-03,Santo Domingo - Vía Quevedo,91,86,Descontinuado
+EC-P00699,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,84,26,37,4.63,2024-04-15,2024-02-27,2025-01-24,Guayaquil - Vía a Daule,46,67,Pendiente de reposición
+EC-P00700,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,28,38,23,45.35,2024-10-28,2024-12-15,2024-08-08,Manta - Los Esteros,48,56,Pendiente de reposición
+EC-P00701,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,62,49,38,2.75,2024-12-16,2024-05-29,2024-10-09,Ibarra - El Olivo,42,44,Descontinuado
+EC-P00702,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,65,94,4,2.05,2024-07-31,2025-01-30,2024-12-28,Cuenca - Parque Industrial,66,36,Pendiente de reposición
+EC-P00703,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,18,8,68,1.71,2024-06-02,2024-10-03,2024-04-19,Loja - Carigán,54,45,Pendiente de reposición
+EC-P00704,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,70,29,24,0.45,2024-03-31,2024-10-26,2024-09-17,Quito - Calderon,62,55,Pendiente de reposición
+EC-P00705,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,23,71,32,1.85,2024-04-14,2025-01-16,2024-08-18,Ambato - Huachi Grande,63,23,Descontinuado
+EC-P00706,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,26,83,24,4.56,2025-02-07,2024-10-29,2024-05-17,Santo Domingo - Vía Quevedo,75,12,Pendiente de reposición
+EC-P00707,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,20,42,45,9.95,2024-03-22,2024-06-25,2024-09-22,Guayaquil - Vía a Daule,72,28,Descontinuado
+EC-P00708,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,55,58,6,7.42,2025-01-17,2024-07-12,2024-09-23,Manta - Los Esteros,48,17,Descontinuado
+EC-P00709,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,82,67,67,2.93,2024-03-25,2024-07-07,2024-10-19,Ibarra - El Olivo,26,1,Pendiente de reposición
+EC-P00710,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,73,12,28,16.5,2024-09-15,2024-06-08,2024-11-29,,89,92,Activo
+EC-P00711,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,81,83,36,20.5,2024-10-26,2025-01-07,2024-10-16,Loja - Carigán,74,86,Pendiente de reposición
+EC-P00712,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,20,65,61,1.71,2024-07-04,2024-07-10,2024-10-15,Quito - Calderon,51,78,Activo
+EC-P00713,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,78,38,27,13.35,2024-04-06,2024-07-09,2024-09-12,Ambato - Huachi Grande,54,42,Activo
+EC-P00714,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,84,58,28,5.55,2024-04-17,2025-02-04,,Santo Domingo - Vía Quevedo,51,12,Activo
+EC-P00715,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,32,38,23,2.4,2024-06-16,2024-05-29,2025-02-02,Guayaquil - Vía a Daule,52,11,Descontinuado
+EC-P00716,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,90,75,6,4.97,2024-07-06,2025-01-01,2024-08-31,Manta - Los Esteros,55,64,Activo
+EC-P00717,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,70,81,75,2.06,2024-09-08,2024-02-27,2024-02-29,Ibarra - El Olivo,24,54,Pendiente de reposición
+EC-P00718,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,90,22,20,4.79,2024-06-30,2025-02-22,2025-01-13,Cuenca - Parque Industrial,81,88,Pendiente de reposición
+EC-P00719,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,100,7,14,2.2,2024-12-16,2024-03-06,2024-07-25,Loja - Carigán,26,33,Pendiente de reposición
+EC-P00720,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,89,54,15,2.05,2024-10-09,2024-08-01,2024-05-03,Quito - Calderon,64,63,Activo
+EC-P00721,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,38,43,28,2.31,2024-10-01,2024-07-26,2024-09-15,Ambato - Huachi Grande,34,54,Pendiente de reposición
+EC-P00722,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,61,20,29,2.67,2024-04-19,2024-03-13,2024-09-12,Santo Domingo - Vía Quevedo,71,97,Pendiente de reposición
+EC-P00723,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,75,48,25,2.77,2024-12-11,2024-08-17,2024-08-29,Guayaquil - Vía a Daule,96,65,Pendiente de reposición
+EC-P00724,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,87,70,77,3.07,2024-05-08,2024-02-27,2025-02-02,Manta - Los Esteros,73,44,Activo
+EC-P00725,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,71,77,30,1.49,2024-07-17,2024-11-09,2025-01-20,Ibarra - El Olivo,34,57,Pendiente de reposición
+EC-P00726,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,98,100,34,9.27,2024-10-13,2024-02-28,2024-08-27,Cuenca - Parque Industrial,53,20,Activo
+EC-P00727,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,19,92,41,2.13,2025-01-05,2025-01-11,2024-10-13,Loja - Carigán,51,79,Activo
+EC-P00728,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,85,90,16,5.5,2024-05-25,2024-06-03,2024-07-30,Quito - Calderon,61,80,Pendiente de reposición
+EC-P00729,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,71,36,45,2.87,2025-01-29,2024-11-17,2025-01-02,Ambato - Huachi Grande,87,2,Pendiente de reposición
+EC-P00730,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,44,48,77,2.14,2024-08-23,2024-09-17,2025-01-23,Santo Domingo - Vía Quevedo,67,79,Descontinuado
+EC-P00731,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,25,95,71,1.78,2024-06-25,2024-07-09,,Guayaquil - Vía a Daule,24,76,Pendiente de reposición
+EC-P00732,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,24,14,5,3.7,2024-06-20,2024-03-30,2024-06-17,Manta - Los Esteros,98,9,Activo
+EC-P00733,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,44,97,76,9.6,2024-05-27,2024-04-10,2024-12-15,Ibarra - El Olivo,80,33,Descontinuado
+EC-P00734,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,63,4,46,2.49,2024-08-17,2024-03-21,2024-03-09,Cuenca - Parque Industrial,40,69,Descontinuado
+EC-P00735,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,69,59,29,1.85,2024-10-30,2024-05-23,2024-05-22,Loja - Carigán,63,91,Activo
+EC-P00736,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,71,9,19.17,2024-03-14,2024-12-28,2024-03-16,Quito - Calderon,28,14,Pendiente de reposición
+EC-P00737,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,74,2,45,11.0,2024-02-29,2025-02-03,2024-04-06,Ambato - Huachi Grande,37,99,Activo
+EC-P00738,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,98,43,9,3.69,2024-06-25,2024-03-06,2024-12-29,Santo Domingo - Vía Quevedo,86,62,Pendiente de reposición
+EC-P00739,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,22,19,4,0.45,2024-04-18,2024-03-17,2024-09-17,Guayaquil - Vía a Daule,88,24,Descontinuado
+EC-P00740,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,55,96,40,4.45,2024-05-16,2024-05-11,2024-06-06,Manta - Los Esteros,23,47,Descontinuado
+EC-P00741,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,96,80,20,5.64,2024-12-19,2024-07-30,2025-01-28,Ibarra - El Olivo,94,49,Descontinuado
+EC-P00742,Café de Loja molido 400 g,Bebidas,EC-S007,,91,7,64,6.72,2024-11-09,2024-08-12,2025-02-24,Cuenca - Parque Industrial,32,65,Descontinuado
+EC-P00743,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,40,91,24,3.98,2024-07-29,2024-12-12,2024-11-30,Loja - Carigán,28,47,Descontinuado
+EC-P00744,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,52,46,12,15.45,2024-12-18,2024-06-04,2024-04-16,Quito - Calderon,43,34,Pendiente de reposición
+EC-P00745,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,22,22,65,2.13,2025-01-15,2024-04-30,2024-06-12,Ambato - Huachi Grande,62,78,Pendiente de reposición
+EC-P00746,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,98,41,98,6.99,2025-01-05,2024-08-31,2025-01-18,Santo Domingo - Vía Quevedo,70,75,Pendiente de reposición
+EC-P00747,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,59,73,86,2.25,2025-02-13,2025-01-01,2024-09-11,Guayaquil - Vía a Daule,32,56,Pendiente de reposición
+EC-P00748,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,99,3,79,4.28,2024-06-05,2025-01-16,,Manta - Los Esteros,65,16,Pendiente de reposición
+EC-P00749,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,18,36,53,4.72,2024-05-12,2024-05-01,2024-06-24,Ibarra - El Olivo,65,100,Activo
+EC-P00750,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,58,12,99,2.77,2025-01-22,2025-01-12,2024-05-26,Cuenca - Parque Industrial,71,30,Activo
+EC-P00751,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,30,34,96,6.05,2024-11-04,2024-12-19,2024-04-22,Loja - Carigán,61,13,Pendiente de reposición
+EC-P00752,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,97,97,71,4.48,2024-07-12,2024-09-29,2024-08-22,Quito - Calderon,53,31,Activo
+EC-P00753,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,50,93,37,2.52,2025-01-11,2024-03-02,2024-05-12,Ambato - Huachi Grande,78,79,Pendiente de reposición
+EC-P00754,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,70,96,35,9.58,2025-02-08,2024-06-24,2025-01-17,Santo Domingo - Vía Quevedo,63,84,Pendiente de reposición
+EC-P00755,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,40,61,47,11.0,2024-08-28,2024-06-11,2024-05-27,Guayaquil - Vía a Daule,76,10,Descontinuado
+EC-P00756,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,75,23,34,2.05,2024-06-22,2024-09-04,2024-07-04,Manta - Los Esteros,100,54,Pendiente de reposición
+EC-P00757,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,26,97,12,5.13,2024-09-25,2024-11-28,2024-06-12,Ibarra - El Olivo,94,58,Descontinuado
+EC-P00758,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,13,55,77,17.8,2024-10-17,2024-12-16,2024-11-03,Cuenca - Parque Industrial,67,68,Pendiente de reposición
+EC-P00759,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,11,58,32,3.7,2024-02-28,2024-07-09,2024-11-24,Loja - Carigán,99,94,Activo
+EC-P00760,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,98,67,49,14.4,2024-08-09,2024-12-29,2024-04-04,Quito - Calderon,21,61,Activo
+EC-P00761,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,35,4,76,3.98,2024-08-09,2024-08-22,2024-08-16,Ambato - Huachi Grande,90,30,Descontinuado
+EC-P00762,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,45,56,64,7.73,2024-07-14,2024-08-26,2024-07-05,Santo Domingo - Vía Quevedo,35,82,Descontinuado
+EC-P00763,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,47,22,69,4.26,2024-03-02,2024-07-14,2024-06-03,Guayaquil - Vía a Daule,26,59,Pendiente de reposición
+EC-P00764,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,89,66,28,7.15,2025-01-13,2024-11-19,2024-11-25,Manta - Los Esteros,39,25,Activo
+EC-P00765,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,33,22,94,12.3,2024-11-28,2024-09-24,,Ibarra - El Olivo,96,56,Descontinuado
+EC-P00766,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,90,30,42,4.28,2024-08-19,2024-07-29,2024-03-02,Cuenca - Parque Industrial,76,69,Pendiente de reposición
+EC-P00767,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,44,26,60,4.23,2024-03-15,2024-08-23,2024-08-05,Loja - Carigán,63,59,Descontinuado
+EC-P00768,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,41,56,12,9.02,2024-05-06,2024-11-25,2024-02-29,Quito - Calderon,93,88,Activo
+EC-P00769,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,72,58,69,1.15,2024-10-16,2025-02-03,2025-02-23,Ambato - Huachi Grande,96,23,Pendiente de reposición
+EC-P00770,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,72,58,52,2.39,2025-02-15,2024-05-16,2024-10-23,Santo Domingo - Vía Quevedo,36,14,Activo
+EC-P00771,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,40,30,60,15.45,2024-09-05,2024-10-23,2024-05-03,Guayaquil - Vía a Daule,33,84,Activo
+EC-P00772,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,36,53,92,3.73,2024-07-07,2024-06-01,2024-03-22,Manta - Los Esteros,67,43,Pendiente de reposición
+EC-P00773,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,51,87,86,2.2,2024-04-01,2024-05-19,2024-06-11,Ibarra - El Olivo,24,83,Pendiente de reposición
+EC-P00774,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,87,91,23,12.22,2024-12-29,2024-05-23,2024-08-17,Cuenca - Parque Industrial,90,75,Pendiente de reposición
+EC-P00775,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,79,37,98,3.85,2024-09-01,2024-03-02,2024-03-30,Loja - Carigán,33,20,Descontinuado
+EC-P00776,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,14,52,80,,2024-07-26,2024-07-13,2024-07-23,Quito - Calderon,64,17,Descontinuado
+EC-P00777,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,81,35,82,2.77,2024-12-30,2024-03-25,2025-02-10,Ambato - Huachi Grande,86,71,Pendiente de reposición
+EC-P00778,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,75,18,65,1.92,2025-02-17,2024-12-30,2024-03-15,Santo Domingo - Vía Quevedo,32,92,Activo
+EC-P00779,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,48,12,62,6.96,2024-06-15,2024-05-04,2024-09-19,Guayaquil - Vía a Daule,59,23,Activo
+EC-P00780,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,50,68,90,2.06,2024-12-12,2024-05-09,2024-06-05,Manta - Los Esteros,40,13,Descontinuado
+EC-P00781,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,11,87,43,9.58,2025-01-02,2024-06-06,2025-02-09,,86,91,Activo
+EC-P00782,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,74,22,91,10.45,2024-08-25,2025-01-22,,Cuenca - Parque Industrial,24,12,Activo
+EC-P00783,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,11,10,60,2.05,2024-10-10,2024-05-06,2024-12-25,Loja - Carigán,93,53,Descontinuado
+EC-P00784,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,85,15,30,3.42,2024-04-16,2024-10-25,2024-12-06,Quito - Calderon,95,63,Activo
+EC-P00785,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,57,43,46,2.22,2024-06-13,2024-12-01,2024-08-04,Ambato - Huachi Grande,87,88,Descontinuado
+EC-P00786,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,75,56,57,1.76,2024-10-27,2024-10-25,2024-09-19,Santo Domingo - Vía Quevedo,63,64,Descontinuado
+EC-P00787,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,63,7,23,2.26,2024-09-07,2024-11-22,2024-10-17,Guayaquil - Vía a Daule,78,100,Activo
+EC-P00788,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,35,20,42,25.12,2024-06-30,2024-08-05,2025-01-08,Manta - Los Esteros,53,56,Descontinuado
+EC-P00789,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,24,32,17,1.03,2024-09-29,2024-06-17,2024-07-02,Ibarra - El Olivo,55,72,Descontinuado
+EC-P00790,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,53,26,3,5.06,2024-03-02,2024-07-04,2024-03-06,Cuenca - Parque Industrial,100,94,Activo
+EC-P00791,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,74,81,41,6.6,2025-02-05,2024-05-02,2024-05-27,Loja - Carigán,51,67,Activo
+EC-P00792,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,79,38,67,2.05,2024-07-05,2024-10-08,2024-09-01,Quito - Calderon,43,93,Descontinuado
+EC-P00793,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,54,78,81,1.28,2024-05-02,2024-11-23,2024-07-05,Ambato - Huachi Grande,41,63,Pendiente de reposición
+EC-P00794,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,44,83,78,1.6,2024-07-08,2025-01-07,2024-08-20,Santo Domingo - Vía Quevedo,46,4,Descontinuado
+EC-P00795,Mantequilla sin sal 250 g,Lácteos,EC-S004,,77,19,31,8.79,2024-10-29,2025-01-23,2024-03-20,Guayaquil - Vía a Daule,27,25,Pendiente de reposición
+EC-P00796,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,42,61,52,4.8,2024-12-02,2025-01-31,2024-09-29,Manta - Los Esteros,86,99,Pendiente de reposición
+EC-P00797,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,44,77,45,1.99,2024-07-27,2024-06-22,2024-05-24,Ibarra - El Olivo,89,64,Descontinuado
+EC-P00798,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,81,76,10,4.12,2024-05-13,2024-05-27,2024-12-18,Cuenca - Parque Industrial,68,100,Pendiente de reposición
+EC-P00799,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,92,48,22,6.66,2024-11-29,2024-12-01,,Loja - Carigán,38,61,Pendiente de reposición
+EC-P00800,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,78,68,86,16.5,2024-03-25,2024-03-20,2024-12-28,Quito - Calderon,47,95,Descontinuado
+EC-P00801,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,85,66,85,3.44,2025-01-06,2024-10-31,2024-09-09,Ambato - Huachi Grande,65,58,Descontinuado
+EC-P00802,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,65,69,4,5.13,2024-08-14,2024-06-15,2024-10-13,Santo Domingo - Vía Quevedo,80,26,Activo
+EC-P00803,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,36,3,54,5.34,2024-03-03,2024-06-13,2024-12-13,Guayaquil - Vía a Daule,74,8,Descontinuado
+EC-P00804,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,26,63,88,1.11,2024-05-09,2024-02-29,2024-05-24,Manta - Los Esteros,84,70,Activo
+EC-P00805,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,39,13,13,2.4,2024-09-13,2025-02-19,2024-03-14,Ibarra - El Olivo,84,93,Activo
+EC-P00806,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,39,83,21,1.99,2024-12-31,2024-04-23,2024-04-12,Cuenca - Parque Industrial,73,88,Activo
+EC-P00807,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,83,61,4,1.03,2024-09-16,2024-11-05,2024-10-24,Loja - Carigán,35,7,Pendiente de reposición
+EC-P00808,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,28,5,9,1.92,2025-01-16,2025-01-16,2024-03-04,Quito - Calderon,33,9,Descontinuado
+EC-P00809,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,85,17,96,19.8,2024-11-05,2024-07-02,2024-04-08,Ambato - Huachi Grande,92,34,Descontinuado
+EC-P00810,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,76,39,15,1.64,2024-12-06,2024-06-23,2024-08-16,Santo Domingo - Vía Quevedo,77,70,Pendiente de reposición
+EC-P00811,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,100,64,62,2.14,2024-12-15,2024-12-30,2024-08-24,Guayaquil - Vía a Daule,84,44,Descontinuado
+EC-P00812,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,17,45,44,5.34,2024-07-25,2024-04-03,2024-10-10,Manta - Los Esteros,37,16,Activo
+EC-P00813,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,51,35,95,9.25,2024-10-22,2024-05-08,2024-08-16,Ibarra - El Olivo,80,89,Pendiente de reposición
+EC-P00814,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,54,88,43,5.28,2025-02-12,2024-05-24,2024-04-19,Cuenca - Parque Industrial,81,77,Pendiente de reposición
+EC-P00815,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,94,56,80,3.98,2025-01-04,2024-12-02,2024-09-27,Loja - Carigán,47,96,Pendiente de reposición
+EC-P00816,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,34,95,18,5.15,2024-10-14,2024-10-17,,Quito - Calderon,41,26,Descontinuado
+EC-P00817,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,27,1,3,31.95,2024-04-16,2024-08-09,2024-11-28,Ambato - Huachi Grande,34,63,Pendiente de reposición
+EC-P00818,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,50,42,20,1.93,2024-11-06,2025-02-19,2024-07-24,Santo Domingo - Vía Quevedo,87,59,Activo
+EC-P00819,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,85,12,94,7.79,2024-03-24,2024-10-25,2024-03-14,Guayaquil - Vía a Daule,26,32,Descontinuado
+EC-P00820,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,24,2,49,1.71,2024-06-02,2025-01-25,2024-09-05,Manta - Los Esteros,98,82,Activo
+EC-P00821,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,82,31,86,17.8,2024-04-10,2024-05-17,2025-01-08,Ibarra - El Olivo,66,74,Activo
+EC-P00822,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,17,14,17,3.24,2024-03-24,2024-10-05,2024-04-14,Cuenca - Parque Industrial,36,64,Descontinuado
+EC-P00823,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,25,97,63,2.21,2024-10-22,2024-06-22,2024-08-15,Loja - Carigán,72,23,Descontinuado
+EC-P00824,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,56,59,87,6.96,2025-01-26,2024-12-23,2024-07-29,Quito - Calderon,65,45,Activo
+EC-P00825,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,72,3,10,2.06,2025-01-18,2024-07-31,2024-10-05,Ambato - Huachi Grande,52,14,Pendiente de reposición
+EC-P00826,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,65,42,62,6.71,2024-10-24,2024-06-19,2024-07-13,Santo Domingo - Vía Quevedo,54,2,Activo
+EC-P00827,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,30,66,28,6.05,2024-08-09,2025-02-08,2024-12-28,Guayaquil - Vía a Daule,63,98,Activo
+EC-P00828,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,39,37,48,1.64,2024-11-27,2024-08-26,2024-06-24,Manta - Los Esteros,25,19,Activo
+EC-P00829,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,14,81,65,2.99,2024-11-17,2024-03-15,2024-10-22,Ibarra - El Olivo,74,84,Activo
+EC-P00830,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,74,37,57,1.33,2025-02-14,2024-03-04,2024-12-18,Cuenca - Parque Industrial,91,18,Activo
+EC-P00831,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,63,41,98,11.01,2024-10-22,2024-12-17,2024-08-14,Loja - Carigán,37,7,Activo
+EC-P00832,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,47,67,57,3.84,2024-12-04,2024-07-22,2025-02-23,Quito - Calderon,36,48,Pendiente de reposición
+EC-P00833,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,42,94,79,2.49,2024-12-17,2024-12-21,,Ambato - Huachi Grande,61,92,Pendiente de reposición
+EC-P00834,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,32,49,73,2.58,2024-07-06,2024-04-22,2024-05-27,Santo Domingo - Vía Quevedo,80,36,Descontinuado
+EC-P00835,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,88,56,72,2.13,2025-01-12,2024-04-12,2024-06-28,Guayaquil - Vía a Daule,25,36,Activo
+EC-P00836,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,80,69,71,1.93,2024-08-27,2024-05-03,2024-04-17,Manta - Los Esteros,41,43,Pendiente de reposición
+EC-P00837,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,36,59,90,2.46,2024-07-08,2024-12-09,2024-11-11,Ibarra - El Olivo,25,60,Descontinuado
+EC-P00838,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,11,77,7,1.28,2024-10-26,2024-11-05,2024-07-10,Cuenca - Parque Industrial,77,46,Pendiente de reposición
+EC-P00839,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,40,83,50,3.56,2024-06-05,2024-09-03,2024-06-16,Loja - Carigán,92,50,Activo
+EC-P00840,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,63,43,8,1.39,2024-08-20,2024-04-20,2024-12-08,Quito - Calderon,55,72,Activo
+EC-P00841,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,90,75,43,1.44,2024-05-28,2024-09-18,2025-02-23,Ambato - Huachi Grande,80,57,Descontinuado
+EC-P00842,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,47,26,40,3.23,2024-12-13,2025-01-12,2024-11-26,Santo Domingo - Vía Quevedo,30,72,Activo
+EC-P00843,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,29,2,84,4.12,2024-03-21,2024-04-19,2024-09-25,Guayaquil - Vía a Daule,80,85,Pendiente de reposición
+EC-P00844,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,94,69,68,4.26,2024-07-08,2025-01-16,2025-02-13,Manta - Los Esteros,24,20,Descontinuado
+EC-P00845,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,32,63,92,5.39,2024-11-17,2024-07-25,2024-11-09,Ibarra - El Olivo,84,34,Descontinuado
+EC-P00846,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,40,3,5,3.28,2024-03-04,2024-06-15,2024-06-24,Cuenca - Parque Industrial,45,69,Descontinuado
+EC-P00847,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,50,66,1,2.14,2024-10-22,2024-12-07,2025-02-04,Loja - Carigán,76,73,Activo
+EC-P00848,Aliño completo 100 g,Condimentos,EC-S001,,72,29,10,7.12,2024-03-06,2024-04-07,2024-03-24,Quito - Calderon,54,38,Descontinuado
+EC-P00849,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,22,35,55,5.55,2024-08-30,2024-08-27,2024-10-26,Ambato - Huachi Grande,41,27,Activo
+EC-P00850,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,23,76,70,4.8,2025-01-07,2024-09-19,,Santo Domingo - Vía Quevedo,97,38,Pendiente de reposición
+EC-P00851,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,35,72,70,19.9,2024-04-17,2024-04-04,2025-02-10,Guayaquil - Vía a Daule,74,15,Pendiente de reposición
+EC-P00852,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,12,93,29,1.8,2025-02-20,2024-12-06,2024-08-15,,45,12,Pendiente de reposición
+EC-P00853,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,86,23,1,9.58,2024-06-20,2024-05-19,2024-03-23,Ibarra - El Olivo,100,86,Pendiente de reposición
+EC-P00854,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,91,96,90,8.25,2025-02-14,2024-08-11,2024-12-24,Cuenca - Parque Industrial,90,75,Pendiente de reposición
+EC-P00855,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,23,99,97,1.64,2024-06-09,2024-04-06,2024-04-10,Loja - Carigán,68,76,Descontinuado
+EC-P00856,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,98,40,100,1.71,2025-02-03,2024-10-30,2024-12-19,Quito - Calderon,46,9,Activo
+EC-P00857,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,29,66,21,7.12,2024-10-29,2024-07-11,2024-11-07,Ambato - Huachi Grande,74,93,Descontinuado
+EC-P00858,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,32,27,26,4.62,2024-05-30,2024-11-20,2025-01-14,Santo Domingo - Vía Quevedo,38,79,Pendiente de reposición
+EC-P00859,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,84,74,48,4.32,2024-12-24,2024-10-17,2024-05-24,Guayaquil - Vía a Daule,64,32,Pendiente de reposición
+EC-P00860,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,86,20,67,1.74,2025-02-12,2024-07-07,2024-08-03,Manta - Los Esteros,83,82,Descontinuado
+EC-P00861,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,11,58,26,6.39,2024-06-06,2024-12-03,2024-07-08,Ibarra - El Olivo,49,34,Activo
+EC-P00862,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,60,69,64,2.93,2025-02-23,2024-03-09,2025-01-02,Cuenca - Parque Industrial,51,6,Activo
+EC-P00863,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,58,48,9,3.85,2024-12-07,2024-08-03,2024-03-19,Loja - Carigán,98,69,Activo
+EC-P00864,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,64,95,62,4.92,2024-05-24,2024-08-22,2024-05-17,Quito - Calderon,55,1,Descontinuado
+EC-P00865,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,19,80,87,1.97,2024-10-11,2024-10-23,2024-12-30,Ambato - Huachi Grande,33,38,Pendiente de reposición
+EC-P00866,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,43,41,100,7.12,2024-06-16,2024-04-08,2024-06-01,Santo Domingo - Vía Quevedo,27,78,Activo
+EC-P00867,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,38,62,47,3.7,2024-12-02,2024-12-12,,Guayaquil - Vía a Daule,41,34,Descontinuado
+EC-P00868,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,70,66,74,2.4,2024-11-11,2024-07-11,2024-03-28,Manta - Los Esteros,47,77,Activo
+EC-P00869,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,18,3,39,4.97,2024-10-18,2025-02-16,2024-11-24,Ibarra - El Olivo,58,61,Pendiente de reposición
+EC-P00870,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,46,81,47,2.58,2024-09-05,2024-09-11,2025-01-16,Cuenca - Parque Industrial,48,48,Activo
+EC-P00871,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,78,34,39,21.83,2024-11-13,2024-08-26,2024-08-23,Loja - Carigán,62,2,Activo
+EC-P00872,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,53,20,75,2.53,2024-06-12,2024-10-01,2025-01-04,Quito - Calderon,83,77,Pendiente de reposición
+EC-P00873,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,67,71,4,,2024-12-19,2024-04-14,2024-07-08,Ambato - Huachi Grande,76,34,Pendiente de reposición
+EC-P00874,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,36,30,44,0.45,2024-04-11,2024-03-03,2024-05-26,Santo Domingo - Vía Quevedo,68,88,Pendiente de reposición
+EC-P00875,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,39,53,64,2.45,2024-06-22,2024-07-02,2024-12-27,Guayaquil - Vía a Daule,92,8,Activo
+EC-P00876,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,95,87,13,1.85,2024-10-12,2024-03-02,2024-08-04,Manta - Los Esteros,61,4,Pendiente de reposición
+EC-P00877,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,12,56,92,9.12,2024-05-08,2024-12-15,2024-05-13,Ibarra - El Olivo,56,6,Activo
+EC-P00878,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,98,30,39,9.95,2024-11-25,2024-04-14,2024-08-10,Cuenca - Parque Industrial,31,26,Activo
+EC-P00879,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,50,14,99,4.89,2025-01-09,2024-03-28,2024-04-15,Loja - Carigán,52,75,Activo
+EC-P00880,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,98,14,11,2.66,2024-04-17,2024-12-01,2024-03-20,Quito - Calderon,48,38,Descontinuado
+EC-P00881,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,28,32,71,2.75,2024-12-22,2024-05-02,2024-12-06,Ambato - Huachi Grande,32,49,Descontinuado
+EC-P00882,Filete de corvina 500 g,Mariscos,EC-S003,Agroproductos del Austro,67,14,25,1.48,2024-05-02,2024-08-20,2024-10-16,Santo Domingo - Vía Quevedo,81,77,Activo
+EC-P00883,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,20,93,37,1.71,2024-10-20,2024-03-07,2024-12-25,Guayaquil - Vía a Daule,23,2,Descontinuado
+EC-P00884,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,67,83,90,10.32,2024-10-27,2024-09-30,,Manta - Los Esteros,66,77,Activo
+EC-P00885,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,94,60,78,0.74,2024-12-08,2024-03-07,2024-09-20,Ibarra - El Olivo,100,42,Activo
+EC-P00886,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,45,58,84,4.8,2025-01-06,2024-03-21,2024-03-30,Cuenca - Parque Industrial,90,67,Activo
+EC-P00887,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,86,55,96,9.95,2024-12-19,2024-07-09,2024-09-29,Loja - Carigán,37,53,Pendiente de reposición
+EC-P00888,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,72,82,52,10.04,2024-08-03,2024-07-09,2024-09-28,Quito - Calderon,51,95,Pendiente de reposición
+EC-P00889,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,31,61,28,2.24,2024-03-10,2024-07-09,2024-08-17,Ambato - Huachi Grande,55,70,Activo
+EC-P00890,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,12,7,23,6.6,2025-02-06,2025-02-17,2024-06-23,Santo Domingo - Vía Quevedo,72,16,Descontinuado
+EC-P00891,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,71,93,75,5.74,2024-10-09,2024-08-19,2025-02-03,Guayaquil - Vía a Daule,77,58,Descontinuado
+EC-P00892,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,64,1,92,8.55,2024-04-05,2024-04-23,2025-01-24,Manta - Los Esteros,49,15,Activo
+EC-P00893,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,89,79,66,4.45,2024-07-31,2024-12-20,2024-10-17,Ibarra - El Olivo,91,31,Descontinuado
+EC-P00894,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,50,36,96,6.01,2024-12-12,2024-08-12,2024-07-01,Cuenca - Parque Industrial,53,73,Pendiente de reposición
+EC-P00895,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,53,98,23,4.8,2025-02-24,2024-07-04,2024-09-29,Loja - Carigán,41,84,Pendiente de reposición
+EC-P00896,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,19,99,78,8.96,2024-11-21,2025-02-17,2024-12-30,Quito - Calderon,29,54,Descontinuado
+EC-P00897,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,89,40,64,4.12,2024-10-16,2025-02-12,2024-09-19,Ambato - Huachi Grande,93,48,Activo
+EC-P00898,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,96,12,8,8.52,2024-05-11,2024-05-24,2024-08-20,Santo Domingo - Vía Quevedo,97,92,Activo
+EC-P00899,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,52,56,34,13.2,2024-09-27,2024-10-04,2024-07-28,Guayaquil - Vía a Daule,31,69,Pendiente de reposición
+EC-P00900,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,97,20,8,5.33,2024-06-16,2024-11-06,2024-11-09,Manta - Los Esteros,51,51,Activo
+EC-P00901,Agua mineral 600 ml,Bebidas,EC-S006,,88,42,68,17.1,2024-06-23,2024-11-29,,Ibarra - El Olivo,92,29,Activo
+EC-P00902,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,33,44,89,4.23,2024-03-15,2024-09-05,2024-04-17,Cuenca - Parque Industrial,93,19,Descontinuado
+EC-P00903,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,98,20,81,4.39,2024-08-14,2024-07-10,2024-12-30,Loja - Carigán,51,23,Pendiente de reposición
+EC-P00904,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,45,79,95,3.84,2024-12-06,2024-06-26,2024-11-15,Quito - Calderon,84,62,Pendiente de reposición
+EC-P00905,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,80,86,50,1.79,2024-05-05,2024-07-22,2025-02-24,Ambato - Huachi Grande,46,69,Descontinuado
+EC-P00906,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,68,43,96,20.6,2024-11-17,2024-04-28,2024-10-15,Santo Domingo - Vía Quevedo,75,35,Pendiente de reposición
+EC-P00907,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,90,91,62,5.32,2024-11-24,2024-11-27,2024-11-24,Guayaquil - Vía a Daule,34,72,Activo
+EC-P00908,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,89,67,89,13.2,2025-02-14,2025-01-05,2024-11-10,Manta - Los Esteros,96,42,Descontinuado
+EC-P00909,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,38,94,87,1.48,2024-05-27,2024-05-03,2024-08-21,Ibarra - El Olivo,89,100,Descontinuado
+EC-P00910,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,99,37,74,1.8,2024-07-25,2024-12-21,2024-03-02,Cuenca - Parque Industrial,46,46,Activo
+EC-P00911,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,66,19,20,2.14,2024-09-18,2024-09-07,2024-06-01,Loja - Carigán,30,49,Activo
+EC-P00912,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,66,28,7,5.55,2024-04-27,2024-10-26,2024-08-14,Quito - Calderon,85,6,Pendiente de reposición
+EC-P00913,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,64,11,97,1.44,2024-12-26,2024-12-18,2024-07-05,Ambato - Huachi Grande,33,83,Descontinuado
+EC-P00914,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,18,78,43,5.97,2025-01-04,2024-07-05,2024-03-13,Santo Domingo - Vía Quevedo,85,97,Activo
+EC-P00915,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,86,100,78,2.83,2024-04-06,2024-05-28,2025-02-05,Guayaquil - Vía a Daule,52,91,Pendiente de reposición
+EC-P00916,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,35,88,87,5.01,2024-04-05,2024-10-12,2024-11-21,Manta - Los Esteros,39,62,Activo
+EC-P00917,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,26,70,52,2.2,2024-09-07,2024-03-10,2024-11-03,Ibarra - El Olivo,36,10,Descontinuado
+EC-P00918,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,80,100,48,9.84,2024-08-18,2024-10-12,,Cuenca - Parque Industrial,100,28,Pendiente de reposición
+EC-P00919,Rosquitas manabitas 250 g,Panadería,EC-S008,Consorcio Mayorista Guayas,63,56,33,2.14,2025-01-09,2024-06-07,2024-10-16,Loja - Carigán,35,16,Pendiente de reposición
+EC-P00920,Aliño completo 100 g,Condimentos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,89,22,23,4.89,2024-05-12,2024-06-25,2024-08-14,Quito - Calderon,83,25,Descontinuado
+EC-P00921,Shampoo de romero 400 ml,Cuidado personal,EC-S002,Comercializadora Costa Azul S.A.,80,60,71,1.85,2024-10-08,2024-06-15,2024-08-17,Ambato - Huachi Grande,98,13,Activo
+EC-P00922,Café de Loja molido 400 g,Bebidas,EC-S003,Agroproductos del Austro,41,66,50,1.92,2025-02-18,2024-07-30,2024-03-16,Santo Domingo - Vía Quevedo,55,74,Pendiente de reposición
+EC-P00923,Tomate rinon 1 kg,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,53,19,94,4.97,2024-03-29,2024-11-12,2024-10-18,,82,56,Descontinuado
+EC-P00924,Leche entera 1 l,Lácteos,EC-S005,Abastecimientos Mitad del Mundo,61,91,40,9.27,2025-01-08,2024-08-27,2024-06-09,Manta - Los Esteros,34,76,Activo
+EC-P00925,Atún en agua 170 g,Mariscos,EC-S006,Logística Alimentaria Manabí,70,92,74,1.06,2024-11-30,2024-08-17,2024-07-11,Ibarra - El Olivo,95,26,Pendiente de reposición
+EC-P00926,Bizcochos de Cayambe 300 g,Panadería,EC-S007,Productos Amazónicos del Ecuador,73,69,1,5.5,2024-11-05,2024-05-14,2024-09-17,Cuenca - Parque Industrial,50,67,Activo
+EC-P00927,Ají criollo 200 ml,Condimentos,EC-S008,Consorcio Mayorista Guayas,60,15,89,3.28,2024-06-07,2025-02-21,2024-04-11,Loja - Carigán,21,29,Descontinuado
+EC-P00928,Jabón de lavar 300 g,Aseo del hogar,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,24,44,5.13,2024-11-05,2024-11-08,2024-12-18,Quito - Calderon,72,88,Pendiente de reposición
+EC-P00929,Lenteja serrana 500 g,Granos y legumbres,EC-S002,Comercializadora Costa Azul S.A.,95,6,59,2.22,2024-12-31,2024-08-15,2024-09-29,Ambato - Huachi Grande,49,77,Activo
+EC-P00930,Banano orito 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,47,30,16,2.31,2024-03-10,2024-07-11,2024-05-23,Santo Domingo - Vía Quevedo,22,81,Activo
+EC-P00931,Plátano verde 3 unidades,Frutas y verduras,EC-S004,Mercados Andinos del Ecuador,24,1,65,6.72,2024-11-18,2024-07-12,2024-02-29,Guayaquil - Vía a Daule,58,61,Activo
+EC-P00932,Camarón ecuatoriano 500 g,Mariscos,EC-S005,Abastecimientos Mitad del Mundo,93,51,70,9.95,2024-04-22,2024-06-12,2024-09-04,Manta - Los Esteros,81,18,Activo
+EC-P00933,Pan de yuca 6 unidades,Panadería,EC-S006,Logística Alimentaria Manabí,80,24,60,2.58,2025-01-21,2024-11-13,2024-04-28,Ibarra - El Olivo,98,38,Activo
+EC-P00934,Canguil para microondas,Bocadillos,EC-S007,Productos Amazónicos del Ecuador,77,58,13,3.73,2024-06-22,2024-05-23,2024-04-16,Cuenca - Parque Industrial,63,28,Descontinuado
+EC-P00935,Detergente limón 1 kg,Aseo del hogar,EC-S008,Consorcio Mayorista Guayas,42,48,18,2.2,2025-01-09,2024-04-19,,Loja - Carigán,39,57,Activo
+EC-P00936,Fréjol canario 500 g,Granos y legumbres,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,92,1,23,2.05,2024-08-27,2024-10-02,2024-04-13,Quito - Calderon,78,36,Descontinuado
+EC-P00937,Agua mineral 600 ml,Bebidas,EC-S002,Comercializadora Costa Azul S.A.,81,23,17,5.34,2024-05-26,2024-05-08,2024-07-16,Ambato - Huachi Grande,92,78,Activo
+EC-P00938,Yuca fresca 1 kg,Frutas y verduras,EC-S003,Agroproductos del Austro,46,39,11,4.23,2024-10-10,2024-08-16,2024-11-10,Santo Domingo - Vía Quevedo,36,54,Activo
+EC-P00939,Mantequilla sin sal 250 g,Lácteos,EC-S004,Mercados Andinos del Ecuador,44,67,31,2.31,2024-07-14,2024-03-18,2024-06-05,Guayaquil - Vía a Daule,44,72,Descontinuado
+EC-P00940,Carne de res para seco 500 g,Carnes,EC-S005,Abastecimientos Mitad del Mundo,38,37,27,3.36,2024-06-14,2024-10-05,2024-07-14,Manta - Los Esteros,45,88,Pendiente de reposición
+EC-P00941,Tostado de maíz 200 g,Bocadillos,EC-S006,Logística Alimentaria Manabí,64,28,35,1.99,2024-11-05,2024-11-07,2024-02-27,Ibarra - El Olivo,74,50,Activo
+EC-P00942,Pulpa de guanabana 500 g,Congelados,EC-S007,Productos Amazónicos del Ecuador,39,2,71,1.49,2024-04-29,2024-03-18,2024-04-21,Cuenca - Parque Industrial,20,70,Pendiente de reposición
+EC-P00943,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S008,Consorcio Mayorista Guayas,42,88,95,2.66,2024-03-28,2025-01-28,2024-04-24,Loja - Carigán,67,94,Pendiente de reposición
+EC-P00944,Horchata lojana 25 sobres,Bebidas,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,29,54,54,2.2,2024-10-27,2025-02-24,2024-12-25,Quito - Calderon,58,63,Pendiente de reposición
+EC-P00945,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S002,Comercializadora Costa Azul S.A.,60,63,81,1.48,2025-01-26,2024-10-03,2024-05-01,Ambato - Huachi Grande,74,31,Activo
+EC-P00946,Queso fresco 500 g,Lácteos,EC-S003,Agroproductos del Austro,65,54,29,10.26,2024-11-30,2024-11-29,2024-04-12,Santo Domingo - Vía Quevedo,69,79,Pendiente de reposición
+EC-P00947,Pollo entero por kg,Carnes,EC-S004,Mercados Andinos del Ecuador,89,96,94,4.0,2024-06-10,2025-01-06,2024-09-19,Guayaquil - Vía a Daule,38,96,Descontinuado
+EC-P00948,Chifles con sal 150 g,Bocadillos,EC-S005,Abastecimientos Mitad del Mundo,50,40,69,2.31,2024-06-30,2024-03-31,2024-08-26,Manta - Los Esteros,28,98,Activo
+EC-P00949,Helado de paila 1 l,Congelados,EC-S006,Logística Alimentaria Manabí,94,18,84,4.32,2025-01-04,2024-10-15,2024-09-17,Ibarra - El Olivo,44,49,Descontinuado
+EC-P00950,Arroz envejecido 1 kg,Granos y legumbres,EC-S007,Productos Amazónicos del Ecuador,97,32,43,2.29,2024-10-06,2024-05-03,2024-05-30,Cuenca - Parque Industrial,82,98,Activo
+EC-P00951,Chocolate de aroma 70 por ciento,Bebidas,EC-S008,Consorcio Mayorista Guayas,72,78,1,4.12,2024-11-10,2024-03-28,2025-01-03,Loja - Carigán,85,30,Descontinuado
+EC-P00952,Uvilla 250 g,Frutas y verduras,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,62,91,14,2.66,2024-09-21,2024-05-31,,Quito - Calderon,41,77,Descontinuado
+EC-P00953,Yogur de mora 1 l,Lácteos,EC-S002,Comercializadora Costa Azul S.A.,44,92,92,3.85,2024-03-08,2025-01-11,2024-09-25,Ambato - Huachi Grande,41,61,Activo
+EC-P00954,Filete de corvina 500 g,Mariscos,EC-S003,,21,25,39,3.28,2024-07-30,2024-09-10,2024-02-29,Santo Domingo - Vía Quevedo,79,30,Activo
+EC-P00955,Rosquitas manabitas 250 g,Panadería,EC-S004,Mercados Andinos del Ecuador,91,39,48,4.28,2024-03-31,2024-12-21,2024-11-16,Guayaquil - Vía a Daule,48,18,Activo
+EC-P00956,Aliño completo 100 g,Condimentos,EC-S005,Abastecimientos Mitad del Mundo,87,24,66,16.02,2024-05-20,2024-11-24,2024-05-04,Manta - Los Esteros,22,34,Activo
+EC-P00957,Shampoo de romero 400 ml,Cuidado personal,EC-S006,Logística Alimentaria Manabí,61,17,69,2.33,2024-05-22,2024-05-07,2024-06-17,Ibarra - El Olivo,31,29,Activo
+EC-P00958,Café de Loja molido 400 g,Bebidas,EC-S007,Productos Amazónicos del Ecuador,61,81,99,1.44,2024-10-27,2024-03-13,2024-04-24,Cuenca - Parque Industrial,26,76,Descontinuado
+EC-P00959,Tomate rinon 1 kg,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,49,1,28,1.99,2024-12-01,2024-12-23,2024-11-18,Loja - Carigán,97,95,Activo
+EC-P00960,Leche entera 1 l,Lácteos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,87,1,98,2.58,2024-04-07,2024-10-07,2024-07-19,Quito - Calderon,61,84,Descontinuado
+EC-P00961,Atún en agua 170 g,Mariscos,EC-S002,Comercializadora Costa Azul S.A.,93,55,95,3.46,2025-02-11,2024-03-05,2024-12-19,Ambato - Huachi Grande,56,72,Pendiente de reposición
+EC-P00962,Bizcochos de Cayambe 300 g,Panadería,EC-S003,Agroproductos del Austro,55,13,71,4.9,2024-04-26,2024-10-22,2024-04-14,Santo Domingo - Vía Quevedo,37,4,Pendiente de reposición
+EC-P00963,Ají criollo 200 ml,Condimentos,EC-S004,Mercados Andinos del Ecuador,29,39,80,3.28,2024-05-29,2024-11-03,2024-04-06,Guayaquil - Vía a Daule,23,85,Pendiente de reposición
+EC-P00964,Jabón de lavar 300 g,Aseo del hogar,EC-S005,Abastecimientos Mitad del Mundo,63,62,18,0.45,2024-04-17,2024-04-02,2024-11-05,Manta - Los Esteros,67,17,Activo
+EC-P00965,Lenteja serrana 500 g,Granos y legumbres,EC-S006,Logística Alimentaria Manabí,42,69,54,1.07,2025-01-19,2024-03-06,2024-03-01,Ibarra - El Olivo,43,96,Activo
+EC-P00966,Banano orito 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,74,4,39,1.85,2024-12-26,2024-04-05,2024-08-07,Cuenca - Parque Industrial,97,24,Pendiente de reposición
+EC-P00967,Plátano verde 3 unidades,Frutas y verduras,EC-S008,Consorcio Mayorista Guayas,22,77,15,2.88,2024-04-11,2024-05-29,2024-07-29,Loja - Carigán,68,46,Activo
+EC-P00968,Camarón ecuatoriano 500 g,Mariscos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,83,35,43,0.45,2024-08-14,2024-08-26,2024-09-06,Quito - Calderon,94,68,Descontinuado
+EC-P00969,Pan de yuca 6 unidades,Panadería,EC-S002,Comercializadora Costa Azul S.A.,32,91,80,10.3,2024-10-18,2024-08-28,,Ambato - Huachi Grande,69,80,Descontinuado
+EC-P00970,Canguil para microondas,Bocadillos,EC-S003,Agroproductos del Austro,84,46,80,,2024-05-18,2024-10-02,2024-12-24,Santo Domingo - Vía Quevedo,66,84,Descontinuado
+EC-P00971,Detergente limón 1 kg,Aseo del hogar,EC-S004,Mercados Andinos del Ecuador,22,56,72,4.4,2024-04-09,2024-06-08,2024-12-03,Guayaquil - Vía a Daule,70,39,Descontinuado
+EC-P00972,Fréjol canario 500 g,Granos y legumbres,EC-S005,Abastecimientos Mitad del Mundo,100,52,2,2.46,2024-03-08,2024-11-29,2024-10-17,Manta - Los Esteros,86,70,Pendiente de reposición
+EC-P00973,Agua mineral 600 ml,Bebidas,EC-S006,Logística Alimentaria Manabí,36,77,49,7.7,2024-04-10,2024-10-24,2025-02-09,Ibarra - El Olivo,30,84,Activo
+EC-P00974,Yuca fresca 1 kg,Frutas y verduras,EC-S007,Productos Amazónicos del Ecuador,14,67,65,17.8,2024-03-14,2024-10-19,2024-10-19,Cuenca - Parque Industrial,71,94,Descontinuado
+EC-P00975,Mantequilla sin sal 250 g,Lácteos,EC-S008,Consorcio Mayorista Guayas,38,82,17,1.85,2024-12-29,2024-03-21,2024-08-06,Loja - Carigán,52,47,Descontinuado
+EC-P00976,Carne de res para seco 500 g,Carnes,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,97,52,80,2.88,2025-01-19,2024-07-17,2024-10-13,Quito - Calderon,22,90,Pendiente de reposición
+EC-P00977,Tostado de maíz 200 g,Bocadillos,EC-S002,Comercializadora Costa Azul S.A.,64,66,28,7.96,2024-05-28,2025-01-14,2024-08-19,Ambato - Huachi Grande,25,52,Descontinuado
+EC-P00978,Pulpa de guanabana 500 g,Congelados,EC-S003,Agroproductos del Austro,14,75,19,1.96,2024-12-24,2024-05-11,2024-03-04,Santo Domingo - Vía Quevedo,100,84,Pendiente de reposición
+EC-P00979,Quinua ecuatoriana 500 g,Granos y legumbres,EC-S004,Mercados Andinos del Ecuador,24,89,27,10.65,2024-04-10,2024-10-15,2024-03-28,Guayaquil - Vía a Daule,99,1,Descontinuado
+EC-P00980,Horchata lojana 25 sobres,Bebidas,EC-S005,Abastecimientos Mitad del Mundo,100,61,21,7.7,2024-09-21,2024-12-25,2024-05-18,Manta - Los Esteros,85,79,Pendiente de reposición
+EC-P00981,Pitahaya amarilla 1 kg,Frutas y verduras,EC-S006,Logística Alimentaria Manabí,62,36,96,3.89,2024-04-03,2024-04-10,2024-05-27,Ibarra - El Olivo,31,25,Descontinuado
+EC-P00982,Queso fresco 500 g,Lácteos,EC-S007,Productos Amazónicos del Ecuador,71,60,62,3.85,2024-08-27,2024-03-25,2024-03-14,Cuenca - Parque Industrial,60,63,Descontinuado
+EC-P00983,Pollo entero por kg,Carnes,EC-S008,Consorcio Mayorista Guayas,38,67,66,10.68,2024-04-01,2024-12-21,2024-04-08,Loja - Carigán,35,24,Descontinuado
+EC-P00984,Chifles con sal 150 g,Bocadillos,EC-S001,Distribuidora Sierra Centro Cía. Ltda.,88,34,94,2.22,2024-12-27,2025-02-20,2024-10-30,Quito - Calderon,95,63,Activo
+EC-P00985,Helado de paila 1 l,Congelados,EC-S002,Comercializadora Costa Azul S.A.,40,30,65,4.32,2024-07-02,2024-03-19,2024-05-14,Ambato - Huachi Grande,54,29,Activo
+EC-P00986,Arroz envejecido 1 kg,Granos y legumbres,EC-S003,Agroproductos del Austro,88,78,17,2.49,2024-09-06,2024-12-28,,Santo Domingo - Vía Quevedo,58,21,Activo
+EC-P00987,Chocolate de aroma 70 por ciento,Bebidas,EC-S004,Mercados Andinos del Ecuador,60,9,89,9.27,2024-06-01,2024-06-02,2024-10-05,Guayaquil - Vía a Daule,95,63,Activo
+EC-P00988,Uvilla 250 g,Frutas y verduras,EC-S005,Abastecimientos Mitad del Mundo,94,90,12,0.96,2024-10-03,2024-10-24,2024-11-01,Manta - Los Esteros,98,71,Activo
+EC-P00989,Yogur de mora 1 l,Lácteos,EC-S006,Logística Alimentaria Manabí,30,48,52,11.0,2024-06-11,2024-12-07,2024-04-30,Ibarra - El Olivo,22,78,Activo
+EC-P00990,Filete de corvina 500 g,Mariscos,EC-S007,Productos Amazónicos del Ecuador,19,28,83,3.69,2024-11-26,2024-03-01,2024-08-27,Cuenca - Parque Industrial,91,73,Descontinuado

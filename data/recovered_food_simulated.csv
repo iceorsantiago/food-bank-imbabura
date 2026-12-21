@@ -1,0 +1,41 @@
+record_id,recovery_batch_id,recovery_date,donor_name,food_category,quantity_kg,beneficiary_org,distributed_kg,status
+R038,B013,2026-01-05,Mercado Amazonas,Panaderia,197.3,Fundacion Ninos del Lago,184.5,Distribuido
+R019,B007,2026-01-06,Panificadora San Luis,Panaderia,140.9,Comedor Comunitario Sur,136.0,Distribuido
+R028,B010,2026-01-07,Supermaxi Ibarra,Frutas,123.8,Comedor Comunitario Sur,94.8,Distribuido
+R017,B006,2026-01-11,Mercado Amazonas,Granos,174.3,Comedor Comunitario Sur,130.4,Distribuido
+R032,B011,2026-01-11,Supermaxi Ibarra,Frutas,139.6,,0.0,Descartado
+R008,B003,2026-01-13,Supermaxi Ibarra,Verduras,23.5,Comedor Comunitario Sur,18.5,Distribuido
+R013,B005,2026-01-13,Panificadora San Luis,Verduras,54.0,,0.0,Descartado
+R025,B009,2026-01-13,Mercado Amazonas,Granos,195.9,Comedor Comunitario Sur,144.5,Distribuido
+R029,B010,2026-01-13,Supermaxi Ibarra,Granos,182.5,,0.0,Almacenado
+R035,B012,2026-01-14,Supermaxi Ibarra,Frutas,97.0,,0.0,Almacenado
+R001,B001,2026-01-19,Supermaxi Ibarra,Granos,19.6,Comedor Comunitario Sur,15.0,Distribuido
+R034,B012,2026-01-29,Panificadora San Luis,Lacteos,50.2,Comedor Comunitario Sur,41.5,Distribuido
+R022,B008,2026-01-30,Supermaxi Ibarra,Granos,43.3,,0.0,Almacenado
+R012,B004,2026-02-03,Mercado Amazonas,Panaderia,167.0,,0.0,Almacenado
+R024,B008,2026-02-04,Supermaxi Ibarra,Lacteos,177.4,,0.0,Descartado
+R030,B010,2026-02-04,Mercado Amazonas,Verduras,66.5,Fundacion Ninos del Lago,57.3,Distribuido
+R011,B004,2026-02-05,AgroImbabura,Panaderia,45.2,Comedor Comunitario Sur,45.1,Distribuido
+R015,B005,2026-02-07,Mercado Amazonas,Granos,40.8,Fundacion Ninos del Lago,35.2,Distribuido
+R026,B009,2026-02-07,AgroImbabura,Panaderia,112.6,Fundacion Ninos del Lago,111.4,Distribuido
+R010,B004,2026-02-08,AgroImbabura,Granos,144.8,Albergue Esperanza,104.5,Distribuido
+R020,B007,2026-02-11,Panificadora San Luis,Granos,95.4,Comedor Comunitario Sur,94.1,Distribuido
+R023,B008,2026-02-15,Panificadora San Luis,Verduras,105.4,Comedor Comunitario Sur,85.3,Distribuido
+R016,B006,2026-02-20,Mercado Amazonas,Frutas,55.6,,0.0,Descartado
+R027,B009,2026-02-21,AgroImbabura,Frutas,96.0,Fundacion Ninos del Lago,70.7,Distribuido
+R005,B002,2026-02-22,Panificadora San Luis,Frutas,32.9,,0.0,Almacenado
+R009,B003,2026-02-22,Panificadora San Luis,Panaderia,66.4,Comedor Comunitario Sur,53.7,Distribuido
+R018,B006,2026-02-23,Panificadora San Luis,Granos,85.6,,0.0,Descartado
+R033,B011,2026-02-25,Supermaxi Ibarra,Verduras,149.7,,0.0,Almacenado
+R031,B011,2026-02-26,Mercado Amazonas,Lacteos,50.2,Fundacion Ninos del Lago,41.6,Distribuido
+R037,B013,2026-02-26,Supermaxi Ibarra,Verduras,104.8,Fundacion Ninos del Lago,86.0,Distribuido
+R004,B002,2026-02-28,Panificadora San Luis,Frutas,77.9,Comedor Comunitario Sur,76.9,Distribuido
+R006,B002,2026-03-04,Mercado Amazonas,Frutas,114.2,,0.0,Descartado
+R014,B005,2026-03-09,Mercado Amazonas,Verduras,88.2,,0.0,Descartado
+R021,B007,2026-03-10,Panificadora San Luis,Granos,183.8,,0.0,Almacenado
+R003,B001,2026-03-15,Supermaxi Ibarra,Verduras,92.6,Albergue Esperanza,72.5,Distribuido
+R036,B012,2026-03-15,AgroImbabura,Verduras,169.7,,0.0,Descartado
+R040,B014,2026-03-15,Mercado Amazonas,Granos,26.3,Albergue Esperanza,18.8,Distribuido
+R007,B003,2026-03-16,Panificadora San Luis,Granos,69.2,Comedor Comunitario Sur,66.8,Distribuido
+R039,B013,2026-03-17,AgroImbabura,Frutas,137.4,Albergue Esperanza,104.0,Distribuido
+R002,B001,2026-03-21,Supermaxi Ibarra,Granos,93.1,Comedor Comunitario Sur,71.3,Distribuido

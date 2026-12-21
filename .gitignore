@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Salidas generadas por los scripts de verificación
+salida/
+capturas/*
+# Las de verificación se regeneran en cada pasada y son puro ruido en el
+# historial; las de presentación son un entregable y el equipo tiene que poder
+# verlas sin ejecutar nada.
+!capturas/presentacion/
+# Empaquetados que se hacen a mano para subir a un formulario.
+capturas.rar
+capturas.zip
+
+# Bytecode Python
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.venv/
+venv/
+.pytest_cache/
