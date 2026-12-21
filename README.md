@@ -176,7 +176,7 @@ Nothing in this repository describes real people or real organizations' operatio
 ## Project context
 
 Built at the **Hackathon de Innovación Aplicada** at Yachay Tech (Urcuquí, Ecuador),
-18–20 September 2026, by **Red Bytes**, a team of four. The team responded to the challenge
+18–20 September 2026, by **Red Bytes**, a team of four. **The project won 2nd place.** The team responded to the challenge
 *"Automatización de trazabilidad y reportes"* from the Fundación Banco de Alimentos Imbabura.
 
 ## Team / Credits
