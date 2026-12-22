@@ -54,11 +54,37 @@ jobs:
       - run: python -m pytest tests -q
 
   docker:
-    name: Backend Docker image
+    name: Docker images and release bundle smoke test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-      - run: docker build -t food-bank-api backend
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Build the API and web images under their release names
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          docker build -t "ghcr.io/iceorsantiago/food-bank-imbabura-api:$version" backend
+          docker build -f deploy/web/Dockerfile -t "ghcr.io/iceorsantiago/food-bank-imbabura-web:$version" .
+      - name: Start the release bundle from an empty directory
+        run: |
+          scripts/release-bundle.sh "$VERSION" "$RUNNER_TEMP/bundle"
+          mkdir "$RUNNER_TEMP/clean" && cd "$RUNNER_TEMP/clean"
+          cp "$RUNNER_TEMP"/bundle/* . && sha256sum -c SHA256SUMS
+          tar xzf "kernel-nutritivo-$VERSION.tar.gz"
+          cd "kernel-nutritivo-$VERSION" && docker compose up -d
+          for i in $(seq 1 60); do curl -sf http://localhost:8080/api/salud && exit 0; sleep 2; done
+          exit 1
+      - run: node scripts/smoke-release.mjs http://localhost:8080
+      - name: Compose logs
+        if: failure()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" logs --no-color
+      - name: Tear down
+        if: always()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" down -v
 
   gitleaks:
     name: Secret scan
