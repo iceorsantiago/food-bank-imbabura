@@ -76,7 +76,7 @@ jobs:
           cp "$RUNNER_TEMP"/bundle/* . && sha256sum -c SHA256SUMS
           tar xzf "kernel-nutritivo-$VERSION.tar.gz"
           cd "kernel-nutritivo-$VERSION" && docker compose up -d
-          for i in $(seq 1 60); do curl -sf http://localhost:8080/api/salud && exit 0; sleep 2; done
+          for _ in $(seq 1 60); do curl -sf http://localhost:8080/api/salud && exit 0; sleep 2; done
           exit 1
       - run: node scripts/smoke-release.mjs http://localhost:8080
       - name: Compose logs
