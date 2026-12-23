@@ -7,7 +7,7 @@
 # the first staff account. Everything is bound to 127.0.0.1 for that reason.
 name: kernel-nutritivo
 
-x-api-image: &api-image ghcr.io/iceorsantiago/food-bank-imbabura-api:${VERSION:-0.1.0}
+x-api-image: &api-image ghcr.io/iceorsantiago/food-bank-imbabura-api:${VERSION:-0.1.1}
 x-database-url: &database-url postgresql://kernel:kernel_dev_password@db:5432/kernel_nutritivo
 
 services:
@@ -59,7 +59,7 @@ services:
       start_period: 15s
 
   web:
-    image: ghcr.io/iceorsantiago/food-bank-imbabura-web:${VERSION:-0.1.0}
+    image: ghcr.io/iceorsantiago/food-bank-imbabura-web:${VERSION:-0.1.1}
     restart: unless-stopped
     ports:
       - "127.0.0.1:${WEB_PORT:-8080}:80"
