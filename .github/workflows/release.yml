@@ -79,11 +79,11 @@ jobs:
             echo "digests<<EOF"
             for name in api web; do
               image="$IMAGE_PREFIX-$name"
-              docker push "$image:$VERSION"
+              docker push "$image:$VERSION" >&2
               # Pre-releases (v1.2.0-rc.1) do not move :latest.
               if [[ "$VERSION" != *-* ]]; then
                 docker tag "$image:$VERSION" "$image:latest"
-                docker push "$image:latest"
+                docker push "$image:latest" >&2
               fi
               docker inspect --format '{{index .RepoDigests 0}}' "$image:$VERSION"
             done

@@ -7,6 +7,16 @@ the project is a prototype, and any minor release may change the API or the data
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-23
+
+First published release. The `v0.1.0` tag exists, but its release workflow stopped before
+publishing anything, so 0.1.1 is the first version with images and a download bundle.
+
+### Fixed
+
+- Release workflow: `docker push` progress no longer leaks into the step outputs and the
+  release notes.
+
 ## [0.1.0] - 2026-12-22
 
 First tagged release of the prototype built by **Red Bytes** at the Hackathon de Innovación
@@ -50,5 +60,6 @@ README's Team / Credits section for who built what.
 - The main JavaScript bundle is about 1 MB (no code splitting yet).
 - Document_LLM output is not yet wired into the web app.
 
-[Unreleased]: https://github.com/iceorsantiago/food-bank-imbabura/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/iceorsantiago/food-bank-imbabura/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/iceorsantiago/food-bank-imbabura/releases/tag/v0.1.1
 [0.1.0]: https://github.com/iceorsantiago/food-bank-imbabura/releases/tag/v0.1.0

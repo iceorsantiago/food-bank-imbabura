@@ -21,7 +21,7 @@ simulated workbook) that runs the published Docker images from GHCR. You need Do
 Compose v2 and nothing else.
 
 ```bash
-VERSION=0.1.0
+VERSION=0.1.1
 curl -fLO https://github.com/iceorsantiago/food-bank-imbabura/releases/download/v$VERSION/kernel-nutritivo-$VERSION.tar.gz
 curl -fLO https://github.com/iceorsantiago/food-bank-imbabura/releases/download/v$VERSION/SHA256SUMS
 sha256sum -c SHA256SUMS
