@@ -65,7 +65,7 @@ export function EscanearPage() {
   };
 
   return (
-    <div className="campo">
+    <div className="modo-campo">
       <header className="campo-barra">
         <span className="campo-marca"><Espiga tam={20} /></span>
         <div className="campo-barra-texto">
