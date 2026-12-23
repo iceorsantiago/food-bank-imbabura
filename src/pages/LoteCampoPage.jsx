@@ -54,7 +54,7 @@ export function LoteCampoPage() {
 
   if (!lote || !enMiAlcance) {
     return (
-      <div className="campo">
+      <div className="modo-campo">
         <CampoBarra titulo="Lote no encontrado" />
         <main className="campo-cuerpo campo-centrado">
           <Icono nombre="alerta" tam={34} />
@@ -100,7 +100,7 @@ export function LoteCampoPage() {
   }
 
   return (
-    <div className="campo">
+    <div className="modo-campo">
       <CampoBarra titulo={lote.producto ?? lote.id_lote} sub={lote.id_lote} volver />
 
       <main className="campo-cuerpo campo-cuerpo-lote">

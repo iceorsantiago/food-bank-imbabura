@@ -1,0 +1,190 @@
+name: Release
+
+# Push a tag like v0.1.0 (matching package.json and a CHANGELOG.md section) to publish:
+# the API and web images on GHCR, the compose bundle with SHA256SUMS, and a GitHub Release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  IMAGE_PREFIX: ghcr.io/iceorsantiago/food-bank-imbabura
+
+jobs:
+  check:
+    name: Check version
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - id: version
+        name: Tag must match package.json and have a CHANGELOG entry
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          pkg="$(jq -r .version package.json)"
+          if [ "$version" != "$pkg" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match package.json version $pkg"; exit 1
+          fi
+          if ! grep -q "^## \[$version\]" CHANGELOG.md; then
+            echo "::error::CHANGELOG.md has no [$version] section"; exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+  ci:
+    name: Tests
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
+  images:
+    name: Push images to GHCR
+    needs: [check, ci]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      digests: ${{ steps.push.outputs.digests }}
+    env:
+      VERSION: ${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Log in to GHCR
+        run: echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - id: push
+        name: Build and push
+        run: |
+          labels=(
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}"
+            --label "org.opencontainers.image.version=${VERSION}"
+            --label "org.opencontainers.image.revision=${GITHUB_SHA}"
+            --label "org.opencontainers.image.licenses=MIT"
+          )
+          docker build "${labels[@]}" \
+            --label "org.opencontainers.image.description=Kernel Nutritivo API (Flask) and ETL seed" \
+            -t "$IMAGE_PREFIX-api:$VERSION" backend
+          docker build "${labels[@]}" \
+            --label "org.opencontainers.image.description=Kernel Nutritivo web app (nginx serving the Vite build)" \
+            -f deploy/web/Dockerfile -t "$IMAGE_PREFIX-web:$VERSION" .
+          {
+            echo "digests<<EOF"
+            for name in api web; do
+              image="$IMAGE_PREFIX-$name"
+              docker push "$image:$VERSION"
+              # Pre-releases (v1.2.0-rc.1) do not move :latest.
+              if [[ "$VERSION" != *-* ]]; then
+                docker tag "$image:$VERSION" "$image:latest"
+                docker push "$image:latest"
+              fi
+              docker inspect --format '{{index .RepoDigests 0}}' "$image:$VERSION"
+            done
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+  bundle:
+    name: Build compose bundle
+    needs: check
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - run: scripts/release-bundle.sh "$VERSION" dist-release
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: release-bundle
+          path: dist-release/
+          if-no-files-found: error
+
+  smoke:
+    name: Smoke test the published release
+    needs: [check, images, bundle]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read
+    env:
+      VERSION: ${{ needs.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: release-bundle
+          path: ${{ runner.temp }}/download
+      - name: Log in to GHCR (packages may still be private)
+        run: echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Start the bundle from an empty directory with the pushed images
+        run: |
+          mkdir "$RUNNER_TEMP/clean" && cd "$RUNNER_TEMP/clean"
+          cp "$RUNNER_TEMP"/download/* . && sha256sum -c SHA256SUMS
+          tar xzf "kernel-nutritivo-$VERSION.tar.gz"
+          cd "kernel-nutritivo-$VERSION" && docker compose pull && docker compose up -d
+          for _ in $(seq 1 60); do curl -sf http://localhost:8080/api/salud && exit 0; sleep 2; done
+          exit 1
+      - run: node scripts/smoke-release.mjs http://localhost:8080
+      - name: Compose logs
+        if: failure()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" logs --no-color
+      - name: Tear down
+        if: always()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" down -v
+
+  release:
+    name: Publish GitHub Release
+    needs: [check, images, smoke]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ needs.check.outputs.version }}
+      DIGESTS: ${{ needs.images.outputs.digests }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: release-bundle
+          path: dist-release
+      - name: Write release notes from CHANGELOG.md
+        run: |
+          {
+            awk -v v="$VERSION" '/^## \[/ { if (p) exit; p = (index($0, "## [" v "]") == 1); next } p' CHANGELOG.md
+            echo
+            echo "### Run it"
+            echo
+            echo '```bash'
+            echo "curl -fLO https://github.com/${GITHUB_REPOSITORY}/releases/download/v${VERSION}/kernel-nutritivo-${VERSION}.tar.gz"
+            echo "curl -fLO https://github.com/${GITHUB_REPOSITORY}/releases/download/v${VERSION}/SHA256SUMS"
+            echo "sha256sum -c SHA256SUMS"
+            echo "tar xzf kernel-nutritivo-${VERSION}.tar.gz && cd kernel-nutritivo-${VERSION}"
+            echo "docker compose up -d    # then open http://localhost:8080"
+            echo '```'
+            echo
+            echo "### Images"
+            echo
+            while read -r digest; do echo "- \`$digest\`"; done <<< "$DIGESTS"
+          } > notes.md
+          cat notes.md
+      - name: Create the release
+        run: |
+          flags=()
+          if [[ "$VERSION" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" dist-release/* \
+            --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md "${flags[@]}"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_call:
 
 permissions:
   contents: read
@@ -13,8 +14,8 @@ jobs:
     name: Frontend (lint, test, build)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
           cache: npm
@@ -27,8 +28,8 @@ jobs:
     name: Backend API tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
           cache: pip
@@ -43,8 +44,8 @@ jobs:
       run:
         working-directory: backend/etl/Document_LLM
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
           cache: pip
@@ -53,19 +54,45 @@ jobs:
       - run: python -m pytest tests -q
 
   docker:
-    name: Backend Docker image
+    name: Docker images and release bundle smoke test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: docker build -t food-bank-api backend
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Build the API and web images under their release names
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          docker build -t "ghcr.io/iceorsantiago/food-bank-imbabura-api:$version" backend
+          docker build -f deploy/web/Dockerfile -t "ghcr.io/iceorsantiago/food-bank-imbabura-web:$version" .
+      - name: Start the release bundle from an empty directory
+        run: |
+          scripts/release-bundle.sh "$VERSION" "$RUNNER_TEMP/bundle"
+          mkdir "$RUNNER_TEMP/clean" && cd "$RUNNER_TEMP/clean"
+          cp "$RUNNER_TEMP"/bundle/* . && sha256sum -c SHA256SUMS
+          tar xzf "kernel-nutritivo-$VERSION.tar.gz"
+          cd "kernel-nutritivo-$VERSION" && docker compose up -d
+          for _ in $(seq 1 60); do curl -sf http://localhost:8080/api/salud && exit 0; sleep 2; done
+          exit 1
+      - run: node scripts/smoke-release.mjs http://localhost:8080
+      - name: Compose logs
+        if: failure()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" logs --no-color
+      - name: Tear down
+        if: always()
+        run: docker compose -f "$RUNNER_TEMP/clean/kernel-nutritivo-$VERSION/compose.yml" down -v
 
   gitleaks:
     name: Secret scan
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v2
+      - uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2.3.9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

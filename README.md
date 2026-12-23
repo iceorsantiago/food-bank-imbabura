@@ -1,15 +1,52 @@
 # Kernel Nutritivo — Food traceability and impact reports for the Imbabura Food Bank
 
 [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/iceorsantiago/food-bank-imbabura)](../../releases/latest)
 
 A web application that tracks recovered food from the donor to the community organization
 that receives it, and generates a personalized impact report for each donor without anyone
 assembling it by hand.
 
+![Demo: a staff user signs in, uploads the simulated workbook, which passes validation and prepares one report per donor, traces lot LOT-00001 and confirms a QR checkpoint, then opens a generated donor impact report](docs/demo.gif)
+
 > **Status: hackathon prototype.** Built in roughly three days (18–20 September 2026) for a
 > challenge set by the Fundación Banco de Alimentos Imbabura (Ecuador). It runs end to end
 > against PostgreSQL with **simulated data only**. It has not been piloted with the foundation
 > or deployed to production. The user interface and most code comments are in Spanish.
+
+## Download and run
+
+Each [release](../../releases) has a small bundle (compose file, database schema and the
+simulated workbook) that runs the published Docker images from GHCR. You need Docker with
+Compose v2 and nothing else.
+
+```bash
+VERSION=0.1.0
+curl -fLO https://github.com/iceorsantiago/food-bank-imbabura/releases/download/v$VERSION/kernel-nutritivo-$VERSION.tar.gz
+curl -fLO https://github.com/iceorsantiago/food-bank-imbabura/releases/download/v$VERSION/SHA256SUMS
+sha256sum -c SHA256SUMS
+tar xzf kernel-nutritivo-$VERSION.tar.gz && cd kernel-nutritivo-$VERSION
+docker compose up -d
+```
+
+Open <http://localhost:8080> (set `WEB_PORT` to use another port). Postgres starts, the
+simulated workbook is imported, then the API and the web app come up. That takes about 15
+seconds. On a fresh database, create the first staff account:
+
+```bash
+curl -X POST localhost:8080/api/usuarios -H 'Content-Type: application/json' \
+  -d '{"correo":"operaciones@bancoalimentos.org","clave":"kernel-demo-2026","rol":"fundacion","nombre":"Operaciones"}'
+```
+
+Stop and delete everything, data included, with `docker compose down -v`.
+
+> **Demo only.** The API runs Flask's development server and the database password is a
+> local default. **On a fresh database anyone who can reach the app can create the first
+> staff account**, so the compose file publishes only `127.0.0.1:8080`. Do not expose it to
+> a network or use it with real data.
+
+To work on the code instead, see [Running it locally](#running-it-locally) and
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## The problem
 
@@ -136,7 +173,8 @@ automatically):
 | `npm run verificar:flujo` | Upload valid and invalid workbooks, automatic reports, search, Excel download, traceability, mobile menu |
 
 The four browser and end-to-end checks above passed locally. CI runs lint, unit tests,
-build, both pytest suites, the backend Docker build and a gitleaks secret scan.
+build, both pytest suites, both Docker images, a smoke test of the release bundle and a
+gitleaks secret scan. Tags `v*` publish a release (see [CONTRIBUTING.md](CONTRIBUTING.md#releases)).
 
 ## Screenshots
 

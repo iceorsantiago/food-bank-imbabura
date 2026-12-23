@@ -1,0 +1,14 @@
+# Build context for deploy/web/Dockerfile (repository root). The API image uses backend/ as its context.
+.git
+.github
+node_modules
+dist
+salida
+capturas
+backend
+data
+docs
+tests
+scripts
+**/.env
+*.log

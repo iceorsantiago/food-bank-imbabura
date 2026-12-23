@@ -1,0 +1,71 @@
+# Kernel Nutritivo: one-command local demo from the release images.
+# Usage (inside the extracted release bundle): docker compose up -d
+# Then open http://localhost:8080 (change with WEB_PORT). Stop and wipe: docker compose down -v
+#
+# Demo only: the API runs Flask's development server, the database password is a
+# local default, and on an empty database anyone who can reach the app can create
+# the first staff account. Everything is bound to 127.0.0.1 for that reason.
+name: kernel-nutritivo
+
+x-api-image: &api-image ghcr.io/iceorsantiago/food-bank-imbabura-api:${VERSION:-0.1.0}
+x-database-url: &database-url postgresql://kernel:kernel_dev_password@db:5432/kernel_nutritivo
+
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kernel_nutritivo
+      POSTGRES_USER: kernel
+      POSTGRES_PASSWORD: kernel_dev_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kernel -d kernel_nutritivo"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # One-shot, idempotent seed from the simulated workbook. The API starts only if it succeeds.
+  etl:
+    image: *api-image
+    command: ["python", "etl/import_from_excel.py", "--workbook",
+              "/data/base_banco_alimentos_imbabura.xlsm"]
+    volumes:
+      - ./data:/data:ro
+    environment:
+      DATABASE_URL: *database-url
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  api:
+    image: *api-image
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: *database-url
+    depends_on:
+      db:
+        condition: service_healthy
+      etl:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://localhost:8000/api/salud')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+
+  web:
+    image: ghcr.io/iceorsantiago/food-bank-imbabura-web:${VERSION:-0.1.0}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  pgdata:
